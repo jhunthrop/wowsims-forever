@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_slug": "warrior",
   "family": 4,
   "spells": {
@@ -6406,6 +6406,19 @@
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 14,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
+        },
+        {
+          "index": 2,
+          "effect": 6,
+          "aura": 77,
+          "amount": 0,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 0,
+          "misc_value": 30,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -20710,7 +20723,7 @@
       "max_level": 0
     },
     "1301071": {
-      "name": "1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Intervene",
+      "name": "1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout",
       "rank": 0,
       "school_mask": 1,
       "cast_time_ms": 0,
@@ -20732,7 +20745,7 @@
           "index": 0,
           "effect": 6,
           "aura": 107,
-          "amount": -10000,
+          "amount": -300000,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
@@ -20818,7 +20831,7 @@
       "max_level": 0
     },
     "1301721": {
-      "name": "1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Recklessness",
+      "name": "1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage",
       "rank": 0,
       "school_mask": 1,
       "cast_time_ms": 0,
@@ -20854,7 +20867,7 @@
       "max_level": 0
     },
     "1301722": {
-      "name": "1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Shield Wall",
+      "name": "1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand",
       "rank": 0,
       "school_mask": 1,
       "cast_time_ms": 0,
@@ -20876,7 +20889,7 @@
           "index": 0,
           "effect": 6,
           "aura": 107,
-          "amount": -30000,
+          "amount": -60000,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,

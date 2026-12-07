@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_id": 7,
   "class_slug": "shaman",
   "trees": [
@@ -320,7 +320,7 @@
           "ranks": [
             {
               "spell_id": 16120,
-              "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%."
+              "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%."
             }
           ],
           "spell_id": 16120
@@ -529,15 +529,15 @@
           "ranks": [
             {
               "spell_id": 415140,
-              "description": "Increases your Attack Power by an amount equal to 50% of your Intellect."
+              "description": "Increases your Attack Power by an amount equal to 33% of your Intellect."
+            },
+            {
+              "spell_id": 415140,
+              "description": "Increases your Attack Power by an amount equal to 66% of your Intellect."
             },
             {
               "spell_id": 415140,
               "description": "Increases your Attack Power by an amount equal to 100% of your Intellect."
-            },
-            {
-              "spell_id": 415140,
-              "description": "Increases your Attack Power by an amount equal to 150% of your Intellect."
             }
           ],
           "spell_id": 415140
@@ -712,7 +712,7 @@
           "ranks": [
             {
               "spell_id": 17364,
-              "description": "Instantly strike for 150% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec."
+              "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec."
             }
           ],
           "spell_id": 17364
@@ -809,23 +809,23 @@
           "ranks": [
             {
               "spell_id": 408498,
-              "description": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 4%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a ((Mainhand weapon min base speed * 6 / 60) * 100)% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "spell_id": 408498,
-              "description": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 8%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 3% and when you deal damage with a melee attack, you have a ((Mainhand weapon min base speed * 7 / 60) * 100)% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 6%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "spell_id": 408498,
-              "description": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 12%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 5% and when you deal damage with a melee attack, you have a ((Mainhand weapon min base speed * 8 / 60) * 100)% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 9%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "spell_id": 408498,
-              "description": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 16%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a ((Mainhand weapon min base speed * 9 / 60) * 100)% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec."
             },
             {
               "spell_id": 408498,
-              "description": "When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec."
+              "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a ((Mainhand weapon min base speed * 10 / 60) * 100)% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec."
             }
           ],
           "spell_id": 408498

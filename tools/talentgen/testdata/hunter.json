@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_id": 3,
   "class_slug": "hunter",
   "trees": [
@@ -278,7 +278,7 @@
           "ranks": [
             {
               "spell_id": 1293241,
-              "description": "Command a hawk to dive-bomb your targeted enemy, dealing [32 / Ferocity: 48 / Unleashed Fury: 52 + (Ranged Attack Power * (0.05))] Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
+              "description": "Command a hawk to dive-bomb your targeted enemy, dealing [24 / Ferocity: 40 / Unleashed Fury: 44 + (Ranged Attack Power * (0.04))] Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot."
             }
           ],
           "spell_id": 1293241
@@ -649,7 +649,7 @@
           "ranks": [
             {
               "spell_id": 415370,
-              "description": "You deal 20% increased damage with all attacks while you do not have an active pet."
+              "description": "You deal 15% increased damage with all attacks while you do not have an active pet."
             }
           ],
           "spell_id": 415370
@@ -666,7 +666,7 @@
           "ranks": [
             {
               "spell_id": 1299346,
-              "description": "Increases the Ranged Attack Power of party or raid members within 45 yds by 20."
+              "description": "Increases the Ranged Attack Power of party or raid members within 45 yds by 15."
             }
           ],
           "spell_id": 1299346
@@ -1213,7 +1213,7 @@
           "ranks": [
             {
               "spell_id": 1317257,
-              "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec."
+              "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot."
             }
           ],
           "spell_id": 1317257

@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_id": 5,
   "class_slug": "priest",
   "trees": [
@@ -1101,11 +1101,11 @@
           "ranks": [
             {
               "spell_id": 1225139,
-              "description": "Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage."
+              "description": "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage."
             },
             {
               "spell_id": 1225139,
-              "description": "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage."
+              "description": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage."
             }
           ],
           "spell_id": 1225139
@@ -1155,7 +1155,7 @@
           "ranks": [
             {
               "spell_id": 15286,
-              "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 20% of any Shadow spell damage you deal for 30 sec."
+              "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect."
             }
           ],
           "spell_id": 15286
@@ -1172,15 +1172,15 @@
           "ranks": [
             {
               "spell_id": 15257,
-              "description": "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times."
+              "description": "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times."
             },
             {
               "spell_id": 15257,
-              "description": "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times."
+              "description": "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times."
             },
             {
               "spell_id": 15257,
-              "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times."
+              "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times."
             }
           ],
           "spell_id": 15257

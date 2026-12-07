@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_id": 4,
   "class_slug": "rogue",
   "trees": [
@@ -408,7 +408,7 @@
           "ranks": [
             {
               "spell_id": 399956,
-              "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 40 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points."
+              "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points."
             }
           ],
           "spell_id": 399956
@@ -727,15 +727,15 @@
           "ranks": [
             {
               "spell_id": 18427,
-              "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%."
-            },
-            {
-              "spell_id": 18427,
               "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%."
             },
             {
               "spell_id": 18427,
-              "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%."
+              "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%."
+            },
+            {
+              "spell_id": 18427,
+              "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%."
             }
           ],
           "spell_id": 18427
@@ -752,11 +752,11 @@
           "ranks": [
             {
               "spell_id": 13715,
-              "description": "Increases the damage done by your off-hand weapon by 25%."
+              "description": "Increases the damage done by your off-hand weapon by 50%."
             },
             {
               "spell_id": 13715,
-              "description": "Increases the damage done by your off-hand weapon by 50%."
+              "description": "Increases the damage done by your off-hand weapon by 100%."
             }
           ],
           "spell_id": 13715
@@ -1221,7 +1221,7 @@
           "ranks": [
             {
               "spell_id": 16511,
-              "description": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Points."
+              "description": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Points."
             }
           ],
           "spell_id": 16511
@@ -1238,23 +1238,23 @@
           "ranks": [
             {
               "spell_id": 1329286,
-              "description": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target."
+              "description": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
             },
             {
               "spell_id": 1329286,
-              "description": "Grants your Shank ability a 40% chance to add 2 Combo Points to the target."
+              "description": "Grants your Shank ability a 40% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
             },
             {
               "spell_id": 1329286,
-              "description": "Grants your Shank ability a 60% chance to add 2 Combo Points to the target."
+              "description": "Grants your Shank ability a 60% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
             },
             {
               "spell_id": 1329286,
-              "description": "Grants your Shank ability a 80% chance to add 2 Combo Points to the target."
+              "description": "Grants your Shank ability a 80% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
             },
             {
               "spell_id": 1329286,
-              "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target."
+              "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy."
             }
           ],
           "spell_id": 1329286
@@ -1271,7 +1271,7 @@
           "ranks": [
             {
               "spell_id": 1316709,
-              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n   1 point  : 12% stored, (((63 + 102 + 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1) damage cap\n   2 points: 24% stored, (((63 + (204) + 2 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1) damage cap\n   3 points: 36% stored, (((63 + (306) + 3 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1) damage cap\n   4 points: 48% stored, (((63 + (408) + 4 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1) damage cap\n   5 points: 60% stored, (((63 + (510) + 5 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1) damage cap"
+              "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\n   1 point  : 12% stored, (((63 + 102 + 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1.5) damage cap\n   2 points: 24% stored, (((63 + (204) + 2 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1.5) damage cap\n   3 points: 36% stored, (((63 + (306) + 3 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1.5) damage cap\n   4 points: 48% stored, (((63 + (408) + 4 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1.5) damage cap\n   5 points: 60% stored, (((63 + (510) + 5 * 0.04 * Attack Power) * (Critical Strike chance / 100 + 1)) * 1.5) damage cap"
             }
           ],
           "spell_id": 1316709

@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_id": 11,
   "class_slug": "druid",
   "trees": [
@@ -10,7 +10,7 @@
       "talents": [
         {
           "id": 104923,
-          "name": "Improved Wrath",
+          "name": "Starlight Wrath",
           "icon": "spell_nature_abolishmagic",
           "max_rank": 5,
           "tier": 0,
@@ -20,23 +20,23 @@
           "ranks": [
             {
               "spell_id": 16814,
-              "description": "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%."
+              "description": "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%."
             },
             {
               "spell_id": 16814,
-              "description": "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%."
+              "description": "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%."
             },
             {
               "spell_id": 16814,
-              "description": "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%."
+              "description": "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%."
             },
             {
               "spell_id": 16814,
-              "description": "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%."
+              "description": "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%."
             },
             {
               "spell_id": 16814,
-              "description": "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%."
+              "description": "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%."
             }
           ],
           "spell_id": 16814
@@ -101,7 +101,7 @@
         },
         {
           "id": 104931,
-          "name": "Improved Moonfire",
+          "name": "Moon and Stars",
           "icon": "spell_nature_starfall",
           "max_rank": 2,
           "tier": 1,
@@ -111,11 +111,11 @@
           "ranks": [
             {
               "spell_id": 16821,
-              "description": "Increases the damage and critical strike chance of your Moonfire spell by 5%."
+              "description": "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage."
             },
             {
               "spell_id": 16821,
-              "description": "Increases the damage and critical strike chance of your Moonfire spell by 10%."
+              "description": "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage."
             }
           ],
           "spell_id": 16821
@@ -258,7 +258,7 @@
           "id": 104933,
           "name": "Improved Starfire",
           "icon": "spell_arcane_starfire",
-          "max_rank": 5,
+          "max_rank": 2,
           "tier": 3,
           "column": 2,
           "prereq_talent_id": null,
@@ -266,23 +266,11 @@
           "ranks": [
             {
               "spell_id": 16850,
-              "description": "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec."
+              "description": "Your Starfire spell has a 8% chance to stun its target for 3 sec."
             },
             {
               "spell_id": 16850,
-              "description": "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec."
-            },
-            {
-              "spell_id": 16850,
-              "description": "Reduces the cast time of Starfire by 0.3 sec and Starfire has a 9% chance to stun its target for 3 sec."
-            },
-            {
-              "spell_id": 16850,
-              "description": "Reduces the cast time of Starfire by 0.4 sec and Starfire has a 12% chance to stun its target for 3 sec."
-            },
-            {
-              "spell_id": 16850,
-              "description": "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec."
+              "description": "Your Starfire spell has a 15% chance to stun its target for 3 sec."
             }
           ],
           "spell_id": 16850
@@ -337,23 +325,23 @@
           "ranks": [
             {
               "spell_id": 408248,
-              "description": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec."
+              "description": "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec."
             },
             {
               "spell_id": 408248,
-              "description": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec."
+              "description": "Increases the critical strike chance of your Wrath spell by 13%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec."
             },
             {
               "spell_id": 408248,
-              "description": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
+              "description": "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec."
             }
           ],
           "spell_id": 408248
         },
         {
           "id": 104936,
-          "name": "Moonfury",
-          "icon": "spell_nature_moonglow",
+          "name": "Dreamstate",
+          "icon": "ability_druid_dreamstate",
           "max_rank": 5,
           "tier": 5,
           "column": 1,
@@ -361,27 +349,27 @@
           "prereq_rank": null,
           "ranks": [
             {
-              "spell_id": 16896,
-              "description": "Increases the damage done by your Arcane and Nature spells by 2%."
+              "spell_id": 408258,
+              "description": "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well."
             },
             {
-              "spell_id": 16896,
-              "description": "Increases the damage done by your Arcane and Nature spells by 4%."
+              "spell_id": 408258,
+              "description": "When you cast Innervate on a target other than yourself, you gain 40% of the effect as well."
             },
             {
-              "spell_id": 16896,
-              "description": "Increases the damage done by your Arcane and Nature spells by 6%."
+              "spell_id": 408258,
+              "description": "When you cast Innervate on a target other than yourself, you gain 60% of the effect as well."
             },
             {
-              "spell_id": 16896,
-              "description": "Increases the damage done by your Arcane and Nature spells by 8%."
+              "spell_id": 408258,
+              "description": "When you cast Innervate on a target other than yourself, you gain 80% of the effect as well."
             },
             {
-              "spell_id": 16896,
-              "description": "Increases the damage done by your Arcane and Nature spells by 10%."
+              "spell_id": 408258,
+              "description": "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well."
             }
           ],
-          "spell_id": 16896
+          "spell_id": 408258
         },
         {
           "id": 104937,
@@ -395,7 +383,7 @@
           "ranks": [
             {
               "spell_id": 24858,
-              "description": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
+              "description": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\n\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects."
             }
           ],
           "spell_id": 24858
@@ -554,15 +542,15 @@
           "ranks": [
             {
               "spell_id": 16929,
-              "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 180 additional base Armor per level and another 0.67 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
-            },
-            {
-              "spell_id": 16929,
-              "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 180 additional base Armor per level and another 1.33 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
+              "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 180 additional base Armor per level and another 1.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
             },
             {
               "spell_id": 16929,
               "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 180 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
+            },
+            {
+              "spell_id": 16929,
+              "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 180 additional base Armor per level and another 3.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms."
             }
           ],
           "spell_id": 16929
@@ -688,7 +676,7 @@
           "ranks": [
             {
               "spell_id": 1328617,
-              "description": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
+              "description": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target."
             }
           ],
           "spell_id": 1328617
@@ -814,23 +802,23 @@
           "ranks": [
             {
               "spell_id": 417051,
-              "description": "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge."
+              "description": "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge."
             },
             {
               "spell_id": 417051,
-              "description": "Increases your dodge chance by 2%, and gives you a 40% chance to gain 5 Rage each time you dodge."
+              "description": "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge."
             },
             {
               "spell_id": 417051,
-              "description": "Increases your dodge chance by 3%, and gives you a 60% chance to gain 5 Rage each time you dodge."
+              "description": "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge."
             },
             {
               "spell_id": 417051,
-              "description": "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge."
+              "description": "Increases your dodge chance by 8%, and gives you a 80% chance to gain 5 Rage each time you dodge."
             },
             {
               "spell_id": 417051,
-              "description": "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge."
+              "description": "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge."
             }
           ],
           "spell_id": 417051

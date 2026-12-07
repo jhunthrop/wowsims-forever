@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_slug": "shaman",
   "trainables": [
     {
@@ -944,7 +944,7 @@
       "cost": 0,
       "cost_type": 0,
       "cast_time_ms": 0,
-      "cooldown_ms": 180000,
+      "cooldown_ms": 120000,
       "ranks": [
         {
           "id": 16166,

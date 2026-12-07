@@ -4,7 +4,7 @@
     "backgroundUrl": "https://wow.zamimg.com/images/wow/talents/backgrounds/classic/283.jpg",
     "talents": [
       {
-        "fieldName": "improvedWrath",
+        "fieldName": "starlightWrath",
         "location": { "rowIdx": 0, "colIdx": 1 },
         "spellIds": [16814, 16814, 16814, 16814, 16814],
         "maxPoints": 5
@@ -22,7 +22,7 @@
         "maxPoints": 3
       },
       {
-        "fieldName": "improvedMoonfire",
+        "fieldName": "moonAndStars",
         "location": { "rowIdx": 1, "colIdx": 1 },
         "spellIds": [16821, 16821],
         "maxPoints": 2
@@ -70,8 +70,8 @@
       {
         "fieldName": "improvedStarfire",
         "location": { "rowIdx": 3, "colIdx": 2 },
-        "spellIds": [16850, 16850, 16850, 16850, 16850],
-        "maxPoints": 5
+        "spellIds": [16850, 16850],
+        "maxPoints": 2
       },
       {
         "fieldName": "overgrowth",
@@ -92,9 +92,9 @@
         "maxPoints": 3
       },
       {
-        "fieldName": "moonfury",
+        "fieldName": "dreamstate",
         "location": { "rowIdx": 5, "colIdx": 1 },
-        "spellIds": [16896, 16896, 16896, 16896, 16896],
+        "spellIds": [408258, 408258, 408258, 408258, 408258],
         "maxPoints": 5
       },
       {

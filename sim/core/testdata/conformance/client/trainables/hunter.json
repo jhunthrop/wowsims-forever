@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_slug": "hunter",
   "trainables": [
     {
@@ -1484,7 +1484,7 @@
       "cost": 490,
       "cost_type": 0,
       "cast_time_ms": 0,
-      "cooldown_ms": 0,
+      "cooldown_ms": 30000,
       "ranks": [
         {
           "id": 1510,

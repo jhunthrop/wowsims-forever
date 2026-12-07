@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.70938",
+  "build": "1.60.1.71309",
   "class_slug": "mage",
   "family": 3,
   "spells": {
@@ -7459,7 +7459,7 @@
       "spell_level": 40,
       "family_mask": [
         0,
-        0,
+        67108864,
         0,
         0
       ],
@@ -8913,6 +8913,19 @@
           "misc_value": 0,
           "trigger_spell": 0,
           "variance": 0.29600000381,
+          "points_per_level": 0.0
+        },
+        {
+          "index": 1,
+          "effect": 61,
+          "aura": 0,
+          "amount": 0,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 0,
+          "misc_value": 108849,
+          "trigger_spell": 0,
+          "variance": 0.0,
           "points_per_level": 0.0
         }
       ],
@@ -12184,55 +12197,6 @@
       "cost_pct": 0.0,
       "max_level": 0
     },
-    "16785": {
-      "name": "Flamebreak",
-      "rank": 0,
-      "school_mask": 4,
-      "cast_time_ms": 0,
-      "gcd_ms": 0,
-      "cooldown_ms": 0,
-      "category_cooldown_ms": 0,
-      "duration_ms": 0,
-      "cost": 0,
-      "cost_type": 0,
-      "spell_level": 20,
-      "family_mask": [
-        131072,
-        0,
-        0,
-        0
-      ],
-      "effects": [
-        {
-          "index": 0,
-          "effect": 2,
-          "aura": 0,
-          "amount": 1461.7435302734,
-          "sp_coefficient": 0.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 0,
-          "trigger_spell": 0,
-          "variance": 0.1439999938,
-          "points_per_level": 0.0
-        },
-        {
-          "index": 1,
-          "effect": 98,
-          "aura": 0,
-          "amount": 100,
-          "sp_coefficient": 1.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 200,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        }
-      ],
-      "cost_pct": 0.0,
-      "max_level": 0
-    },
     "16876": {
       "name": "Arcane Intellect",
       "rank": 5,
@@ -13480,6 +13444,19 @@
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
+        },
+        {
+          "index": 1,
+          "effect": 61,
+          "aura": 0,
+          "amount": 0,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 0,
+          "misc_value": 108849,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
         }
       ],
       "cost_pct": 0.0,
@@ -13513,6 +13490,19 @@
           "ap_coefficient": 0.0,
           "period_ms": 3000,
           "misc_value": 0,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
+        },
+        {
+          "index": 1,
+          "effect": 61,
+          "aura": 0,
+          "amount": 0,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 0,
+          "misc_value": 108849,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -19532,7 +19522,7 @@
         0,
         0,
         0,
-        0
+        1073741824
       ],
       "effects": [
         {
@@ -30496,9 +30486,9 @@
       "school_mask": 32,
       "cast_time_ms": 0,
       "gcd_ms": 0,
-      "cooldown_ms": 300000,
+      "cooldown_ms": 0,
       "category_cooldown_ms": 0,
-      "duration_ms": -1,
+      "duration_ms": 0,
       "cost": 0,
       "cost_type": 0,
       "spell_level": 0,
@@ -31567,7 +31557,7 @@
       "max_level": 0
     },
     "1301488": {
-      "name": "1.60.0 - Item - Tier 1 - Mage 5P Bonus - Frostfire Bolt",
+      "name": "1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost",
       "rank": 0,
       "school_mask": 1,
       "cast_time_ms": 0,
@@ -31588,12 +31578,12 @@
         {
           "index": 0,
           "effect": 6,
-          "aura": 4,
-          "amount": 10,
+          "aura": 107,
+          "amount": -60000,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
-          "misc_value": 0,
+          "misc_value": 11,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -31601,12 +31591,12 @@
         {
           "index": 1,
           "effect": 6,
-          "aura": 4,
-          "amount": 10,
+          "aura": 107,
+          "amount": 1,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
-          "misc_value": 0,
+          "misc_value": 4,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -31614,12 +31604,12 @@
         {
           "index": 2,
           "effect": 6,
-          "aura": 4,
-          "amount": 10,
+          "aura": 107,
+          "amount": 5,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
-          "misc_value": 0,
+          "misc_value": 12,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
