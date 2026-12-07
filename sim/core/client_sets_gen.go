@@ -458,7 +458,7 @@ var clientSpellRows = map[int32]ClientSpell{
 	459584:  {Name: "Wing Clip Duration", ProcChance: 4, ProcTypeMask: 87376, Effects: []ClientEffect{{Effect: 6, Aura: 107, Misc0: 1, Misc1: 0, Points: 2000.0, ClassMask: [4]uint32{64, 0, 0, 0}}}},
 	460230:  {Name: "Increased Hit Chance 02", Effects: []ClientEffect{{Effect: 6, Aura: 54, Misc0: 0, Misc1: 0, Points: 2.0}, {Effect: 6, Aura: 55, Misc0: 0, Misc1: 0, Points: 2.0}}},
 	467550:  {Name: "Hybrid Healing/Spell Dam 44/15", Effects: []ClientEffect{{Effect: 6, Aura: 135, Misc0: 126, Misc1: 0, Points: 44.0}, {Effect: 6, Aura: 13, Misc0: 126, Misc1: 0, Points: 15.0}}},
-	1213289: {Name: "Increased Expertise 2", Effects: []ClientEffect{{Effect: 6, Aura: 240, Misc0: 0, Misc1: 0, Points: 2.0}}},
+	1213289: {Name: "Increased Expertise 2", Effects: []ClientEffect{{Effect: 6, Aura: 593, Misc0: 2, Misc1: 0, Points: -2.0}, {Effect: 6, Aura: 593, Misc0: 4, Misc1: 0, Points: -2.0}}},
 	1251984: {Name: "Increase Strength 20 - Imperial Set", Effects: []ClientEffect{{Effect: 6, Aura: 29, Misc0: 0, Misc1: 0, Points: 20.0}}},
 	1251990: {Name: "Increased Hit Chance 1 - Imperial Set", Effects: []ClientEffect{{Effect: 6, Aura: 54, Misc0: 0, Misc1: 0, Points: 1.0}, {Effect: 6, Aura: 55, Misc0: 0, Misc1: 0, Points: 1.0}}},
 	1251991: {Name: "Increased Critical 1 - All - Imperial Set", Effects: []ClientEffect{{Effect: 6, Aura: 290, Misc0: 0, Misc1: 0, Points: 1.0}}},

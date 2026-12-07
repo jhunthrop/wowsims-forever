@@ -2,7 +2,7 @@
 //
 // Class: priest
 // Client build: 1.60.1.71309
-// Source: /Users/jh/code/forever/.claude/worktrees/agent-a279537a8182dd3a2/data/builds/1.60.1.71309/spellconst/priest.json
+// Source: /home/runner/work/foreversixty/foreversixty/data/builds/1.60.1.71309/spellconst/priest.json
 //
 // Regenerate with `make spellconst`. A coefficient marked
 // "convention" was derived from the vanilla cast_time/3.5 and
