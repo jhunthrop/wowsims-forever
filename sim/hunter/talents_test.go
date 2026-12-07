@@ -308,7 +308,7 @@ func TestRapidKillingReducesRapidFireCooldown(t *testing.T) {
 
 func TestLoneWolfBuffsDamageOnlyWithoutAPet(t *testing.T) {
 	noPet := buildHunterForTalentTest(t, 60, "lone_wolf", 1, proto.Hunter_Options_PetNone)
-	if got, want := noPet.PseudoStats.DamageDealtMultiplier, 1.2; !floatsClose(got, want) {
+	if got, want := noPet.PseudoStats.DamageDealtMultiplier, loneWolfDamageMultiplier; !floatsClose(got, want) {
 		t.Errorf("no-pet DamageDealtMultiplier = %f, want %f", got, want)
 	}
 

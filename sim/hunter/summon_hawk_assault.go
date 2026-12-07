@@ -40,6 +40,13 @@ import (
 // hotfix) was the beta logs' damage after armor taken as unarmored. The logs
 // cannot separate a share of attack power from the level (both rise
 // together), so it takes none from the hunter and gear does not grow it.
+//
+// Blizzard's 4 December tuning, "Summon Hawk damage reduced by approximately
+// 25%. This change accounts for an unintended increase to pet damage that
+// was part of a previous fix", shows in client 1.60.1.71309 only on the
+// instant dive (summon_hawk.go: flat -25%, attack power share 5% to 4%). The
+// swing is server-side and every log above predates it, so the swing keeps
+// its reading until logs from after 4 December say whether it was cut too.
 const (
 	hawkArrivalDelay        = 1070 * time.Millisecond
 	hawkAssaultDuration     = 18 * time.Second

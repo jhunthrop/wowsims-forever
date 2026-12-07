@@ -25,7 +25,13 @@ const striderKickLevel = 30
 // Aura models it, so compare.go's engineDuration reports this spell's
 // duration_ms as 0 ("missing aura duration") rather than the client's
 // 3000ms -- expected, not a defect to fix here.
-func (hunter *Hunter) registerStriderKickSpell() {
+//
+// sharedShotTimer is the category Aimed Shot and Multi-Shot share: client
+// 1.60.1.71309 gives the kick CategoryRecoveryTime 8000 in it (Blizzard's
+// 4 December tuning, "Strider Kick now shares a cooldown with Aimed Shot
+// and Multi-Shot"), so a kick holds both shots for 8 s and either shot
+// holds the kick for its own 6 s.
+func (hunter *Hunter) registerStriderKickSpell(sharedShotTimer *core.Timer) {
 	if !hunter.Talents.StriderKick {
 		return
 	}
@@ -55,7 +61,7 @@ func (hunter *Hunter) registerStriderKickSpell() {
 				GCD: core.GCDDefault,
 			},
 			CD: core.Cooldown{
-				Timer:    hunter.NewTimer(),
+				Timer:    sharedShotTimer,
 				Duration: time.Second * 8,
 			},
 		},

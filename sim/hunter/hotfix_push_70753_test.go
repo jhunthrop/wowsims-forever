@@ -2,8 +2,6 @@ package hunter
 
 import (
 	"testing"
-
-	"github.com/wowsims/classic/sim/core"
 )
 
 // The server's hotfix push for 1.60.1.70753 (live on wago.tools
@@ -35,20 +33,6 @@ func TestHotfixPush70753HunterAmounts(t *testing.T) {
 			if got := c.got(rank); got != c.want[rank] {
 				t.Errorf("%s rank %d = %v, want the pushed %v", c.name, rank, got, c.want[rank])
 			}
-		}
-	}
-}
-
-// Trueshot Aura's five ranks after the push: 20/35/50/75/100 ranged attack
-// power (from 15/22/30/40/50).
-func TestHotfixPush70753TrueshotAura(t *testing.T) {
-	want := map[int32]float64{1299346: 20, 1299348: 35, 19506: 50, 20905: 75, 20906: 100}
-	if len(core.TrueshotAuraRanks) != len(want) {
-		t.Fatalf("Trueshot Aura has %d ranks, want %d", len(core.TrueshotAuraRanks), len(want))
-	}
-	for _, rank := range core.TrueshotAuraRanks {
-		if rank.Amount != want[rank.SpellID] {
-			t.Errorf("Trueshot Aura %d = %v, want the pushed %v", rank.SpellID, rank.Amount, want[rank.SpellID])
 		}
 	}
 }

@@ -116,14 +116,16 @@ func TestAhnQirajBookRanksFollowIncludeAQ(t *testing.T) {
 	}
 }
 
-// Trueshot Aura since the server's 70753 hotfix push (2026-11-03):
-// 20/35/50/75/100 ranged attack power (70707 had cut it to 15/22/30/40/50),
-// so level 60 takes rank 5; before level 25 there is no rank at all.
-func TestTrueshotAuraFollowsThe70753Push(t *testing.T) {
+// Trueshot Aura in client 1.60.1.71309 (Blizzard's 4 December class tuning,
+// "90 Ranged Attack Power at max rank (was 100), with lower ranks reduced
+// proportionately"): 15/30/45/65/90 ranged attack power (20/35/50/75/100
+// since the 70753 push), so level 60 takes rank 5; before level 25 there is
+// no rank at all.
+func TestTrueshotAuraFollows71309(t *testing.T) {
 	cases := []struct {
 		level int
 		want  float64
-	}{{24, 0}, {25, 20}, {32, 35}, {40, 50}, {50, 75}, {59, 75}, {60, 100}}
+	}{{24, 0}, {25, 15}, {32, 30}, {40, 45}, {50, 65}, {59, 65}, {60, 90}}
 	for _, c := range cases {
 		if got := TrueshotAuraRanks.At(c.level); got != c.want {
 			t.Errorf("Trueshot Aura at level %d = %v, want %v", c.level, got, c.want)

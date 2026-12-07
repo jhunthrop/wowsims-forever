@@ -34,10 +34,12 @@ import (
 // this file; the sustained portion is the one piece of this talent
 // that needs a decision above this lane (see PORTING.md's "no changes
 // to sim/core" boundary).
-// summonHawkRangedAPCoeff is the tooltip's 5% of Ranged Attack Power, the
-// one share the client's table does not carry; the flat and level follow
-// the rank (SummonHawkDamage, SummonHawkLevel).
-const summonHawkRangedAPCoeff = 0.05
+// summonHawkRangedAPCoeff is the tooltip's share of Ranged Attack Power,
+// effect 3 of every rank, which the generated constants do not carry: 4% in
+// client 1.60.1.71309 (5% before Blizzard's 4 December "Summon Hawk damage
+// reduced by approximately 25%"). The flat and level follow the rank
+// (SummonHawkDamage, SummonHawkLevel).
+const summonHawkRangedAPCoeff = 0.04
 
 func (hunter *Hunter) getSummonHawkConfig(rank int, timer *core.Timer) core.SpellConfig {
 	flatDamage := SummonHawkDamage[rank]

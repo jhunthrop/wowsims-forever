@@ -543,7 +543,7 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Demonheart Raiment | 2100 | 4 | 1301094 | 1.60.0 - Item - Tier 1 - Warlock 4P Bonus - SP vs. Demons | stats | declared, matches |  |
 | Demonheart Raiment | 2100 | 5 | 1301715 | 1.60.0 - Item - Tier 1 - Warlock 5P Bonus - Life Tap | hand-written | modelled |  |
 | Wildstalker Armor | 2101 | 2 | 1300945 | 1.60.0 - Item - Tier 1 - Hunter 2P Bonus - Haste | stats | declared, matches |  |
-| Wildstalker Armor | 2101 | 3 | 1301012 | 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps | none | no sim effect | reduces the cooldown of Frost Trap and Freezing Trap, crowd control the sim never casts |
+| Wildstalker Armor | 2101 | 3 | 1301012 | 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps | hand-written | modelled |  |
 | Wildstalker Armor | 2101 | 4 | 1301078 | 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts | stats | declared, matches |  |
 | Wildstalker Armor | 2101 | 5 | 1301252 | 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot | hand-written | modelled |  |
 | Battlegear of Glory | 2102 | 2 | 1300968 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 2P Bonus - Haste | stats | declared, matches |  |

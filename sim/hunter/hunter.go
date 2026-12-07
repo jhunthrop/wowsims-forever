@@ -234,7 +234,7 @@ func (hunter *Hunter) Initialize() {
 	hunter.registerLacerateSpell()
 	hunter.registerWingClipSpell()
 	hunter.registerCounterattackSpell()
-	hunter.registerStriderKickSpell()
+	hunter.registerStriderKickSpell(sharedShotTimer)
 	hunter.registerVolleySpell()
 
 	traps := hunter.NewTimer()

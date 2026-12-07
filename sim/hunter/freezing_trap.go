@@ -32,15 +32,16 @@ func (hunter *Hunter) getFreezingTrapConfig(rank int, timer *core.Timer) core.Sp
 	level := [4]int{0, 20, 40, 60}[rank]
 
 	return core.SpellConfig{
-		SpellCode:     SpellCode_HunterFreezingTrap,
-		ActionID:      core.ActionID{SpellID: spellId},
-		SpellSchool:   core.SpellSchoolFrost,
-		DefenseType:   core.DefenseTypeMagic,
-		ProcMask:      core.ProcMaskSpellDamage,
-		Flags:         core.SpellFlagAPL | SpellFlagTrap,
-		Rank:          rank,
-		RequiredLevel: level,
-		MissileSpeed:  trapMissileSpeed,
+		SpellCode:      SpellCode_HunterFreezingTrap,
+		ClassSpellMask: HunterSpellMaskTraps,
+		ActionID:       core.ActionID{SpellID: spellId},
+		SpellSchool:    core.SpellSchoolFrost,
+		DefenseType:    core.DefenseTypeMagic,
+		ProcMask:       core.ProcMaskSpellDamage,
+		Flags:          core.SpellFlagAPL | SpellFlagTrap,
+		Rank:           rank,
+		RequiredLevel:  level,
+		MissileSpeed:   trapMissileSpeed,
 
 		ManaCost: core.ManaCostOptions{
 			FlatCost: manaCost,

@@ -574,8 +574,12 @@ func (hunter *Hunter) applyRapidKilling() {
 	})
 }
 
+// loneWolfDamageMultiplier is Lone Wolf's aura 79 (spell 415370): 15% in
+// client 1.60.1.71309, cut from 20% by Blizzard's 4 December class tuning.
+const loneWolfDamageMultiplier = 1.15
+
 // applyLoneWolf is Lone Wolf (talents/hunter.json node 105007,
-// Marksmanship, bool, spell 415370): "You deal 20% increased damage
+// Marksmanship, bool, spell 415370): "You deal 15% increased damage
 // with all attacks while you do not have an active pet."
 //
 // hunter.pet is nil only when Options.PetType is PetNone or PetUptime
@@ -587,7 +591,7 @@ func (hunter *Hunter) applyLoneWolf() {
 		return
 	}
 
-	hunter.PseudoStats.DamageDealtMultiplier *= 1.2
+	hunter.PseudoStats.DamageDealtMultiplier *= loneWolfDamageMultiplier
 }
 
 // rapidRecuperationSerpentStingRegen is Rapid Recuperation's

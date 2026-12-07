@@ -47,15 +47,16 @@ func (hunter *Hunter) getExplosiveTrapConfig(rank int, timer *core.Timer) core.S
 	level := [4]int{0, 34, 44, 54}[rank]
 
 	return core.SpellConfig{
-		SpellCode:     SpellCode_HunterExplosiveTrap,
-		ActionID:      core.ActionID{SpellID: spellId},
-		SpellSchool:   core.SpellSchoolFire,
-		DefenseType:   core.DefenseTypeMagic,
-		ProcMask:      core.ProcMaskSpellDamage,
-		Flags:         core.SpellFlagAPL | SpellFlagTrap,
-		Rank:          rank,
-		RequiredLevel: level,
-		MissileSpeed:  trapMissileSpeed,
+		SpellCode:      SpellCode_HunterExplosiveTrap,
+		ClassSpellMask: HunterSpellMaskTraps,
+		ActionID:       core.ActionID{SpellID: spellId},
+		SpellSchool:    core.SpellSchoolFire,
+		DefenseType:    core.DefenseTypeMagic,
+		ProcMask:       core.ProcMaskSpellDamage,
+		Flags:          core.SpellFlagAPL | SpellFlagTrap,
+		Rank:           rank,
+		RequiredLevel:  level,
+		MissileSpeed:   trapMissileSpeed,
 
 		ManaCost: core.ManaCostOptions{
 			FlatCost: manaCost,
