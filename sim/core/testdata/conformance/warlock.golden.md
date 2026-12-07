@@ -106,16 +106,16 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | DSRuinWarlock | 38 | Searing Pain | 2 | 17919 | 68.00→68.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 33.77-40.63→33.77-40.63 | 0.429→0.429 | declared, matches |
 | DSRuinWarlock | 38 | Searing Pain | 3 | 17920 | 91.00→91.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 42.73-51.67→42.73-51.67 | 0.429→0.429 | declared, matches |
 | DSRuinWarlock | 38 | Shadow Bolt | 1 | 686 | 25.00→25.00 | mana→mana | 0→0 | 1700→1700 | 1500→1500 | 1→1 | n/a | match |  | 11.83-15.77→11.83-15.77 | 0.486 x0.0000→0.0000 | declared, matches |
-| DSRuinWarlock | 38 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.2500→0.1572 | declared, matches |
+| DSRuinWarlock | 38 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.2500→0.1573 | declared, matches |
 | DSRuinWarlock | 38 | Shadow Bolt | 3 | 705 | 70.00→70.00 | mana→mana | 0→0 | 2800→2800 | 1500→1500 | 12→12 | n/a | match |  | 39.69-46.31→39.69-46.31 | 0.800 x0.5500→0.4400 | declared, matches |
-| DSRuinWarlock | 38 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.9500→0.8141 | declared, matches |
+| DSRuinWarlock | 38 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.9500→0.8142 | declared, matches |
 | DSRuinWarlock | 38 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857→0.857 | declared, matches |
 | DSRuinWarlock | 38 | Shadow Bolt | 6 | 7641 | 210.00→210.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 36→36 | n/a | match |  | 97.21-109.59→97.21-109.59 | 0.857→0.857 | declared, matches |
 | DSRuinWarlock | 38 | Summon Felhunter | 0 | 691 | 866.00 (100% base mana)→866.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 30→30 | n/a | match |  | n/a | n/a | n/a |
 | DSRuinWarlock | 38 | Summon Imp | 0 | 688 | 692.80 (80% base mana)→692.80 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 1→1 | n/a | match |  | n/a | n/a | n/a |
 | DSRuinWarlock | 38 | Summon Succubus | 0 | 712 | 866.00 (100% base mana)→866.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 20→20 | n/a | match |  | n/a | n/a | n/a |
 | DSRuinWarlock | 38 | Summon Voidwalker | 0 | 697 | 866.00 (100% base mana)→866.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 10→10 | n/a | match |  | n/a | n/a | n/a |
-| DSRuinWarlock | 40 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.2500→0.0332 | declared, matches |
+| DSRuinWarlock | 40 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.2500→0.0333 | declared, matches |
 | DSRuinWarlock | 40 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.7500→0.0998 | declared, matches |
 | DSRuinWarlock | 40 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133→0.133 | declared, matches |
 | DSRuinWarlock | 40 | Bane of Agony | 4 | 11711 | 130.00→130.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 38→38 | 24000→24000 | match |  | 21.00-21.00→21.00-21.00 | 0.133→0.133 | declared, matches |
@@ -149,9 +149,9 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | DSRuinWarlock | 40 | Searing Pain | 2 | 17919 | 68.00→68.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 33.77-40.63→33.77-40.63 | 0.429→0.429 | declared, matches |
 | DSRuinWarlock | 40 | Searing Pain | 3 | 17920 | 91.00→91.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 44.18-53.42→44.18-53.42 | 0.429→0.429 | declared, matches |
 | DSRuinWarlock | 40 | Shadow Bolt | 1 | 686 | 25.00→25.00 | mana→mana | 0→0 | 1700→1700 | 1500→1500 | 1→1 | n/a | match |  | 11.83-15.77→11.83-15.77 | 0.486 x0.0000→0.0000 | declared, matches |
-| DSRuinWarlock | 40 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.1500→0.0943 | declared, matches |
+| DSRuinWarlock | 40 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.1500→0.0944 | declared, matches |
 | DSRuinWarlock | 40 | Shadow Bolt | 3 | 705 | 70.00→70.00 | mana→mana | 0→0 | 2800→2800 | 1500→1500 | 12→12 | n/a | match |  | 39.69-46.31→39.69-46.31 | 0.800 x0.4500→0.3600 | declared, matches |
-| DSRuinWarlock | 40 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.8500→0.7284 | declared, matches |
+| DSRuinWarlock | 40 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.8500→0.7285 | declared, matches |
 | DSRuinWarlock | 40 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857→0.857 | declared, matches |
 | DSRuinWarlock | 40 | Shadow Bolt | 6 | 7641 | 210.00→210.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 36→36 | n/a | match |  | 99.46-112.14→99.46-112.14 | 0.857→0.857 | declared, matches |
 | DSRuinWarlock | 40 | Summon Felhunter | 0 | 691 | 923.00 (100% base mana)→923.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 30→30 | n/a | match |  | n/a | n/a | n/a |
@@ -159,7 +159,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | DSRuinWarlock | 40 | Summon Succubus | 0 | 712 | 923.00 (100% base mana)→923.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 20→20 | n/a | match |  | n/a | n/a | n/a |
 | DSRuinWarlock | 40 | Summon Voidwalker | 0 | 697 | 923.00 (100% base mana)→923.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 10→10 | n/a | match |  | n/a | n/a | n/a |
 | DSRuinWarlock | 50 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.0000→0.0000 | declared, matches |
-| DSRuinWarlock | 50 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.2500→0.0332 | declared, matches |
+| DSRuinWarlock | 50 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.2500→0.0333 | declared, matches |
 | DSRuinWarlock | 50 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133 x0.7500→0.0998 | declared, matches |
 | DSRuinWarlock | 50 | Bane of Agony | 4 | 11711 | 130.00→130.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 38→38 | 24000→24000 | match |  | 21.00-21.00→21.00-21.00 | 0.133→0.133 | declared, matches |
 | DSRuinWarlock | 50 | Bane of Agony | 5 | 11712 | 170.00→170.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 48→48 | 24000→24000 | match |  | 33.00-33.00→33.00-33.00 | 0.133→0.133 | declared, matches |
@@ -206,7 +206,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | DSRuinWarlock | 50 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.0000→0.0000 | declared, matches |
 | DSRuinWarlock | 50 | Shadow Bolt | 3 | 705 | 70.00→70.00 | mana→mana | 0→0 | 2800→2800 | 1500→1500 | 12→12 | n/a | match |  | 39.69-46.31→39.69-46.31 | 0.800 x0.0000→0.0000 | declared, matches |
 | DSRuinWarlock | 50 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.3500→0.2999 | declared, matches |
-| DSRuinWarlock | 50 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857 x0.7500→0.6427 | declared, matches |
+| DSRuinWarlock | 50 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857 x0.7500→0.6428 | declared, matches |
 | DSRuinWarlock | 50 | Shadow Bolt | 6 | 7641 | 210.00→210.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 36→36 | n/a | match |  | 100.59-113.41→100.59-113.41 | 0.857→0.857 | declared, matches |
 | DSRuinWarlock | 50 | Shadow Bolt | 7 | 11659 | 265.00→265.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 44→44 | n/a | match |  | 139.56-156.44→139.56-156.44 | 0.857→0.857 | declared, matches |
 | DSRuinWarlock | 50 | Soul Fire | 1 | 6353 | 305.00→305.00 | mana→mana | 60000→60000 | 6000→6000 | 1500→1500 | 48→48 | n/a | match |  | 337.11-423.69→337.11-423.69 | 1.000→1.000 | declared, matches |
@@ -216,7 +216,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | DSRuinWarlock | 50 | Summon Voidwalker | 0 | 697 | 1163.00 (100% base mana)→1163.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 10→10 | n/a | match |  | n/a | n/a | n/a |
 | DSRuinWarlock | 60 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.0000→0.0000 | declared, matches |
 | DSRuinWarlock | 60 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.0000→0.0000 | declared, matches |
-| DSRuinWarlock | 60 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133 x0.2500→0.0332 | declared, matches |
+| DSRuinWarlock | 60 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133 x0.2500→0.0333 | declared, matches |
 | DSRuinWarlock | 60 | Bane of Agony | 4 | 11711 | 130.00→130.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 38→38 | 24000→24000 | match |  | 21.00-21.00→21.00-21.00 | 0.133 x0.7500→0.0998 | declared, matches |
 | DSRuinWarlock | 60 | Bane of Agony | 5 | 11712 | 170.00→170.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 48→48 | 24000→24000 | match |  | 33.00-33.00→33.00-33.00 | 0.133→0.133 | declared, matches |
 | DSRuinWarlock | 60 | Bane of Agony | 6 | 11713 | 215.00→215.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 58→58 | 24000→24000 | match |  | 46.00-46.00→46.00-46.00 | 0.133→0.133 | declared, matches |
@@ -377,16 +377,16 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | SMRuinWarlock | 38 | Searing Pain | 2 | 17919 | 68.00→68.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 33.77-40.63→33.77-40.63 | 0.429→0.429 | declared, matches |
 | SMRuinWarlock | 38 | Searing Pain | 3 | 17920 | 91.00→91.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 42.73-51.67→42.73-51.67 | 0.429→0.429 | declared, matches |
 | SMRuinWarlock | 38 | Shadow Bolt | 1 | 686 | 25.00→25.00 | mana→mana | 0→0 | 1700→1700 | 1500→1500 | 1→1 | n/a | match |  | 11.83-15.77→11.83-15.77 | 0.486 x0.0000→0.0000 | declared, matches |
-| SMRuinWarlock | 38 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.2500→0.1572 | declared, matches |
+| SMRuinWarlock | 38 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.2500→0.1573 | declared, matches |
 | SMRuinWarlock | 38 | Shadow Bolt | 3 | 705 | 70.00→70.00 | mana→mana | 0→0 | 2800→2800 | 1500→1500 | 12→12 | n/a | match |  | 39.69-46.31→39.69-46.31 | 0.800 x0.5500→0.4400 | declared, matches |
-| SMRuinWarlock | 38 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.9500→0.8141 | declared, matches |
+| SMRuinWarlock | 38 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.9500→0.8142 | declared, matches |
 | SMRuinWarlock | 38 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857→0.857 | declared, matches |
 | SMRuinWarlock | 38 | Shadow Bolt | 6 | 7641 | 210.00→210.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 36→36 | n/a | match |  | 97.21-109.59→97.21-109.59 | 0.857→0.857 | declared, matches |
 | SMRuinWarlock | 38 | Summon Felhunter | 0 | 691 | 866.00 (100% base mana)→866.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 30→30 | n/a | match |  | n/a | n/a | n/a |
 | SMRuinWarlock | 38 | Summon Imp | 0 | 688 | 692.80 (80% base mana)→692.80 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 1→1 | n/a | match |  | n/a | n/a | n/a |
 | SMRuinWarlock | 38 | Summon Succubus | 0 | 712 | 866.00 (100% base mana)→866.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 20→20 | n/a | match |  | n/a | n/a | n/a |
 | SMRuinWarlock | 38 | Summon Voidwalker | 0 | 697 | 866.00 (100% base mana)→866.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 10→10 | n/a | match |  | n/a | n/a | n/a |
-| SMRuinWarlock | 40 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.2500→0.0332 | declared, matches |
+| SMRuinWarlock | 40 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.2500→0.0333 | declared, matches |
 | SMRuinWarlock | 40 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.7500→0.0998 | declared, matches |
 | SMRuinWarlock | 40 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133→0.133 | declared, matches |
 | SMRuinWarlock | 40 | Bane of Agony | 4 | 11711 | 130.00→130.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 38→38 | 24000→24000 | match |  | 21.00-21.00→21.00-21.00 | 0.133→0.133 | declared, matches |
@@ -420,9 +420,9 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | SMRuinWarlock | 40 | Searing Pain | 2 | 17919 | 68.00→68.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 33.77-40.63→33.77-40.63 | 0.429→0.429 | declared, matches |
 | SMRuinWarlock | 40 | Searing Pain | 3 | 17920 | 91.00→91.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 44.18-53.42→44.18-53.42 | 0.429→0.429 | declared, matches |
 | SMRuinWarlock | 40 | Shadow Bolt | 1 | 686 | 25.00→25.00 | mana→mana | 0→0 | 1700→1700 | 1500→1500 | 1→1 | n/a | match |  | 11.83-15.77→11.83-15.77 | 0.486 x0.0000→0.0000 | declared, matches |
-| SMRuinWarlock | 40 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.1500→0.0943 | declared, matches |
+| SMRuinWarlock | 40 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.1500→0.0944 | declared, matches |
 | SMRuinWarlock | 40 | Shadow Bolt | 3 | 705 | 70.00→70.00 | mana→mana | 0→0 | 2800→2800 | 1500→1500 | 12→12 | n/a | match |  | 39.69-46.31→39.69-46.31 | 0.800 x0.4500→0.3600 | declared, matches |
-| SMRuinWarlock | 40 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.8500→0.7284 | declared, matches |
+| SMRuinWarlock | 40 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.8500→0.7285 | declared, matches |
 | SMRuinWarlock | 40 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857→0.857 | declared, matches |
 | SMRuinWarlock | 40 | Shadow Bolt | 6 | 7641 | 210.00→210.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 36→36 | n/a | match |  | 99.46-112.14→99.46-112.14 | 0.857→0.857 | declared, matches |
 | SMRuinWarlock | 40 | Summon Felhunter | 0 | 691 | 923.00 (100% base mana)→923.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 30→30 | n/a | match |  | n/a | n/a | n/a |
@@ -430,7 +430,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | SMRuinWarlock | 40 | Summon Succubus | 0 | 712 | 923.00 (100% base mana)→923.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 20→20 | n/a | match |  | n/a | n/a | n/a |
 | SMRuinWarlock | 40 | Summon Voidwalker | 0 | 697 | 923.00 (100% base mana)→923.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 10→10 | n/a | match |  | n/a | n/a | n/a |
 | SMRuinWarlock | 50 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.0000→0.0000 | declared, matches |
-| SMRuinWarlock | 50 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.2500→0.0332 | declared, matches |
+| SMRuinWarlock | 50 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.2500→0.0333 | declared, matches |
 | SMRuinWarlock | 50 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133 x0.7500→0.0998 | declared, matches |
 | SMRuinWarlock | 50 | Bane of Agony | 4 | 11711 | 130.00→130.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 38→38 | 24000→24000 | match |  | 21.00-21.00→21.00-21.00 | 0.133→0.133 | declared, matches |
 | SMRuinWarlock | 50 | Bane of Agony | 5 | 11712 | 170.00→170.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 48→48 | 24000→24000 | match |  | 33.00-33.00→33.00-33.00 | 0.133→0.133 | declared, matches |
@@ -477,7 +477,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | SMRuinWarlock | 50 | Shadow Bolt | 2 | 695 | 40.00→40.00 | mana→mana | 0→0 | 2200→2200 | 1500→1500 | 6→6 | n/a | match |  | 21.67-27.33→21.67-27.33 | 0.629 x0.0000→0.0000 | declared, matches |
 | SMRuinWarlock | 50 | Shadow Bolt | 3 | 705 | 70.00→70.00 | mana→mana | 0→0 | 2800→2800 | 1500→1500 | 12→12 | n/a | match |  | 39.69-46.31→39.69-46.31 | 0.800 x0.0000→0.0000 | declared, matches |
 | SMRuinWarlock | 50 | Shadow Bolt | 4 | 1088 | 110.00→110.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 57.96-66.04→57.96-66.04 | 0.857 x0.3500→0.2999 | declared, matches |
-| SMRuinWarlock | 50 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857 x0.7500→0.6427 | declared, matches |
+| SMRuinWarlock | 50 | Shadow Bolt | 5 | 1106 | 160.00→160.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 78.47-89.53→78.47-89.53 | 0.857 x0.7500→0.6428 | declared, matches |
 | SMRuinWarlock | 50 | Shadow Bolt | 6 | 7641 | 210.00→210.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 36→36 | n/a | match |  | 100.59-113.41→100.59-113.41 | 0.857→0.857 | declared, matches |
 | SMRuinWarlock | 50 | Shadow Bolt | 7 | 11659 | 265.00→265.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 44→44 | n/a | match |  | 139.56-156.44→139.56-156.44 | 0.857→0.857 | declared, matches |
 | SMRuinWarlock | 50 | Soul Fire | 1 | 6353 | 305.00→305.00 | mana→mana | 60000→60000 | 6000→6000 | 1500→1500 | 48→48 | n/a | match |  | 337.11-423.69→337.11-423.69 | 1.000→1.000 | declared, matches |
@@ -487,7 +487,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | SMRuinWarlock | 50 | Summon Voidwalker | 0 | 697 | 1163.00 (100% base mana)→1163.00 | mana→mana | 0→0 | 10000→10000 | 1500→1500 | 10→10 | n/a | match |  | n/a | n/a | n/a |
 | SMRuinWarlock | 60 | Bane of Agony | 1 | 980 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 8→8 | 24000→24000 | match |  | 6.00-6.00→6.00-6.00 | 0.133 x0.0000→0.0000 | declared, matches |
 | SMRuinWarlock | 60 | Bane of Agony | 2 | 1014 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 18→18 | 24000→24000 | match |  | 10.00-10.00→10.00-10.00 | 0.133 x0.0000→0.0000 | declared, matches |
-| SMRuinWarlock | 60 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133 x0.2500→0.0332 | declared, matches |
+| SMRuinWarlock | 60 | Bane of Agony | 3 | 6217 | 90.00→90.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | 14.00-14.00→14.00-14.00 | 0.133 x0.2500→0.0333 | declared, matches |
 | SMRuinWarlock | 60 | Bane of Agony | 4 | 11711 | 130.00→130.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 38→38 | 24000→24000 | match |  | 21.00-21.00→21.00-21.00 | 0.133 x0.7500→0.0998 | declared, matches |
 | SMRuinWarlock | 60 | Bane of Agony | 5 | 11712 | 170.00→170.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 48→48 | 24000→24000 | match |  | 33.00-33.00→33.00-33.00 | 0.133→0.133 | declared, matches |
 | SMRuinWarlock | 60 | Bane of Agony | 6 | 11713 | 215.00→215.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 58→58 | 24000→24000 | match |  | 46.00-46.00→46.00-46.00 | 0.133→0.133 | declared, matches |
@@ -597,12 +597,12 @@ Each spell below is built with exactly one point in the single talent that grant
 | SMRuinWarlock (Fel Domination talent) | 40 | Fel Domination | 0 | 18708 | 0.00→0.00 | mana→none | 300000→300000 | 0→0 | 0→0 | 0→0 | 15000→15000 | match |  | n/a | n/a | n/a |
 | SMRuinWarlock (Fel Domination talent) | 50 | Fel Domination | 0 | 18708 | 0.00→0.00 | mana→none | 300000→300000 | 0→0 | 0→0 | 0→0 | 15000→15000 | match |  | n/a | n/a | n/a |
 | SMRuinWarlock (Fel Domination talent) | 60 | Fel Domination | 0 | 18708 | 0.00→0.00 | mana→none | 300000→300000 | 0→0 | 0→0 | 0→0 | 15000→15000 | match |  | n/a | n/a | n/a |
-| SMRuinWarlock (Incinerate talent) | 40 | Incinerate | 1 | 412758 | 205.00→205.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 40→40 | n/a | match |  | 89.72-104.28→89.73-104.27 | 0.714→0.714 | declared, matches |
+| SMRuinWarlock (Incinerate talent) | 40 | Incinerate | 1 | 412758 | 205.00→205.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 40→40 | n/a | match |  | 89.72-104.28→89.72-104.28 | 0.714→0.714 | declared, matches |
 | SMRuinWarlock (Incinerate talent) | 50 | Incinerate | 1 | 412758 | 205.00→205.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 40→40 | n/a | match |  | 98.88-114.92→98.88-114.92 | 0.714→0.714 | declared, matches |
 | SMRuinWarlock (Incinerate talent) | 50 | Incinerate | 2 | 1293812 | 265.00→265.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 50→50 | n/a | match |  | 134.12-155.88→134.12-155.88 | 0.714→0.714 | declared, matches |
 | SMRuinWarlock (Incinerate talent) | 60 | Incinerate | 1 | 412758 | 205.00→205.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 40→40 | n/a | match |  | 98.88-114.92→98.88-114.92 | 0.714→0.714 | declared, matches |
 | SMRuinWarlock (Incinerate talent) | 60 | Incinerate | 2 | 1293812 | 265.00→265.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 50→50 | n/a | match |  | 144.95-168.45→144.95-168.45 | 0.714→0.714 | declared, matches |
-| SMRuinWarlock (Incinerate talent) | 60 | Incinerate | 3 | 1293813 | 325.00→325.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 60→60 | n/a | match |  | 200.72-233.28→200.73-233.27 | 0.714→0.714 | declared, matches |
+| SMRuinWarlock (Incinerate talent) | 60 | Incinerate | 3 | 1293813 | 325.00→325.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 60→60 | n/a | match |  | 200.72-233.28→200.72-233.28 | 0.714→0.714 | declared, matches |
 | SMRuinWarlock (Shadowburn talent) | 20 | Shadowburn | 1 | 17877 | 105.00→105.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | 8000→0 | unmodeled-duration | duration_ms: the client's duration belongs to a control or movement effect (slow, speed buff, stun, root, fear, silence, interrupt lockout, Shadowburn shard marker) no sim number reads, so the engine registers no aura for it by design | 61.74-70.26→61.74-70.26 | 0.429→0.429 | declared, matches |
 | SMRuinWarlock (Shadowburn talent) | 30 | Shadowburn | 1 | 17877 | 105.00→105.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | 8000→0 | unmodeled-duration | duration_ms: the client's duration belongs to a control or movement effect (slow, speed buff, stun, root, fear, silence, interrupt lockout, Shadowburn shard marker) no sim number reads, so the engine registers no aura for it by design | 65.11-74.09→65.11-74.09 | 0.429→0.429 | declared, matches |
 | SMRuinWarlock (Shadowburn talent) | 30 | Shadowburn | 2 | 18867 | 130.00→130.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 24→24 | 8000→0 | unmodeled-duration | duration_ms: the client's duration belongs to a control or movement effect (slow, speed buff, stun, root, fear, silence, interrupt lockout, Shadowburn shard marker) no sim number reads, so the engine registers no aura for it by design | 80.41-91.59→80.41-91.59 | 0.429→0.429 | declared, matches |

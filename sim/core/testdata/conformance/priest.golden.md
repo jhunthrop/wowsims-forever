@@ -94,11 +94,11 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 38 | Devouring Plague | 2 | 19276 | 350.00→350.00 | mana→mana | 24000→24000 | 0→0 | 1500→1500 | 28→28 | 24000→24000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 38 | Devouring Plague | 3 | 19277 | 495.00→495.00 | mana→mana | 24000→24000 | 0→0 | 1500→1500 | 36→36 | 24000→24000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 38 | Divine Grace | 0 | 1277374 | 0.00→0.00 | mana→none | 600000→600000 | 0→0 | 1500→1500 | 34→34 | n/a | match |  | 559.14-673.26→559.14-673.26 | 0.429→0.429 | declared, matches |
-| HealingPriest | 38 | Flash Heal | 1 | 2061 | 125.00→125.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 182.68-224.32→182.68-224.32 | 0.429 x0.9500→0.4075 | declared, matches |
+| HealingPriest | 38 | Flash Heal | 1 | 2061 | 125.00→125.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 182.68-224.32→182.68-224.32 | 0.429 x0.9500→0.4076 | declared, matches |
 | HealingPriest | 38 | Flash Heal | 2 | 9472 | 155.00→155.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 234.55-285.45→234.55-285.45 | 0.429→0.429 | declared, matches |
 | HealingPriest | 38 | Flash Heal | 3 | 9473 | 185.00→185.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 32→32 | n/a | match |  | 294.75-354.25→294.75-354.25 | 0.429→0.429 | declared, matches |
 | HealingPriest | 38 | Flash Heal | 4 | 9474 | 215.00→215.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 38→38 | n/a | match |  | 348.97-417.03→348.97-417.03 | 0.429→0.429 | declared, matches |
-| HealingPriest | 38 | Heal | 1 | 2054 | 155.00→155.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 16→16 | n/a | match |  | 259.75-300.25→259.75-300.25 | 0.857 x0.7500→0.6427 | declared, matches |
+| HealingPriest | 38 | Heal | 1 | 2054 | 155.00→155.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 16→16 | n/a | match |  | 259.75-300.25→259.75-300.25 | 0.857 x0.7500→0.6428 | declared, matches |
 | HealingPriest | 38 | Heal | 2 | 2055 | 205.00→205.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 22→22 | n/a | match |  | 363.25-415.75→363.25-415.75 | 0.857→0.857 | declared, matches |
 | HealingPriest | 38 | Heal | 3 | 6063 | 255.00→255.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 508.84-577.16→508.84-577.16 | 0.857→0.857 | declared, matches |
 | HealingPriest | 38 | Heal | 4 | 6064 | 305.00→305.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 34→34 | n/a | match |  | 628.40-709.60→628.40-709.60 | 0.857→0.857 | declared, matches |
@@ -110,13 +110,13 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 38 | Inner Fire | 2 | 7128 | 65.00→65.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 20→20 | 600000→600000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 38 | Inner Fire | 3 | 602 | 105.00→105.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 30→30 | 600000→600000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 38 | Lesser Heal | 1 | 2050 | 30.00→30.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 46.54-56.66→46.54-56.66 | 0.429 x0.0000→0.0000 | declared, matches |
-| HealingPriest | 38 | Lesser Heal | 2 | 2052 | 45.00→45.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 4→4 | n/a | match |  | 88.75-106.25→88.75-106.25 | 0.571 x0.1500→0.0856 | declared, matches |
+| HealingPriest | 38 | Lesser Heal | 2 | 2052 | 45.00→45.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 4→4 | n/a | match |  | 88.75-106.25→88.75-106.25 | 0.571 x0.1500→0.0857 | declared, matches |
 | HealingPriest | 38 | Lesser Heal | 3 | 2053 | 75.00→75.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 10→10 | n/a | match |  | 156.27-181.73→156.27-181.73 | 0.714 x0.4500→0.3213 | declared, matches |
 | HealingPriest | 38 | Mind Blast | 1 | 8092 | 50.00→50.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 10→10 | n/a | match |  | 39.95-44.05→39.95-44.05 | 0.429 x0.4500→0.1930 | declared, matches |
 | HealingPriest | 38 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.7500→0.3217 | declared, matches |
 | HealingPriest | 38 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429→0.429 | declared, matches |
 | HealingPriest | 38 | Mind Blast | 4 | 8104 | 150.00→150.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 28→28 | n/a | match |  | 153.41-162.59→153.41-162.59 | 0.429→0.429 | declared, matches |
-| HealingPriest | 38 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 196.08-208.73→196.08-208.72 | 0.429→0.429 | declared, matches |
+| HealingPriest | 38 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 196.08-208.73→196.07-208.72 | 0.429→0.429 | declared, matches |
 | HealingPriest | 38 | Power Word: Shield | 1 | 17 | 45.00→45.00 | mana→mana | 4000→4000 | 0→0 | 1500→1500 | 6→6 | 30000→30000 | match |  | 48.00-48.00→48.00-48.00 | 0.100 x0.2500→0.0250 | declared, matches |
 | HealingPriest | 38 | Power Word: Shield | 2 | 592 | 80.00→80.00 | mana→mana | 4000→4000 | 0→0 | 1500→1500 | 12→12 | 30000→30000 | match |  | 92.00-92.00→92.00-92.00 | 0.100 x0.5500→0.0550 | declared, matches |
 | HealingPriest | 38 | Power Word: Shield | 3 | 600 | 130.00→130.00 | mana→mana | 4000→4000 | 0→0 | 1500→1500 | 18→18 | 30000→30000 | match |  | 162.00-162.00→162.00-162.00 | 0.100 x0.8500→0.0850 | declared, matches |
@@ -153,7 +153,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 40 | Flash Heal | 4 | 9474 | 215.00→215.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 38→38 | n/a | match |  | 354.08-423.12→354.08-423.12 | 0.429→0.429 | declared, matches |
 | HealingPriest | 40 | Greater Heal | 1 | 2060 | 370.00→370.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 40→40 | n/a | match |  | 793.68-894.32→793.68-894.32 | 0.857→0.857 | declared, matches |
 | HealingPriest | 40 | Heal | 1 | 2054 | 155.00→155.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 16→16 | n/a | match |  | 259.75-300.25→259.75-300.25 | 0.857 x0.6500→0.5571 | declared, matches |
-| HealingPriest | 40 | Heal | 2 | 2055 | 205.00→205.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 22→22 | n/a | match |  | 363.25-415.75→363.25-415.75 | 0.857 x0.9500→0.8141 | declared, matches |
+| HealingPriest | 40 | Heal | 2 | 2055 | 205.00→205.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 22→22 | n/a | match |  | 363.25-415.75→363.25-415.75 | 0.857 x0.9500→0.8142 | declared, matches |
 | HealingPriest | 40 | Heal | 3 | 6063 | 255.00→255.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 508.84-577.16→508.84-577.16 | 0.857→0.857 | declared, matches |
 | HealingPriest | 40 | Heal | 4 | 6064 | 305.00→305.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 34→34 | n/a | match |  | 632.63-714.37→632.63-714.37 | 0.857→0.857 | declared, matches |
 | HealingPriest | 40 | Holy Fire | 1 | 14914 | 85.00→85.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 20→20 | 10000→10000 | match |  | 52.47-65.93→52.47-65.93 | 0.750 x0.8000→0.6000 | declared, matches |
@@ -168,9 +168,9 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 40 | Lesser Heal | 2 | 2052 | 45.00→45.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 4→4 | n/a | match |  | 88.75-106.25→88.75-106.25 | 0.571 x0.0500→0.0285 | declared, matches |
 | HealingPriest | 40 | Lesser Heal | 3 | 2053 | 75.00→75.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 10→10 | n/a | match |  | 156.27-181.73→156.27-181.73 | 0.714 x0.3500→0.2499 | declared, matches |
 | HealingPriest | 40 | Lightwell | 1 | 724 | 225.00→225.00 | mana→mana | 600000→600000 | 1500→1500 | 1500→1500 | 40→40 | 180000→180000 | match |  | n/a | n/a | n/a |
-| HealingPriest | 40 | Mind Blast | 1 | 8092 | 50.00→50.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 10→10 | n/a | match |  | 39.95-44.05→39.95-44.05 | 0.429 x0.3500→0.1501 | declared, matches |
+| HealingPriest | 40 | Mind Blast | 1 | 8092 | 50.00→50.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 10→10 | n/a | match |  | 39.95-44.05→39.95-44.05 | 0.429 x0.3500→0.1502 | declared, matches |
 | HealingPriest | 40 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.6500→0.2788 | declared, matches |
-| HealingPriest | 40 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429 x0.9500→0.4075 | declared, matches |
+| HealingPriest | 40 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429 x0.9500→0.4076 | declared, matches |
 | HealingPriest | 40 | Mind Blast | 4 | 8104 | 150.00→150.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 28→28 | n/a | match |  | 153.41-162.59→153.41-162.59 | 0.429→0.429 | declared, matches |
 | HealingPriest | 40 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 197.63-210.38→197.62-210.38 | 0.429→0.429 | declared, matches |
 | HealingPriest | 40 | Mind Blast | 6 | 8106 | 225.00→225.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 40→40 | n/a | match |  | 249.94-266.06→249.94-266.06 | 0.429→0.429 | declared, matches |
@@ -197,7 +197,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 40 | Shadow Word: Pain | 5 | 2767 | 230.00→230.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 34→34 | 18000→18000 | match |  | 48.00-48.00→48.00-48.00 | 0.200→0.200 | declared, matches |
 | HealingPriest | 40 | Shadowfiend | 0 | 401977 | 0.00→0.00 | mana→none | 300000→300000 | 0→0 | 1500→1500 | 1→1 | 15000→15000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 40 | Smite | 1 | 585 | 20.00→20.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 13.43-17.57→13.43-17.57 | 0.429 x0.0000→0.0000 | declared, matches |
-| HealingPriest | 40 | Smite | 2 | 591 | 30.00→30.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 6→6 | n/a | match |  | 25.45-31.55→25.45-31.55 | 0.571 x0.1500→0.0856 | declared, matches |
+| HealingPriest | 40 | Smite | 2 | 591 | 30.00→30.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 6→6 | n/a | match |  | 25.45-31.55→25.45-31.55 | 0.571 x0.1500→0.0857 | declared, matches |
 | HealingPriest | 40 | Smite | 3 | 598 | 60.00→60.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 14→14 | n/a | match |  | 44.22-50.78→44.22-50.78 | 0.714 x0.5500→0.3927 | declared, matches |
 | HealingPriest | 40 | Smite | 4 | 984 | 95.00→95.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 22→22 | n/a | match |  | 58.96-68.04→58.96-68.04 | 0.714 x0.9500→0.6783 | declared, matches |
 | HealingPriest | 40 | Smite | 5 | 1004 | 140.00→140.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 30→30 | n/a | match |  | 80.62-91.38→80.62-91.38 | 0.714→0.714 | declared, matches |
@@ -207,9 +207,9 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 50 | Devouring Plague | 3 | 19277 | 495.00→495.00 | mana→mana | 24000→24000 | 0→0 | 1500→1500 | 36→36 | 24000→24000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 50 | Devouring Plague | 4 | 19278 | 645.00→645.00 | mana→mana | 24000→24000 | 0→0 | 1500→1500 | 44→44 | 24000→24000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 50 | Divine Grace | 0 | 1277377 | 0.00→0.00 | mana→none | 600000→600000 | 0→0 | 1500→1500 | 50→50 | n/a | match |  | 1046.09-1239.91→1046.09-1239.91 | 0.429→0.429 | declared, matches |
-| HealingPriest | 50 | Flash Heal | 1 | 2061 | 125.00→125.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 182.68-224.32→182.68-224.32 | 0.429 x0.3500→0.1501 | declared, matches |
+| HealingPriest | 50 | Flash Heal | 1 | 2061 | 125.00→125.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 182.68-224.32→182.68-224.32 | 0.429 x0.3500→0.1502 | declared, matches |
 | HealingPriest | 50 | Flash Heal | 2 | 9472 | 155.00→155.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 234.55-285.45→234.55-285.45 | 0.429 x0.6500→0.2788 | declared, matches |
-| HealingPriest | 50 | Flash Heal | 3 | 9473 | 185.00→185.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 32→32 | n/a | match |  | 294.75-354.25→294.75-354.25 | 0.429 x0.9500→0.4075 | declared, matches |
+| HealingPriest | 50 | Flash Heal | 3 | 9473 | 185.00→185.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 32→32 | n/a | match |  | 294.75-354.25→294.75-354.25 | 0.429 x0.9500→0.4076 | declared, matches |
 | HealingPriest | 50 | Flash Heal | 4 | 9474 | 215.00→215.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 38→38 | n/a | match |  | 361.73-432.27→361.73-432.27 | 0.429→0.429 | declared, matches |
 | HealingPriest | 50 | Flash Heal | 5 | 10915 | 265.00→265.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 44→44 | n/a | match |  | 478.26-568.74→478.26-568.74 | 0.429→0.429 | declared, matches |
 | HealingPriest | 50 | Flash Heal | 6 | 10916 | 315.00→315.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 50→50 | n/a | match |  | 589.11-698.89→589.11-698.89 | 0.429→0.429 | declared, matches |
@@ -217,7 +217,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 50 | Greater Heal | 2 | 10963 | 455.00→455.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 46→46 | n/a | match |  | 1057.76-1186.64→1057.76-1186.64 | 0.857→0.857 | declared, matches |
 | HealingPriest | 50 | Heal | 1 | 2054 | 155.00→155.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 16→16 | n/a | match |  | 259.75-300.25→259.75-300.25 | 0.857 x0.1500→0.1285 | declared, matches |
 | HealingPriest | 50 | Heal | 2 | 2055 | 205.00→205.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 22→22 | n/a | match |  | 363.25-415.75→363.25-415.75 | 0.857 x0.4500→0.3856 | declared, matches |
-| HealingPriest | 50 | Heal | 3 | 6063 | 255.00→255.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 508.84-577.16→508.84-577.16 | 0.857 x0.7500→0.6427 | declared, matches |
+| HealingPriest | 50 | Heal | 3 | 6063 | 255.00→255.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 28→28 | n/a | match |  | 508.84-577.16→508.84-577.16 | 0.857 x0.7500→0.6428 | declared, matches |
 | HealingPriest | 50 | Heal | 4 | 6064 | 305.00→305.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 34→34 | n/a | match |  | 632.63-714.37→632.63-714.37 | 0.857→0.857 | declared, matches |
 | HealingPriest | 50 | Holy Fire | 1 | 14914 | 85.00→85.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 20→20 | 10000→10000 | match |  | 52.47-65.93→52.47-65.93 | 0.750 x0.3000→0.2250 | declared, matches |
 | HealingPriest | 50 | Holy Fire | 2 | 15262 | 95.00→95.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 24→24 | 10000→10000 | match |  | 63.47-79.33→63.47-79.33 | 0.750 x0.6000→0.4500 | declared, matches |
@@ -236,7 +236,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 50 | Lightwell | 1 | 724 | 225.00→225.00 | mana→mana | 600000→600000 | 1500→1500 | 1500→1500 | 40→40 | 180000→180000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 50 | Lightwell | 2 | 27870 | 295.00→295.00 | mana→mana | 600000→600000 | 1500→1500 | 1500→1500 | 50→50 | 180000→180000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 50 | Mind Blast | 1 | 8092 | 50.00→50.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 10→10 | n/a | match |  | 39.95-44.05→39.95-44.05 | 0.429 x0.0000→0.0000 | declared, matches |
-| HealingPriest | 50 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.1500→0.0643 | declared, matches |
+| HealingPriest | 50 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.1500→0.0644 | declared, matches |
 | HealingPriest | 50 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429 x0.4500→0.1930 | declared, matches |
 | HealingPriest | 50 | Mind Blast | 4 | 8104 | 150.00→150.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 28→28 | n/a | match |  | 153.41-162.59→153.41-162.59 | 0.429 x0.7500→0.3217 | declared, matches |
 | HealingPriest | 50 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 197.63-210.38→197.62-210.38 | 0.429→0.429 | declared, matches |
@@ -261,7 +261,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 50 | Renew | 6 | 6078 | 205.00→205.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 38→38 | 15000→15000 | match |  | 54.00-54.00→54.00-54.00 | 0.200→0.200 | declared, matches |
 | HealingPriest | 50 | Renew | 7 | 10927 | 250.00→250.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 44→44 | 15000→15000 | match |  | 74.00-74.00→74.00-74.00 | 0.200→0.200 | declared, matches |
 | HealingPriest | 50 | Renew | 8 | 10928 | 305.00→305.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 50→50 | 15000→15000 | match |  | 102.00-102.00→102.00-102.00 | 0.200→0.200 | declared, matches |
-| HealingPriest | 50 | Shadow Word: Death | 1 | 1309595 | 175.00→175.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 32→32 | n/a | match |  | 293.35-311.65→293.35-311.65 | 0.429 x0.9500→0.4075 | declared, matches |
+| HealingPriest | 50 | Shadow Word: Death | 1 | 1309595 | 175.00→175.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 32→32 | n/a | match |  | 293.35-311.65→293.35-311.65 | 0.429 x0.9500→0.4076 | declared, matches |
 | HealingPriest | 50 | Shadow Word: Death | 2 | 1309633 | 205.00→205.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | 368.02-390.98→368.02-390.98 | 0.429→0.429 | declared, matches |
 | HealingPriest | 50 | Shadow Word: Death | 3 | 1309635 | 250.00→250.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 48→48 | n/a | match |  | 395.08-419.72→395.08-419.72 | 0.429→0.429 | declared, matches |
 | HealingPriest | 50 | Shadow Word: Pain | 1 | 589 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 4→4 | 18000→18000 | match |  | 5.00-5.00→5.00-5.00 | 0.200 x0.0000→0.0000 | declared, matches |
@@ -287,13 +287,13 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HealingPriest | 60 | Devouring Plague | 6 | 19280 | 985.00→985.00 | mana→mana | 24000→24000 | 0→0 | 1500→1500 | 60→60 | 24000→24000 | match |  | n/a | n/a | n/a |
 | HealingPriest | 60 | Divine Grace | 0 | 1277378 | 0.00→0.00 | mana→none | 600000→600000 | 0→0 | 1500→1500 | 58→58 | n/a | match |  | 1284.00-1514.80→1284.00-1514.80 | 0.429→0.429 | declared, matches |
 | HealingPriest | 60 | Flash Heal | 1 | 2061 | 125.00→125.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 182.68-224.32→182.68-224.32 | 0.429 x0.0000→0.0000 | declared, matches |
-| HealingPriest | 60 | Flash Heal | 2 | 9472 | 155.00→155.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 234.55-285.45→234.55-285.45 | 0.429 x0.1500→0.0643 | declared, matches |
+| HealingPriest | 60 | Flash Heal | 2 | 9472 | 155.00→155.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 234.55-285.45→234.55-285.45 | 0.429 x0.1500→0.0644 | declared, matches |
 | HealingPriest | 60 | Flash Heal | 3 | 9473 | 185.00→185.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 32→32 | n/a | match |  | 294.75-354.25→294.75-354.25 | 0.429 x0.4500→0.1930 | declared, matches |
 | HealingPriest | 60 | Flash Heal | 4 | 9474 | 215.00→215.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 38→38 | n/a | match |  | 361.73-432.27→361.73-432.27 | 0.429 x0.7500→0.3217 | declared, matches |
 | HealingPriest | 60 | Flash Heal | 5 | 10915 | 265.00→265.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 44→44 | n/a | match |  | 478.26-568.74→478.26-568.74 | 0.429→0.429 | declared, matches |
 | HealingPriest | 60 | Flash Heal | 6 | 10916 | 315.00→315.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 50→50 | n/a | match |  | 606.04-718.96→606.04-718.96 | 0.429→0.429 | declared, matches |
 | HealingPriest | 60 | Flash Heal | 7 | 10917 | 380.00→380.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 56→56 | n/a | match |  | 772.36-911.24→772.36-911.24 | 0.429→0.429 | declared, matches |
-| HealingPriest | 60 | Greater Heal | 1 | 2060 | 370.00→370.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 40→40 | n/a | match |  | 817.66-921.34→817.66-921.34 | 0.857 x0.8500→0.7284 | declared, matches |
+| HealingPriest | 60 | Greater Heal | 1 | 2060 | 370.00→370.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 40→40 | n/a | match |  | 817.66-921.34→817.66-921.34 | 0.857 x0.8500→0.7285 | declared, matches |
 | HealingPriest | 60 | Greater Heal | 2 | 10963 | 455.00→455.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 46→46 | n/a | match |  | 1063.23-1192.77→1063.23-1192.77 | 0.857→0.857 | declared, matches |
 | HealingPriest | 60 | Greater Heal | 3 | 10964 | 545.00→545.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 52→52 | n/a | match |  | 1354.91-1517.09→1354.91-1517.09 | 0.857→0.857 | declared, matches |
 | HealingPriest | 60 | Greater Heal | 4 | 10965 | 655.00→655.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 58→58 | n/a | match |  | 1698.74-1895.26→1698.74-1895.26 | 0.857→0.857 | declared, matches |
@@ -429,7 +429,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | ShadowPriest | 38 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.7500→0.3217 | declared, matches |
 | ShadowPriest | 38 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 38 | Mind Blast | 4 | 8104 | 150.00→150.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 28→28 | n/a | match |  | 153.41-162.59→153.41-162.59 | 0.429→0.429 | declared, matches |
-| ShadowPriest | 38 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 196.08-208.73→196.08-208.72 | 0.429→0.429 | declared, matches |
+| ShadowPriest | 38 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 196.08-208.73→196.07-208.72 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 38 | Shadow Word: Death | 1 | 1309595 | 175.00→175.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 32→32 | n/a | match |  | 293.35-311.65→293.35-311.65 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 38 | Shadow Word: Pain | 1 | 589 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 4→4 | 18000→18000 | match |  | 5.00-5.00→5.00-5.00 | 0.200 x0.1500→0.0300 | declared, matches |
 | ShadowPriest | 38 | Shadow Word: Pain | 2 | 594 | 50.00→50.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 10→10 | 18000→18000 | match |  | 10.00-10.00→10.00-10.00 | 0.200 x0.4500→0.0900 | declared, matches |
@@ -453,9 +453,9 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | ShadowPriest | 40 | Holy Fire | 2 | 15262 | 95.00→95.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 24→24 | 10000→10000 | match |  | 63.47-79.33→63.47-79.33 | 0.750→0.750 | declared, matches |
 | ShadowPriest | 40 | Holy Fire | 3 | 15263 | 125.00→125.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 30→30 | 10000→10000 | match |  | 78.85-99.15→78.85-99.15 | 0.750→0.750 | declared, matches |
 | ShadowPriest | 40 | Holy Fire | 4 | 15264 | 145.00→145.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 36→36 | 10000→10000 | match |  | 86.47-109.53→86.47-109.53 | 0.750→0.750 | declared, matches |
-| ShadowPriest | 40 | Mind Blast | 1 | 8092 | 50.00→50.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 10→10 | n/a | match |  | 39.95-44.05→39.95-44.05 | 0.429 x0.3500→0.1501 | declared, matches |
+| ShadowPriest | 40 | Mind Blast | 1 | 8092 | 50.00→50.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 10→10 | n/a | match |  | 39.95-44.05→39.95-44.05 | 0.429 x0.3500→0.1502 | declared, matches |
 | ShadowPriest | 40 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.6500→0.2788 | declared, matches |
-| ShadowPriest | 40 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429 x0.9500→0.4075 | declared, matches |
+| ShadowPriest | 40 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429 x0.9500→0.4076 | declared, matches |
 | ShadowPriest | 40 | Mind Blast | 4 | 8104 | 150.00→150.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 28→28 | n/a | match |  | 153.41-162.59→153.41-162.59 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 40 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 197.63-210.38→197.62-210.38 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 40 | Mind Blast | 6 | 8106 | 225.00→225.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 40→40 | n/a | match |  | 249.94-266.06→249.94-266.06 | 0.429→0.429 | declared, matches |
@@ -468,7 +468,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | ShadowPriest | 40 | Shadow Word: Pain | 5 | 2767 | 230.00→230.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 34→34 | 18000→18000 | match |  | 48.00-48.00→48.00-48.00 | 0.200→0.200 | declared, matches |
 | ShadowPriest | 40 | Shadowfiend | 0 | 401977 | 0.00→0.00 | mana→none | 300000→300000 | 0→0 | 1500→1500 | 1→1 | 15000→15000 | match |  | n/a | n/a | n/a |
 | ShadowPriest | 40 | Smite | 1 | 585 | 20.00→20.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 13.43-17.57→13.43-17.57 | 0.429 x0.0000→0.0000 | declared, matches |
-| ShadowPriest | 40 | Smite | 2 | 591 | 30.00→30.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 6→6 | n/a | match |  | 25.45-31.55→25.45-31.55 | 0.571 x0.1500→0.0856 | declared, matches |
+| ShadowPriest | 40 | Smite | 2 | 591 | 30.00→30.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 6→6 | n/a | match |  | 25.45-31.55→25.45-31.55 | 0.571 x0.1500→0.0857 | declared, matches |
 | ShadowPriest | 40 | Smite | 3 | 598 | 60.00→60.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 14→14 | n/a | match |  | 44.22-50.78→44.22-50.78 | 0.714 x0.5500→0.3927 | declared, matches |
 | ShadowPriest | 40 | Smite | 4 | 984 | 95.00→95.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 22→22 | n/a | match |  | 58.96-68.04→58.96-68.04 | 0.714 x0.9500→0.6783 | declared, matches |
 | ShadowPriest | 40 | Smite | 5 | 1004 | 140.00→140.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 30→30 | n/a | match |  | 80.62-91.38→80.62-91.38 | 0.714→0.714 | declared, matches |
@@ -488,13 +488,13 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | ShadowPriest | 50 | Holy Fire | 5 | 15265 | 170.00→170.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 42→42 | 10000→10000 | match |  | 101.56-128.44→101.56-128.44 | 0.750→0.750 | declared, matches |
 | ShadowPriest | 50 | Holy Fire | 6 | 15266 | 200.00→200.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 48→48 | 10000→10000 | match |  | 125.59-159.21→125.59-159.21 | 0.750→0.750 | declared, matches |
 | ShadowPriest | 50 | Mind Blast | 1 | 8092 | 50.00→50.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 10→10 | n/a | match |  | 39.95-44.05→39.95-44.05 | 0.429 x0.0000→0.0000 | declared, matches |
-| ShadowPriest | 50 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.1500→0.0643 | declared, matches |
+| ShadowPriest | 50 | Mind Blast | 2 | 8102 | 80.00→80.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 16→16 | n/a | match |  | 69.60-75.40→69.60-75.40 | 0.429 x0.1500→0.0644 | declared, matches |
 | ShadowPriest | 50 | Mind Blast | 3 | 8103 | 110.00→110.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 22→22 | n/a | match |  | 102.83-110.17→102.83-110.17 | 0.429 x0.4500→0.1930 | declared, matches |
 | ShadowPriest | 50 | Mind Blast | 4 | 8104 | 150.00→150.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 28→28 | n/a | match |  | 153.41-162.59→153.41-162.59 | 0.429 x0.7500→0.3217 | declared, matches |
 | ShadowPriest | 50 | Mind Blast | 5 | 8105 | 185.00→185.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 197.63-210.38→197.62-210.38 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 50 | Mind Blast | 6 | 8106 | 225.00→225.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 40→40 | n/a | match |  | 259.14-275.86→259.14-275.86 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 50 | Mind Blast | 7 | 10945 | 265.00→265.00 | mana→mana | 8000→8000 | 1500→1500 | 1500→1500 | 46→46 | n/a | match |  | 323.06-341.74→323.06-341.74 | 0.429→0.429 | declared, matches |
-| ShadowPriest | 50 | Shadow Word: Death | 1 | 1309595 | 175.00→175.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 32→32 | n/a | match |  | 293.35-311.65→293.35-311.65 | 0.429 x0.9500→0.4075 | declared, matches |
+| ShadowPriest | 50 | Shadow Word: Death | 1 | 1309595 | 175.00→175.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 32→32 | n/a | match |  | 293.35-311.65→293.35-311.65 | 0.429 x0.9500→0.4076 | declared, matches |
 | ShadowPriest | 50 | Shadow Word: Death | 2 | 1309633 | 205.00→205.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | 368.02-390.98→368.02-390.98 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 50 | Shadow Word: Death | 3 | 1309635 | 250.00→250.00 | mana→mana | 18000→18000 | 0→0 | 1500→1500 | 48→48 | n/a | match |  | 395.08-419.72→395.08-419.72 | 0.429→0.429 | declared, matches |
 | ShadowPriest | 50 | Shadow Word: Pain | 1 | 589 | 25.00→25.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 4→4 | 18000→18000 | match |  | 5.00-5.00→5.00-5.00 | 0.200 x0.0000→0.0000 | declared, matches |

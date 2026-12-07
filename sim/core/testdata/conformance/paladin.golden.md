@@ -134,10 +134,10 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HolyPaladin | 38 | Consecration | 2 | 20116 | 235.00→235.00 | mana→mana | 8000→8000 | 0→0 | 1500→1500 | 30→30 | 8000→8000 | match |  | n/a | n/a | n/a |
 | HolyPaladin | 38 | Divine Protection | 0 | 5573 | 35.00→35.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 18→18 | 8000→8000 | match |  | n/a | n/a | n/a |
 | HolyPaladin | 38 | Divine Shield | 0 | 642 | 75.00→75.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 34→34 | 10000→10000 | match |  | n/a | n/a | n/a |
-| HolyPaladin | 38 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.9500→0.4075 | declared, matches |
+| HolyPaladin | 38 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.9500→0.4076 | declared, matches |
 | HolyPaladin | 38 | Exorcism | 2 | 5614 | 135.00→135.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 28→28 | n/a | match |  | 139.80-158.20→139.80-158.20 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 38 | Exorcism | 3 | 5615 | 180.00→180.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 36→36 | n/a | match |  | 193.52-218.48→193.52-218.48 | 0.429→0.429 | declared, matches |
-| HolyPaladin | 38 | Flash of Light | 1 | 19750 | 35.00→35.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 47.19-54.81→47.19-54.81 | 0.429 x0.9500→0.4075 | declared, matches |
+| HolyPaladin | 38 | Flash of Light | 1 | 19750 | 35.00→35.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 47.19-54.81→47.19-54.81 | 0.429 x0.9500→0.4076 | declared, matches |
 | HolyPaladin | 38 | Flash of Light | 2 | 19939 | 50.00→50.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 67.57-77.43→67.57-77.43 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 38 | Flash of Light | 3 | 19940 | 70.00→70.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 101.12-113.68→101.12-113.68 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 38 | Holy Light | 1 | 635 | 35.00→35.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 1→1 | n/a | match |  | 41.90-50.50→41.90-50.50 | 0.714 x0.0000→0.0000 | declared, matches |
@@ -287,11 +287,11 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HolyPaladin | 50 | Consecration | 4 | 20923 | 435.00→435.00 | mana→mana | 8000→8000 | 0→0 | 1500→1500 | 50→50 | 8000→8000 | match |  | n/a | n/a | n/a |
 | HolyPaladin | 50 | Divine Protection | 0 | 5573 | 35.00→35.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 18→18 | 8000→8000 | match |  | n/a | n/a | n/a |
 | HolyPaladin | 50 | Divine Shield | 0 | 1020 | 110.00→110.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 50→50 | 12000→12000 | match |  | n/a | n/a | n/a |
-| HolyPaladin | 50 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.3500→0.1501 | declared, matches |
+| HolyPaladin | 50 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.3500→0.1502 | declared, matches |
 | HolyPaladin | 50 | Exorcism | 2 | 5614 | 135.00→135.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 28→28 | n/a | match |  | 139.80-158.20→139.80-158.20 | 0.429 x0.7500→0.3217 | declared, matches |
 | HolyPaladin | 50 | Exorcism | 3 | 5615 | 180.00→180.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 36→36 | n/a | match |  | 199.15-224.85→199.15-224.85 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 50 | Exorcism | 4 | 10312 | 235.00→235.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 44→44 | n/a | match |  | 285.18-320.82→285.18-320.82 | 0.429→0.429 | declared, matches |
-| HolyPaladin | 50 | Flash of Light | 1 | 19750 | 35.00→35.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 47.19-54.81→47.19-54.81 | 0.429 x0.3500→0.1501 | declared, matches |
+| HolyPaladin | 50 | Flash of Light | 1 | 19750 | 35.00→35.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 47.19-54.81→47.19-54.81 | 0.429 x0.3500→0.1502 | declared, matches |
 | HolyPaladin | 50 | Flash of Light | 2 | 19939 | 50.00→50.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 67.57-77.43→67.57-77.43 | 0.429 x0.6500→0.2788 | declared, matches |
 | HolyPaladin | 50 | Flash of Light | 3 | 19940 | 70.00→70.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 102.63-115.37→102.63-115.37 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 50 | Flash of Light | 4 | 19941 | 90.00→90.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 42→42 | n/a | match |  | 151.28-169.72→151.28-169.72 | 0.429→0.429 | declared, matches |
@@ -405,9 +405,9 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HolyPaladin | 60 | Exorcism | 5 | 10313 | 285.00→285.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 52→52 | n/a | match |  | 376.00-420.00→376.00-420.00 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 60 | Exorcism | 6 | 10314 | 345.00→345.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 60→60 | n/a | match |  | 474.74-529.26→474.74-529.26 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 60 | Flash of Light | 1 | 19750 | 35.00→35.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 20→20 | n/a | match |  | 47.19-54.81→47.19-54.81 | 0.429 x0.0000→0.0000 | declared, matches |
-| HolyPaladin | 60 | Flash of Light | 2 | 19939 | 50.00→50.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 67.57-77.43→67.57-77.43 | 0.429 x0.1500→0.0643 | declared, matches |
+| HolyPaladin | 60 | Flash of Light | 2 | 19939 | 50.00→50.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 26→26 | n/a | match |  | 67.57-77.43→67.57-77.43 | 0.429 x0.1500→0.0644 | declared, matches |
 | HolyPaladin | 60 | Flash of Light | 3 | 19940 | 70.00→70.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 34→34 | n/a | match |  | 102.63-115.37→102.63-115.37 | 0.429 x0.5500→0.2359 | declared, matches |
-| HolyPaladin | 60 | Flash of Light | 4 | 19941 | 90.00→90.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 42→42 | n/a | match |  | 151.28-169.72→151.28-169.72 | 0.429 x0.9500→0.4075 | declared, matches |
+| HolyPaladin | 60 | Flash of Light | 4 | 19941 | 90.00→90.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 42→42 | n/a | match |  | 151.28-169.72→151.28-169.72 | 0.429 x0.9500→0.4076 | declared, matches |
 | HolyPaladin | 60 | Flash of Light | 5 | 19942 | 115.00→115.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 50→50 | n/a | match |  | 220.77-247.23→220.77-247.23 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 60 | Flash of Light | 6 | 19943 | 140.00→140.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 58→58 | n/a | match |  | 291.22-325.18→291.22-325.18 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 60 | Greater Blessing of Kings | 0 | 25898 | 150.00→150.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 60→60 | 3600000→3600000 | match |  | n/a | n/a | n/a |
@@ -416,7 +416,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | HolyPaladin | 60 | Greater Blessing of Wisdom | 1 | 25894 | 230.00→230.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 54→54 | 3600000→3600000 | match |  | n/a | n/a | n/a |
 | HolyPaladin | 60 | Greater Blessing of Wisdom | 2 | 25918 | 250.00→250.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 60→60 | 3600000→3600000 | match |  | n/a | n/a | n/a |
 | HolyPaladin | 60 | Hammer of Wrath | 1 | 24275 | 295.00→295.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 44→44 | n/a | match |  | 285.00-315.00→285.00-315.00 | 0.429→0.429 | declared, matches |
-| HolyPaladin | 60 | Hammer of Wrath | 2 | 24274 | 360.00→360.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 52→52 | n/a | match |  | 381.42-421.58→381.42-421.58 | 0.429→0.429 | declared, matches |
+| HolyPaladin | 60 | Hammer of Wrath | 2 | 24274 | 360.00→360.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 52→52 | n/a | match |  | 381.42-421.58→381.43-421.57 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 60 | Hammer of Wrath | 3 | 24239 | 425.00→425.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 60→60 | n/a | match |  | 473.57-522.43→473.57-522.43 | 0.429→0.429 | declared, matches |
 | HolyPaladin | 60 | Hammer of the Righteous | 0 | 407632 | 90.72 (6% base mana)→90.72 | mana→mana | 6000→6000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | 1.00-1.00→1.00-1.00 | 0.214 (convention)→0.000 | declared, matches |
 | HolyPaladin | 60 | Holy Light | 1 | 635 | 35.00→35.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 1→1 | n/a | match |  | 41.90-50.50→41.90-50.50 | 0.714 x0.0000→0.0000 | declared, matches |
@@ -625,7 +625,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | ProtectionPaladin | 38 | Consecration | 2 | 20116 | 235.00→235.00 | mana→mana | 8000→8000 | 0→0 | 1500→1500 | 30→30 | 8000→8000 | match |  | n/a | n/a | n/a |
 | ProtectionPaladin | 38 | Divine Protection | 0 | 5573 | 35.00→35.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 18→18 | 8000→8000 | match |  | n/a | n/a | n/a |
 | ProtectionPaladin | 38 | Divine Shield | 0 | 642 | 75.00→75.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 34→34 | 10000→10000 | match |  | n/a | n/a | n/a |
-| ProtectionPaladin | 38 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.9500→0.4075 | declared, matches |
+| ProtectionPaladin | 38 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.9500→0.4076 | declared, matches |
 | ProtectionPaladin | 38 | Exorcism | 2 | 5614 | 135.00→135.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 28→28 | n/a | match |  | 139.80-158.20→139.80-158.20 | 0.429→0.429 | declared, matches |
 | ProtectionPaladin | 38 | Exorcism | 3 | 5615 | 180.00→180.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 36→36 | n/a | match |  | 193.52-218.48→193.52-218.48 | 0.429→0.429 | declared, matches |
 | ProtectionPaladin | 38 | Holy Strike | 1 | 679 | 5.00→5.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 6→6 | n/a | match |  | n/a | n/a | n/a |
@@ -760,7 +760,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | ProtectionPaladin | 50 | Consecration | 4 | 20923 | 435.00→435.00 | mana→mana | 8000→8000 | 0→0 | 1500→1500 | 50→50 | 8000→8000 | match |  | n/a | n/a | n/a |
 | ProtectionPaladin | 50 | Divine Protection | 0 | 5573 | 35.00→35.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 18→18 | 8000→8000 | match |  | n/a | n/a | n/a |
 | ProtectionPaladin | 50 | Divine Shield | 0 | 1020 | 110.00→110.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 50→50 | 12000→12000 | match |  | n/a | n/a | n/a |
-| ProtectionPaladin | 50 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.3500→0.1501 | declared, matches |
+| ProtectionPaladin | 50 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.3500→0.1502 | declared, matches |
 | ProtectionPaladin | 50 | Exorcism | 2 | 5614 | 135.00→135.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 28→28 | n/a | match |  | 139.80-158.20→139.80-158.20 | 0.429 x0.7500→0.3217 | declared, matches |
 | ProtectionPaladin | 50 | Exorcism | 3 | 5615 | 180.00→180.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 36→36 | n/a | match |  | 199.15-224.85→199.15-224.85 | 0.429→0.429 | declared, matches |
 | ProtectionPaladin | 50 | Exorcism | 4 | 10312 | 235.00→235.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 44→44 | n/a | match |  | 285.18-320.82→285.18-320.82 | 0.429→0.429 | declared, matches |
@@ -871,7 +871,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | ProtectionPaladin | 60 | Greater Blessing of Wisdom | 1 | 25894 | 230.00→230.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 54→54 | 3600000→3600000 | match |  | n/a | n/a | n/a |
 | ProtectionPaladin | 60 | Greater Blessing of Wisdom | 2 | 25918 | 250.00→250.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 60→60 | 3600000→3600000 | match |  | n/a | n/a | n/a |
 | ProtectionPaladin | 60 | Hammer of Wrath | 1 | 24275 | 295.00→295.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 44→44 | n/a | match |  | 285.00-315.00→285.00-315.00 | 0.429→0.429 | declared, matches |
-| ProtectionPaladin | 60 | Hammer of Wrath | 2 | 24274 | 360.00→360.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 52→52 | n/a | match |  | 381.42-421.58→381.42-421.58 | 0.429→0.429 | declared, matches |
+| ProtectionPaladin | 60 | Hammer of Wrath | 2 | 24274 | 360.00→360.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 52→52 | n/a | match |  | 381.42-421.58→381.43-421.57 | 0.429→0.429 | declared, matches |
 | ProtectionPaladin | 60 | Hammer of Wrath | 3 | 24239 | 425.00→425.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 60→60 | n/a | match |  | 473.57-522.43→473.57-522.43 | 0.429→0.429 | declared, matches |
 | ProtectionPaladin | 60 | Hammer of the Righteous | 0 | 407632 | 90.72 (6% base mana)→90.72 | mana→mana | 6000→6000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | 1.00-1.00→1.00-1.00 | 0.214 (convention)→0.000 | declared, matches |
 | ProtectionPaladin | 60 | Holy Strike | 1 | 679 | 5.00→5.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 6→6 | n/a | match |  | n/a | n/a | n/a |
@@ -1071,7 +1071,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | RetributionPaladin | 38 | Consecration | 2 | 20116 | 235.00→235.00 | mana→mana | 8000→8000 | 0→0 | 1500→1500 | 30→30 | 8000→8000 | match |  | n/a | n/a | n/a |
 | RetributionPaladin | 38 | Divine Protection | 0 | 5573 | 35.00→35.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 18→18 | 8000→8000 | match |  | n/a | n/a | n/a |
 | RetributionPaladin | 38 | Divine Shield | 0 | 642 | 75.00→75.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 34→34 | 10000→10000 | match |  | n/a | n/a | n/a |
-| RetributionPaladin | 38 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.9500→0.4075 | declared, matches |
+| RetributionPaladin | 38 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.9500→0.4076 | declared, matches |
 | RetributionPaladin | 38 | Exorcism | 2 | 5614 | 135.00→135.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 28→28 | n/a | match |  | 139.80-158.20→139.80-158.20 | 0.429→0.429 | declared, matches |
 | RetributionPaladin | 38 | Exorcism | 3 | 5615 | 180.00→180.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 36→36 | n/a | match |  | 193.52-218.48→193.52-218.48 | 0.429→0.429 | declared, matches |
 | RetributionPaladin | 38 | Holy Strike | 1 | 679 | 5.00→5.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 6→6 | n/a | match |  | n/a | n/a | n/a |
@@ -1206,7 +1206,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | RetributionPaladin | 50 | Consecration | 4 | 20923 | 435.00→435.00 | mana→mana | 8000→8000 | 0→0 | 1500→1500 | 50→50 | 8000→8000 | match |  | n/a | n/a | n/a |
 | RetributionPaladin | 50 | Divine Protection | 0 | 5573 | 35.00→35.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 18→18 | 8000→8000 | match |  | n/a | n/a | n/a |
 | RetributionPaladin | 50 | Divine Shield | 0 | 1020 | 110.00→110.00 | mana→mana | 300000→300000 | 0→0 | 1500→1500 | 50→50 | 12000→12000 | match |  | n/a | n/a | n/a |
-| RetributionPaladin | 50 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.3500→0.1501 | declared, matches |
+| RetributionPaladin | 50 | Exorcism | 1 | 879 | 85.00→85.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 20→20 | n/a | match |  | 79.33-90.67→79.33-90.67 | 0.429 x0.3500→0.1502 | declared, matches |
 | RetributionPaladin | 50 | Exorcism | 2 | 5614 | 135.00→135.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 28→28 | n/a | match |  | 139.80-158.20→139.80-158.20 | 0.429 x0.7500→0.3217 | declared, matches |
 | RetributionPaladin | 50 | Exorcism | 3 | 5615 | 180.00→180.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 36→36 | n/a | match |  | 199.15-224.85→199.15-224.85 | 0.429→0.429 | declared, matches |
 | RetributionPaladin | 50 | Exorcism | 4 | 10312 | 235.00→235.00 | mana→mana | 15000→15000 | 0→0 | 1500→1500 | 44→44 | n/a | match |  | 285.18-320.82→285.18-320.82 | 0.429→0.429 | declared, matches |
@@ -1317,7 +1317,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | RetributionPaladin | 60 | Greater Blessing of Wisdom | 1 | 25894 | 230.00→230.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 54→54 | 3600000→3600000 | match |  | n/a | n/a | n/a |
 | RetributionPaladin | 60 | Greater Blessing of Wisdom | 2 | 25918 | 250.00→250.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 60→60 | 3600000→3600000 | match |  | n/a | n/a | n/a |
 | RetributionPaladin | 60 | Hammer of Wrath | 1 | 24275 | 295.00→295.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 44→44 | n/a | match |  | 285.00-315.00→285.00-315.00 | 0.429→0.429 | declared, matches |
-| RetributionPaladin | 60 | Hammer of Wrath | 2 | 24274 | 360.00→360.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 52→52 | n/a | match |  | 381.42-421.58→381.42-421.58 | 0.429→0.429 | declared, matches |
+| RetributionPaladin | 60 | Hammer of Wrath | 2 | 24274 | 360.00→360.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 52→52 | n/a | match |  | 381.42-421.58→381.43-421.57 | 0.429→0.429 | declared, matches |
 | RetributionPaladin | 60 | Hammer of Wrath | 3 | 24239 | 425.00→425.00 | mana→mana | 6000→6000 | 1000→1000 | 1000→1000 | 60→60 | n/a | match |  | 473.57-522.43→473.57-522.43 | 0.429→0.429 | declared, matches |
 | RetributionPaladin | 60 | Hammer of the Righteous | 0 | 407632 | 90.72 (6% base mana)→90.72 | mana→mana | 6000→6000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | 1.00-1.00→1.00-1.00 | 0.214 (convention)→0.000 | declared, matches |
 | RetributionPaladin | 60 | Holy Strike | 1 | 679 | 5.00→5.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 6→6 | n/a | match |  | n/a | n/a | n/a |
@@ -1429,7 +1429,7 @@ Each spell below is built with exactly one point in the single talent that grant
 | HolyPaladin (Holy Shock talent) | 40 | Holy Shock | 0 | 1311606 | 160.00→160.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 30→30 | n/a | match |  | n/a | n/a | n/a |
 | HolyPaladin (Holy Shock talent) | 40 | Holy Shock | 1 | 20473 | 225.00→225.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | n/a | n/a | n/a |
 | HolyPaladin (Holy Shock talent) | 40 | Holy Shock | 1 | 25914 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 40→40 | n/a | match |  | 179.94-194.06→179.94-194.06 | 0.429→0.429 | declared, matches |
-| HolyPaladin (Holy Shock talent) | 50 | Holy Shock | 0 | 1311605 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 30→30 | n/a | match |  | 131.83-142.17→131.83-142.17 | 0.429 x0.9500→0.4075 | declared, matches |
+| HolyPaladin (Holy Shock talent) | 50 | Holy Shock | 0 | 1311605 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 30→30 | n/a | match |  | 131.83-142.17→131.83-142.17 | 0.429 x0.9500→0.4076 | declared, matches |
 | HolyPaladin (Holy Shock talent) | 50 | Holy Shock | 0 | 1311606 | 160.00→160.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 30→30 | n/a | match |  | n/a | n/a | n/a |
 | HolyPaladin (Holy Shock talent) | 50 | Holy Shock | 1 | 20473 | 225.00→225.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | n/a | n/a | n/a |
 | HolyPaladin (Holy Shock talent) | 50 | Holy Shock | 1 | 25914 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 40→40 | n/a | match |  | 179.94-194.06→179.94-194.06 | 0.429→0.429 | declared, matches |
@@ -1438,7 +1438,7 @@ Each spell below is built with exactly one point in the single talent that grant
 | HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 0 | 1311605 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 30→30 | n/a | match |  | 131.83-142.17→131.83-142.17 | 0.429 x0.4500→0.1930 | declared, matches |
 | HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 0 | 1311606 | 160.00→160.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 30→30 | n/a | match |  | n/a | n/a | n/a |
 | HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 1 | 20473 | 225.00→225.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 40→40 | n/a | match |  | n/a | n/a | n/a |
-| HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 1 | 25914 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 40→40 | n/a | match |  | 179.94-194.06→179.94-194.06 | 0.429 x0.9500→0.4075 | declared, matches |
+| HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 1 | 25914 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 40→40 | n/a | match |  | 179.94-194.06→179.94-194.06 | 0.429 x0.9500→0.4076 | declared, matches |
 | HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 2 | 20929 | 275.00→275.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 48→48 | n/a | match |  | n/a | n/a | n/a |
 | HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 2 | 25913 | 0.00→0.00 | mana→none | 0→0 | 0→0 | 0→0 | 48→48 | n/a | match |  | 265.53-286.47→265.53-286.47 | 0.429→0.429 | declared, matches |
 | HolyPaladin (Holy Shock talent) | 60 | Holy Shock | 3 | 20930 | 325.00→325.00 | mana→mana | 10000→10000 | 0→0 | 1500→1500 | 56→56 | n/a | match |  | n/a | n/a | n/a |

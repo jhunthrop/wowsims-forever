@@ -47,7 +47,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | BalanceDruid | 30 | Shred | 0 | 6800 | 60.00→60.00 | energy→energy | 0→0 | 0→0 | 1000→1000 | 30→30 | n/a | match |  | n/a | n/a | n/a |
 | BalanceDruid | 30 | Starfire | 1 | 2912 | 95.00→95.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 20→20 | n/a | match |  | 109.68-134.32→109.68-134.32 | 1.000→1.000 | declared, matches |
 | BalanceDruid | 30 | Starfire | 2 | 8949 | 135.00→135.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 26→26 | n/a | match |  | 146.37-178.43→146.37-178.43 | 1.000→1.000 | declared, matches |
-| BalanceDruid | 30 | Wrath | 1 | 5176 | 10.00→10.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 14.58-17.02→14.58-17.02 | 0.429 x0.3500→0.1501 | declared, matches |
+| BalanceDruid | 30 | Wrath | 1 | 5176 | 10.00→10.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 14.58-17.02→14.58-17.02 | 0.429 x0.3500→0.1502 | declared, matches |
 | BalanceDruid | 30 | Wrath | 2 | 5177 | 20.00→20.00 | mana→mana | 0→0 | 1700→1700 | 1500→1500 | 6→6 | n/a | match |  | 21.11-24.49→21.11-24.49 | 0.486 x0.7000→0.3402 | declared, matches |
 | BalanceDruid | 30 | Wrath | 3 | 5178 | 40.00→40.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 14→14 | n/a | match |  | 30.25-35.75→30.25-35.75 | 0.571→0.571 | declared, matches |
 | BalanceDruid | 30 | Wrath | 4 | 5179 | 50.00→50.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 22→22 | n/a | match |  | 37.61-43.59→37.61-43.59 | 0.571→0.571 | declared, matches |
@@ -267,7 +267,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | FeralDruid | 30 | Shred | 0 | 6800 | 60.00→60.00 | energy→energy | 0→0 | 0→0 | 1000→1000 | 30→30 | n/a | match |  | n/a | n/a | n/a |
 | FeralDruid | 30 | Starfire | 1 | 2912 | 95.00→95.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 20→20 | n/a | match |  | 109.68-134.32→109.68-134.32 | 1.000→1.000 | declared, matches |
 | FeralDruid | 30 | Starfire | 2 | 8949 | 135.00→135.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 26→26 | n/a | match |  | 146.37-178.43→146.37-178.43 | 1.000→1.000 | declared, matches |
-| FeralDruid | 30 | Wrath | 1 | 5176 | 10.00→10.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 14.58-17.02→14.58-17.02 | 0.429 x0.3500→0.1501 | declared, matches |
+| FeralDruid | 30 | Wrath | 1 | 5176 | 10.00→10.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 14.58-17.02→14.58-17.02 | 0.429 x0.3500→0.1502 | declared, matches |
 | FeralDruid | 30 | Wrath | 2 | 5177 | 20.00→20.00 | mana→mana | 0→0 | 1700→1700 | 1500→1500 | 6→6 | n/a | match |  | 21.11-24.49→21.11-24.49 | 0.486 x0.7000→0.3402 | declared, matches |
 | FeralDruid | 30 | Wrath | 3 | 5178 | 40.00→40.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 14→14 | n/a | match |  | 30.25-35.75→30.25-35.75 | 0.571→0.571 | declared, matches |
 | FeralDruid | 30 | Wrath | 4 | 5179 | 50.00→50.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 22→22 | n/a | match |  | 37.61-43.59→37.61-43.59 | 0.571→0.571 | declared, matches |
@@ -418,8 +418,8 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | RestorationDruid | 20 | Rejuvenation | 3 | 1430 | 75.00→75.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 16→16 | 12000→12000 | match |  | 23.00-23.00→23.00-23.00 | 0.200→0.200 | declared, matches |
 | RestorationDruid | 30 | Faerie Fire | 0 | 9907 | 115.00→115.00 | mana→mana | 0→0 | 0→0 | 1500→1500 | 54→54 | 40000→40000 | match |  | n/a | n/a | n/a |
 | RestorationDruid | 30 | Faerie Fire | 2 | 778 | 75.00→0.00 | mana→none | 0→6000 | 0→0 | 1500→1000 | 30→30 | 40000→40000 | mismatch | cost 75.00->0.00; cost_type mana->none; cooldown_ms 0->6000; gcd_ms 1500->1000 | n/a | n/a | n/a |
-| RestorationDruid | 30 | Healing Touch | 1 | 5185 | 25.00→25.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 39.69-54.71→39.69-54.71 | 0.429 x0.3500→0.1501 | declared, matches |
-| RestorationDruid | 30 | Healing Touch | 2 | 5186 | 55.00→55.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 8→8 | n/a | match |  | 93.72-119.28→93.72-119.28 | 0.571 x0.7500→0.4282 | declared, matches |
+| RestorationDruid | 30 | Healing Touch | 1 | 5185 | 25.00→25.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 39.69-54.71→39.69-54.71 | 0.429 x0.3500→0.1502 | declared, matches |
+| RestorationDruid | 30 | Healing Touch | 2 | 5186 | 55.00→55.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 8→8 | n/a | match |  | 93.72-119.28→93.72-119.28 | 0.571 x0.7500→0.4283 | declared, matches |
 | RestorationDruid | 30 | Healing Touch | 3 | 5187 | 110.00→110.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 14→14 | n/a | match |  | 187.43-233.57→187.43-233.57 | 0.714→0.714 | declared, matches |
 | RestorationDruid | 30 | Healing Touch | 4 | 5188 | 190.00→190.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 337.39-413.61→337.39-413.61 | 0.857→0.857 | declared, matches |
 | RestorationDruid | 30 | Healing Touch | 5 | 5189 | 280.00→280.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 26→26 | n/a | match |  | 506.03-613.97→506.03-613.97 | 1.000→1.000 | declared, matches |
@@ -438,7 +438,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | RestorationDruid | 38 | Healing Touch | 1 | 5185 | 25.00→25.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 39.69-54.71→39.69-54.71 | 0.429 x0.0000→0.0000 | declared, matches |
 | RestorationDruid | 38 | Healing Touch | 2 | 5186 | 55.00→55.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 8→8 | n/a | match |  | 93.72-119.28→93.72-119.28 | 0.571 x0.3500→0.1998 | declared, matches |
 | RestorationDruid | 38 | Healing Touch | 3 | 5187 | 110.00→110.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 14→14 | n/a | match |  | 187.43-233.57→187.43-233.57 | 0.714 x0.6500→0.4641 | declared, matches |
-| RestorationDruid | 38 | Healing Touch | 4 | 5188 | 190.00→190.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 337.39-413.61→337.39-413.61 | 0.857 x0.9500→0.8141 | declared, matches |
+| RestorationDruid | 38 | Healing Touch | 4 | 5188 | 190.00→190.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 337.39-413.61→337.39-413.61 | 0.857 x0.9500→0.8142 | declared, matches |
 | RestorationDruid | 38 | Healing Touch | 5 | 5189 | 280.00→280.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 26→26 | n/a | match |  | 509.20-617.80→509.20-617.80 | 1.000→1.000 | declared, matches |
 | RestorationDruid | 38 | Healing Touch | 6 | 6778 | 350.00→350.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 32→32 | n/a | match |  | 659.45-794.55→659.45-794.55 | 1.000→1.000 | declared, matches |
 | RestorationDruid | 38 | Healing Touch | 7 | 8903 | 425.00→425.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 38→38 | n/a | match |  | 817.63-978.37→817.63-978.37 | 1.000→1.000 | declared, matches |
@@ -459,7 +459,7 @@ Every preset below is built with an EMPTY talent string (see sim/conformance/bui
 | RestorationDruid | 40 | Healing Touch | 1 | 5185 | 25.00→25.00 | mana→mana | 0→0 | 1500→1500 | 1500→1500 | 1→1 | n/a | match |  | 39.69-54.71→39.69-54.71 | 0.429 x0.0000→0.0000 | declared, matches |
 | RestorationDruid | 40 | Healing Touch | 2 | 5186 | 55.00→55.00 | mana→mana | 0→0 | 2000→2000 | 1500→1500 | 8→8 | n/a | match |  | 93.72-119.28→93.72-119.28 | 0.571 x0.2500→0.1427 | declared, matches |
 | RestorationDruid | 40 | Healing Touch | 3 | 5187 | 110.00→110.00 | mana→mana | 0→0 | 2500→2500 | 1500→1500 | 14→14 | n/a | match |  | 187.43-233.57→187.43-233.57 | 0.714 x0.5500→0.3927 | declared, matches |
-| RestorationDruid | 40 | Healing Touch | 4 | 5188 | 190.00→190.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 337.39-413.61→337.39-413.61 | 0.857 x0.8500→0.7284 | declared, matches |
+| RestorationDruid | 40 | Healing Touch | 4 | 5188 | 190.00→190.00 | mana→mana | 0→0 | 3000→3000 | 1500→1500 | 20→20 | n/a | match |  | 337.39-413.61→337.39-413.61 | 0.857 x0.8500→0.7285 | declared, matches |
 | RestorationDruid | 40 | Healing Touch | 5 | 5189 | 280.00→280.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 26→26 | n/a | match |  | 509.20-617.80→509.20-617.80 | 1.000→1.000 | declared, matches |
 | RestorationDruid | 40 | Healing Touch | 6 | 6778 | 350.00→350.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 32→32 | n/a | match |  | 659.45-794.55→659.45-794.55 | 1.000→1.000 | declared, matches |
 | RestorationDruid | 40 | Healing Touch | 7 | 8903 | 425.00→425.00 | mana→mana | 0→0 | 3500→3500 | 1500→1500 | 38→38 | n/a | match |  | 825.83-988.17→825.83-988.17 | 1.000→1.000 | declared, matches |

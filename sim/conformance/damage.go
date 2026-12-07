@@ -206,6 +206,16 @@ func damageDiff(c DamageComparison) string {
 	return joinDiffs(diffs)
 }
 
+// settled snaps a value to nine decimal places before a cell prints it. A
+// product such as 0.429 x 0.55 = 0.23595 sits exactly on a printed
+// boundary, and arm64's fused multiply-add lands a hair above it where
+// amd64 lands a hair below, so a golden written on one architecture failed
+// on the other (the fork's CI, amd64, from 40021374a to 9f42ff1b3, and again
+// on 0f10a6d25). Both hairs snap to the same float, which prints the same.
+func settled(x float64) float64 {
+	return math.Round(x*1e9) / 1e9
+}
+
 // damageCells renders a comparison as the three golden cells: range,
 // coefficient, status (with the diff when there is one).
 func damageCells(c DamageComparison) (rangeCell, coefficientCell, statusCell string) {
@@ -214,24 +224,21 @@ func damageCells(c DamageComparison) (rangeCell, coefficientCell, statusCell str
 	}
 	engineRange := "-"
 	if c.Status != DamageUndeclared {
-		engineRange = fmt.Sprintf("%.2f-%.2f", c.EngineMin, c.EngineMax)
+		engineRange = fmt.Sprintf("%.2f-%.2f", settled(c.EngineMin), settled(c.EngineMax))
 	}
-	coefficientCell = fmt.Sprintf("%.3f→%.3f", c.ClientCoefficient, c.EngineCoefficient)
+	coefficientCell = fmt.Sprintf("%.3f→%.3f", settled(c.ClientCoefficient), settled(c.EngineCoefficient))
 	if c.LevelPenalty != 1 {
-		// Four places for a penalised coefficient: a product such as 0.200 x 0.2875 = 0.0575
-		// sits exactly on a three-place boundary, and arm64's fused multiply-add rounds it to
-		// 0.058 where amd64 rounds it to 0.057, so a golden written on one architecture
-		// failed on the other (the fork's CI, amd64, from 40021374a to 9f42ff1b3).
-		coefficientCell = fmt.Sprintf("%.3f x%.4f→%.4f", c.ClientCoefficient, c.LevelPenalty, c.EngineCoefficient)
+		// Four places for a penalised coefficient, so the level penalty's effect shows.
+		coefficientCell = fmt.Sprintf("%.3f x%.4f→%.4f", settled(c.ClientCoefficient), settled(c.LevelPenalty), settled(c.EngineCoefficient))
 	}
 	if !c.ClientCoefficientFromTable {
-		coefficientCell = fmt.Sprintf("%.3f (convention)→%.3f", c.ClientCoefficient, c.EngineCoefficient)
+		coefficientCell = fmt.Sprintf("%.3f (convention)→%.3f", settled(c.ClientCoefficient), settled(c.EngineCoefficient))
 	}
 	statusCell = c.Status
 	if c.Diff != "" {
 		statusCell += ": " + c.Diff
 	}
-	return fmt.Sprintf("%.2f-%.2f→%s", c.ClientMin, c.ClientMax, engineRange), coefficientCell, statusCell
+	return fmt.Sprintf("%.2f-%.2f→%s", settled(c.ClientMin), settled(c.ClientMax), engineRange), coefficientCell, statusCell
 }
 
 // DamageCounts tallies a class's rows by damage status.
