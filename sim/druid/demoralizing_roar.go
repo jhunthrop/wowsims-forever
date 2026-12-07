@@ -67,6 +67,8 @@ func (druid *Druid) registerDemoralizingRoarSpell() {
 	druid.DemoralizingRoar = druid.RegisterSpell(Bear, core.SpellConfig{
 		ActionID:    core.ActionID{SpellID: spellID},
 		SpellSchool: core.SpellSchoolPhysical,
+		// SpellCategories.DefenseType 1: it rolls the spell hit table.
+		DefenseType: core.DefenseTypeMagic,
 		ProcMask:    core.ProcMaskEmpty,
 		Flags:       SpellFlagOmen | core.SpellFlagAPL,
 

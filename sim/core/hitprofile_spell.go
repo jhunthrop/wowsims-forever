@@ -61,15 +61,28 @@ func castsDamageAtTarget(spell *Spell) bool {
 		spell.SpellSchool != SpellSchoolNone
 }
 
-// computeSpellHitProfile reads the hit of every damaging spell among
-// spells (the ones the unit casts) against the target, from the engine's own
-// SpellHitChance, and the cap from the attack table's base spell miss. ok is
-// false when none of them is such a spell.
-func computeSpellHitProfile(unit *Unit, target *Unit, spells []*Spell) (SpellHitProfile, bool) {
+// rollsTheSpellTable is true for a spell the player casts at the enemy that
+// rolls the spell hit table: every damaging spell, and a harmful magic effect
+// with no damage (a bear's Faerie Fire and Demoralizing Roar, client
+// DefenseType magic), whose miss costs the debuff and its threat.
+func rollsTheSpellTable(spell *Spell) bool {
+	if castsDamageAtTarget(spell) {
+		return true
+	}
+	return spell.Flags.Matches(SpellFlagAPL) &&
+		!spell.Flags.Matches(SpellFlagHelpful) &&
+		spell.DefenseType == DefenseTypeMagic
+}
+
+// computeSpellHitProfile reads the hit of every spell among spells (the ones
+// the unit casts) that counts says is profiled, against the target, from the
+// engine's own SpellHitChance, and the cap from the attack table's base spell
+// miss. ok is false when none of them counts.
+func computeSpellHitProfile(unit *Unit, target *Unit, spells []*Spell, counts func(*Spell) bool) (SpellHitProfile, bool) {
 	var profile SpellHitProfile
 	found := false
 	for _, spell := range spells {
-		if !castsDamageAtTarget(spell) {
+		if !counts(spell) {
 			continue
 		}
 		hit := spellHitPercent(spell, target)
@@ -83,7 +96,7 @@ func computeSpellHitProfile(unit *Unit, target *Unit, spells []*Spell) (SpellHit
 		return profile, false
 	}
 	profile.Cap = spellHitCap(unit, target)
-	profile.SchoolNames = schoolsReaching(spells, target, profile)
+	profile.SchoolNames = schoolsReaching(spells, target, profile, counts)
 	return profile, true
 }
 
@@ -102,13 +115,13 @@ func spellHitCap(unit *Unit, target *Unit) float64 {
 	return (table.BaseSpellMissChance - minSpellMissChance) * percentPerFraction
 }
 
-func schoolsReaching(spells []*Spell, target *Unit, profile SpellHitProfile) []string {
+func schoolsReaching(spells []*Spell, target *Unit, profile SpellHitProfile, counts func(*Spell) bool) []string {
 	if !profile.HasSchoolBonus() {
 		return nil
 	}
 	var names []string
 	for _, spell := range spells {
-		if !castsDamageAtTarget(spell) || spellHitPercent(spell, target) < profile.SchoolHit {
+		if !counts(spell) || spellHitPercent(spell, target) < profile.SchoolHit {
 			continue
 		}
 		if name, ok := schoolDisplayNames[spell.SpellSchool]; ok && !slices.Contains(names, name) {

@@ -60,6 +60,7 @@ func (warrior *Warrior) registerDemoralizingShoutSpell() {
 		ActionID:       actionID,
 		ClassSpellMask: WarriorSpellMaskDemoralizingShout,
 		SpellSchool:    core.SpellSchoolPhysical,
+		DefenseType:    core.DefenseTypeMagic, // SpellCategories.DefenseType 1: it rolls the spell hit table
 		ProcMask:       core.ProcMaskEmpty,
 		Flags:          core.SpellFlagAPL | SpellFlagOffensive,
 

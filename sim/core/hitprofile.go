@@ -39,6 +39,15 @@ type HitProfile struct {
 	Spell bool
 	// SpellProfile is where the player's spell hit stands, set when Spell is.
 	SpellProfile SpellHitProfile
+	// SpellTable is true when the rotation casts anything that rolls the
+	// spell hit table at its target: the damaging spells above, and also a
+	// magic debuff with no damage (a bear's Faerie Fire and Demoralizing
+	// Roar). The hit weight keeps measuring past the weapon cap while these
+	// still miss; SpellTableProfile is where their hit stands.
+	SpellTable bool
+	// SpellTableProfile is where the spell table's hit stands, set when
+	// SpellTable is.
+	SpellTableProfile SpellHitProfile
 	// DualWielding is true when white swings carry the dual wield miss
 	// penalty, so WhiteCap is above SpecialCap.
 	DualWielding bool
@@ -77,11 +86,11 @@ func hitStepWindow(p HitProfile) (low, high float64, ok bool) {
 	if !p.Physical {
 		return -hitStepPoints, hitStepPoints, true
 	}
-	if spellsStillMiss := p.Spell && p.SpellProfile.ToSpellCap() > 0; spellsStillMiss && p.Hit >= p.WhiteCap {
+	if spellsStillMiss := p.SpellTable && p.SpellTableProfile.ToSpellCap() > 0; spellsStillMiss && p.Hit >= p.WhiteCap {
 		// Past the weapon cap the one Hit stat still lands more of the
-		// player's damage spells (an Enhancement shaman's shocks and
-		// bolts), up to the spell cap.
-		highEdge := math.Min(p.Hit+hitStepPoints, p.Hit+p.SpellProfile.ToSpellCap())
+		// player's spells (an Enhancement shaman's shocks and bolts, a
+		// bear's Faerie Fire and Demoralizing Roar), up to the spell cap.
+		highEdge := math.Min(p.Hit+hitStepPoints, p.Hit+p.SpellTableProfile.ToSpellCap())
 		return -hitStepPoints, highEdge - p.Hit, true
 	}
 	if p.Hit > p.WhiteCap {
@@ -113,7 +122,9 @@ func ComputeHitProfile(swr *proto.StatWeightsRequest) (HitProfile, error) {
 	character := env.Raid.Parties[0].Players[0].GetCharacter()
 	profile := HitProfile{Hit: character.GetStat(stats.Hit) / HitRatingPerHitChance}
 	if len(env.Encounter.TargetUnits) > 0 {
-		profile.SpellProfile, profile.Spell = computeSpellHitProfile(&character.Unit, env.Encounter.TargetUnits[0], profiledSpells(character))
+		target, spells := env.Encounter.TargetUnits[0], profiledSpells(character)
+		profile.SpellProfile, profile.Spell = computeSpellHitProfile(&character.Unit, target, spells, castsDamageAtTarget)
+		profile.SpellTableProfile, profile.SpellTable = computeSpellHitProfile(&character.Unit, target, spells, rollsTheSpellTable)
 	}
 
 	aa := character.AutoAttacks

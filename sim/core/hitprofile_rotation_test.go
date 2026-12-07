@@ -28,12 +28,12 @@ func TestSpellHitProfileReadsOnlyTheSpellsTheRotationCasts(t *testing.T) {
 	if !ok || !slices.Equal(cast, []*Spell{shot}) {
 		t.Fatalf("rotation casts = %v (ok %v), want the shot alone", cast, ok)
 	}
-	if _, spell := computeSpellHitProfile(hunter, boss, cast); spell {
+	if _, spell := computeSpellHitProfile(hunter, boss, cast, castsDamageAtTarget); spell {
 		t.Fatal("a rotation that casts no damaging spell has no spell profile")
 	}
 
 	withTrap, _ := rotationCastSpells(rotationOf(&APLActionCastSpell{spell: shot}, &APLActionCastSpell{spell: trap}))
-	if p, spell := computeSpellHitProfile(hunter, boss, withTrap); !spell || p.Hit != 3 {
+	if p, spell := computeSpellHitProfile(hunter, boss, withTrap, castsDamageAtTarget); !spell || p.Hit != 3 {
 		t.Fatalf("profile = %+v (spell %v), want the trap's hit 3", p, spell)
 	}
 }
@@ -87,3 +87,33 @@ type opaqueSpecAction struct{ defaultAPLActionImpl }
 func (opaqueSpecAction) IsReady(*Simulation) bool { return false }
 func (opaqueSpecAction) Execute(*Simulation)      {}
 func (opaqueSpecAction) String() string           { return "opaque" }
+
+// A bear's rotation casts Faerie Fire and Demoralizing Roar: no damage, but
+// each rolls the spell hit table (client DefenseType magic), and a miss
+// costs the debuff and its threat. Past the weapon cap the one Hit stat
+// still lands them, so the hit weight keeps measuring up to the spell cap;
+// the damage profile, which the BiS cap lines read, stays empty.
+func TestAMagicDebuffKeepsTheHitWeightMeasuredPastTheWeaponCap(t *testing.T) {
+	bear, boss := spellHitTestUnits(11)
+	debuff := bear.RegisterSpell(SpellConfig{
+		ActionID: ActionID{SpellID: 9898}, SpellSchool: SpellSchoolPhysical, DefenseType: DefenseTypeMagic,
+		ProcMask: ProcMaskEmpty, Flags: SpellFlagAPL, ThreatMultiplier: 1, ApplyEffects: func(*Simulation, *Unit, *Spell) {},
+	})
+	cast, _ := rotationCastSpells(rotationOf(&APLActionCastSpell{spell: debuff}))
+
+	if _, spell := computeSpellHitProfile(bear, boss, cast, castsDamageAtTarget); spell {
+		t.Fatal("a debuff with no damage is not a damage spell")
+	}
+	table, rolls := computeSpellHitProfile(bear, boss, cast, rollsTheSpellTable)
+	if !rolls || table.Hit != 11 {
+		t.Fatalf("spell table profile = %+v (rolls %v), want the debuff's hit 11", table, rolls)
+	}
+
+	profile := HitProfile{
+		Physical: true, Hit: 11, Suppression: 1, SpecialCap: 9, WhiteCap: 9,
+		SpellTable: rolls, SpellTableProfile: table,
+	}
+	if low, high, ok := hitStepWindow(profile); !ok || low != -1 || high != 1 {
+		t.Fatalf("window = (%v, %v, %v), want (-1, 1, true)", low, high, ok)
+	}
+}

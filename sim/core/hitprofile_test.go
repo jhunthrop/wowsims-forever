@@ -58,11 +58,13 @@ func TestHitStepWindowSkipsACapturedStat(t *testing.T) {
 var meleeCaster = HitProfile{
 	Physical: true, Suppression: 1, SpecialCap: 9, WhiteCap: 9,
 	Spell: true, SpellProfile: SpellHitProfile{Cap: 16},
+	SpellTable: true, SpellTableProfile: SpellHitProfile{Cap: 16},
 }
 
 func meleeCasterAt(hit float64) HitProfile {
 	p := profileAt(meleeCaster, hit)
 	p.SpellProfile.Hit, p.SpellProfile.SchoolHit = hit, hit
+	p.SpellTableProfile.Hit, p.SpellTableProfile.SchoolHit = hit, hit
 	return p
 }
 
