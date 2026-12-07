@@ -102,11 +102,15 @@ func init() {
 				},
 			},
 
+			// A shot below its first rank's level is not learned, and a shot
+			// without a cooldown (Volley before 1.60.1.71309) has no timer:
+			// only a cooldown that exists is cleared.
 			ApplyEffects: func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
-				hunter.AimedShot.CD.Reset()
-				hunter.MultiShot.CD.Reset()
-				hunter.Volley.CD.Reset()
-				hunter.ArcaneShot.CD.Reset()
+				for _, shot := range []*core.Spell{hunter.AimedShot, hunter.MultiShot, hunter.Volley, hunter.ArcaneShot} {
+					if shot != nil && shot.CD.Timer != nil {
+						shot.CD.Reset()
+					}
+				}
 			},
 		})
 
