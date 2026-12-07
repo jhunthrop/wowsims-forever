@@ -97,8 +97,8 @@ stat_weights_results: {
 dps_results: {
  key: "TestP1TankWarrior-Phase1-AllItems-BattlegearofHeroism"
  value: {
-  dps: 420.53728
-  tps: 1078.48552
+  dps: 425.43503
+  tps: 1091.87398
  }
 }
 dps_results: {

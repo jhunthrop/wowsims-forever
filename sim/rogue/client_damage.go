@@ -20,7 +20,6 @@ import (
 var (
 	SinisterStrikeDamage = generatedDamage(SinisterStrikeBaseDamage[:], SinisterStrikePointsPerLevel[:], SinisterStrikeLevel[:], SinisterStrikeMaxLevel[:])
 	AmbushDamage         = generatedDamage(AmbushBaseDamage[:], AmbushPointsPerLevel[:], AmbushLevel[:], AmbushMaxLevel[:])
-	GarroteTickDamage    = generatedDamage(GarroteBaseDamage[:], GarrotePointsPerLevel[:], GarroteLevel[:], GarroteMaxLevel[:])
 	RuptureTickDamage    = generatedDamage(RuptureBaseDamage[:], RupturePointsPerLevel[:], RuptureLevel[:], RuptureMaxLevel[:])
 	GougeDamage          = generatedDamage(GougeBaseDamage[:], GougePointsPerLevel[:], GougeLevel[:], GougeMaxLevel[:])
 	KickDamage           = generatedDamage(KickBaseDamage[:], KickPointsPerLevel[:], KickLevel[:], KickMaxLevel[:])
@@ -61,18 +60,33 @@ var MutilateDamage = [mutilateRanks + 1]clientdamage.Effect{
 	{Amount: 88, SpellLevel: 60},
 }
 
+// GarroteTickDamage is the per-tick amount of the spellbook ids the engine
+// registers (703, 8631-8633, 11289, 11290). The generated GarroteBaseDamage
+// reads the 462724-462730 family, which client 1.60.1.71309 left at 24 to 92
+// a tick while it raised the spellbook ids to 28 to 109.
+var GarroteTickDamage = []clientdamage.Effect{
+	{},
+	{Amount: 28, SpellLevel: 14},
+	{Amount: 40, SpellLevel: 22},
+	{Amount: 55, SpellLevel: 30},
+	{Amount: 70, SpellLevel: 38},
+	{Amount: 87, SpellLevel: 46},
+	{Amount: 109, SpellLevel: 54},
+}
+
 // InstantPoisonDamage is the roll of the "Instant Poison" damage spells
 // (8680, 8685, 8689, 11335, 11336, 11337), where the client keeps the
 // proc's hit apart from the weapon-enchant spells the engine registers
-// (8679 and the rest). Each is about a quarter of its centre wide.
+// (8679 and the rest). Each is about a quarter of its centre wide; client
+// 1.60.1.71309 raised every rank by about a fifth (88 to 106 at rank 6).
 var InstantPoisonDamage = [instantPoisonRanks + 1]clientdamage.Effect{
 	{},
-	{Amount: 15, Variance: 0.272727, SpellLevel: 20},
-	{Amount: 23, Variance: 0.235294, SpellLevel: 28},
-	{Amount: 33, Variance: 0.24, SpellLevel: 36},
-	{Amount: 51, Variance: 0.236842, SpellLevel: 44},
-	{Amount: 71, Variance: 0.247619, SpellLevel: 52},
-	{Amount: 88, Variance: 0.276923, SpellLevel: 60},
+	{Amount: 18, Variance: 0.272727, SpellLevel: 20},
+	{Amount: 28, Variance: 0.235294, SpellLevel: 28},
+	{Amount: 40, Variance: 0.24, SpellLevel: 36},
+	{Amount: 61, Variance: 0.236842, SpellLevel: 44},
+	{Amount: 85, Variance: 0.247619, SpellLevel: 52},
+	{Amount: 106, Variance: 0.276923, SpellLevel: 60},
 }
 
 // DeadlyPoisonTickDamage is the per-tick amount of the spells Forever's

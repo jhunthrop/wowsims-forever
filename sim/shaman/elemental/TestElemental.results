@@ -633,8 +633,8 @@ dps_results: {
 dps_results: {
  key: "TestElemental-Phase1-AllItems-TheFiveThunders"
  value: {
-  dps: 382.97292
-  tps: 376.00385
+  dps: 387.7036
+  tps: 380.647
  }
 }
 dps_results: {
@@ -808,8 +808,8 @@ dps_results: {
 dps_results: {
  key: "TestElemental-Phase2-AllItems-TheFiveThunders"
  value: {
-  dps: 384.36786
-  tps: 377.51902
+  dps: 389.15367
+  tps: 382.21391
  }
 }
 dps_results: {
@@ -983,8 +983,8 @@ dps_results: {
 dps_results: {
  key: "TestElemental-Phase3-AllItems-TheFiveThunders"
  value: {
-  dps: 414.36431
-  tps: 405.80767
+  dps: 423.77871
+  tps: 415.1912
  }
 }
 dps_results: {
@@ -1158,8 +1158,8 @@ dps_results: {
 dps_results: {
  key: "TestElemental-Phase4-AllItems-TheFiveThunders"
  value: {
-  dps: 422.1934
-  tps: 413.28711
+  dps: 428.87178
+  tps: 420.03248
  }
 }
 dps_results: {
@@ -1333,8 +1333,8 @@ dps_results: {
 dps_results: {
  key: "TestElemental-Phase5-AllItems-TheFiveThunders"
  value: {
-  dps: 453.88138
-  tps: 444.23158
+  dps: 461.50118
+  tps: 451.86891
  }
 }
 dps_results: {
@@ -1508,8 +1508,8 @@ dps_results: {
 dps_results: {
  key: "TestElemental-Phase6-AllItems-TheFiveThunders"
  value: {
-  dps: 465.47702
-  tps: 455.44998
+  dps: 471.32589
+  tps: 461.22487
  }
 }
 dps_results: {

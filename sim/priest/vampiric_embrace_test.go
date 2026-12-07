@@ -36,7 +36,7 @@ func TestVampiricEmbraceHealsOffThePriestsOwnShadowHitsAndTicks(t *testing.T) {
 		result *core.SpellResult
 		want   float64
 	}{
-		{"own Shadow damage", shadow, hit, 200},
+		{"own Shadow damage", shadow, hit, 1000 * vampiricEmbraceHealShare},
 		{"own Shadow miss", shadow, miss, 0},
 		{"own Holy damage", holy, hit, 0},
 		{"another player's Shadow damage", othersShadow, hit, 0},

@@ -178,22 +178,22 @@ The paladin trees were reworked: Twist of Light, Instrument of Law, One-Handed W
 
 | Talent | Tree | Max | Forever text at max rank | Engine at max rank | Verdict | Note |
 |---|---|---|---|---|---|---|
-| Improved Wrath | Balance | 5 | Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%. | same | match |  |
+| Starlight Wrath | Balance | 5 | Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%. | same | match | Improved Wrath before 1.60.1.71309, which added the Starfire cast time |
 | Genesis | Balance | 5 | Increases the periodic damage and healing done by your spells and abilities by 10%. | 2% a rank (10% at 5/5) | mismatch, fixed | client 1.60.1.70707 hotfix doubled it; the client row still says 1 a rank |
 | Moonglow | Balance | 3 | Reduces the Mana cost of your damaging spells by 25%. | same | match |  |
-| Improved Moonfire | Balance | 2 | Increases the damage and critical strike chance of your Moonfire spell by 10%. | same | match |  |
+| Moon and Stars | Balance | 2 | Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage. | same | match | Improved Moonfire before 1.60.1.71309, which added the pushback protection |
 | Nature's Majesty | Balance | 2 | Increases your critical strike chance with spells and melee attacks by 4%. | same | match |  |
 | Nature's Reach | Balance | 2 | Increases the range of your offensive Balance spells by 20% and improves your chance to hit by 4%. | 4% hit | match | range half not modeled |
 | Improved Entangling Roots | Balance | 3 | Increases the damage done by your Entangling Roots spell by 75%, and its victims can take up to 75% more damage without interrupting the effect. | - | unmodeled | Entangling Roots not registered |
 | Nature's Splendor | Balance | 1 | Increases the duration of your Moonfire and Rejuvenation spells by 3 sec, your Regrowth spell by 6 sec, and your Insect Swarm spell by 2 sec. | same | match |  |
 | Insect Swarm | Balance | 1 | The enemy target is swarmed by insects, decreasing their chance to hit with attacks by 2% and causing 48 Nature damage over 12 sec. | same | match |  |
 | Vengeance | Balance | 5 | Increases the critical strike damage bonus of your Arcane and Nature spells by 100%. | same | match |  |
-| Improved Starfire | Balance | 5 | Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec. | -0.5 sec cast | match | the 3-15% stun chance is not modeled |
+| Improved Starfire | Balance | 2 | Your Starfire spell has a 15% chance to stun its target for 3 sec. | - | unmodeled | 1.60.1.71309 cut it to 2 ranks and moved its cast time to Starlight Wrath; the stun is crowd control a boss is immune to |
 | Overgrowth | Balance | 2 | Increases the maximum number of targets you may have affected by Entangling Roots by 2. | - | unmodeled | Entangling Roots not registered |
 | Nature's Grace | Balance | 1 | All non-periodic spell criticals grace you with a blessing of nature, increasing your spellcasting speed and reducing your global cooldown by 10% for 3 sec. | same | match |  |
-| Eclipse | Balance | 3 | Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec. | same | match |  |
-| Moonfury | Balance | 5 | Increases the damage done by your Arcane and Nature spells by 10%. | same | match |  |
-| Moonkin Form | Balance | 1 | Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 ya... | 3% Crit to the raid | match | the aura now reaches all crit; the engine's unified Crit stat already did. Armor/Omen halves not modeled |
+| Eclipse | Balance | 3 | Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec. | same | match | Wrath crit (7/13/20%) added in 1.60.1.71309 |
+| Dreamstate | Balance | 5 | When you cast Innervate on a target other than yourself, you gain 100% of the effect as well. | - | unmodeled | Moonfury's slot since 1.60.1.71309; the site sims one player, whose Innervate targets itself |
+| Moonkin Form | Balance | 1 | Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid mem... | 3% Crit to the raid, +10% Arcane and Nature damage in form | match | the aura now reaches all crit; the engine's unified Crit stat already did. The 10% is Moonfury's, moved into the form in 1.60.1.71309. Armor/Omen halves not modeled |
 | Ferocity | Feral Combat | 5 | Reduces the cost of your Maul, Primal Bite, Swipe, Claw, and Rake abilities by 5 Rage or Energy. | same | match |  |
 | Furor | Feral Combat | 5 | Gives you a 100% chance to gain 10 Rage when shapeshifting into Bear Form or Dire Bear Form. Shapeshifting into Cat Form restores 100% of the Energy you had when last ... | same | match | Feral Combat tier 0 since 1.60.1.70707 (Restoration before) |
 | Feral Swiftness | Feral Combat | 2 | Increases your movement speed while in Cat Form by 30%, and increases your chance to Dodge by 4%. | 4% dodge | match | cat movement speed not modeled |

@@ -103,14 +103,14 @@ func TestHammerOfTheRighteousFlatDamageMatchesClient(t *testing.T) {
 }
 
 // Holy Shield states the damage of a block on its trigger-damage aura
-// (0.08 spell power), not on a spell of its own. Client 1.60.1.70707's
+// (0.065 spell power since client 1.60.1.71309), not on a spell of its own. Client 1.60.1.70707's
 // hotfix moved every rank one bracket down (holy_shield.go), and the client
 // tables carry it since the site's pipeline layers the server's push
 // (round 6): every engine rank matches its client rank, rank 1 the talent
-// text's 75.
+// text's 62 (75 before client 1.60.1.71309).
 func TestHolyShieldDamageMatchesClient(t *testing.T) {
 	const procDamageAura = 43
-	const talentTextRank1Damage = 75 // "deals 75 Holy damage for each attack blocked"
+	const talentTextRank1Damage = 62 // "deals 62 Holy damage for each attack blocked"
 	if HolyShieldValues[0].damage != talentTextRank1Damage {
 		t.Errorf("Holy Shield rank 1: engine damage %v, talent text %v", HolyShieldValues[0].damage, talentTextRank1Damage)
 	}

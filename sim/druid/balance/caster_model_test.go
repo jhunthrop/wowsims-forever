@@ -14,12 +14,14 @@ import (
 
 // Balance proto field numbers (proto/druid.proto).
 const (
-	improvedWrathField    = 1
+	starlightWrathField   = 1
 	moonglowField         = 3
-	improvedMoonfireField = 4
+	moonAndStarsField     = 4
 	insectSwarmField      = 9
+	improvedStarfireField = 11
 	naturesGraceField     = 13
-	moonfuryField         = 15
+	eclipseField          = 14
+	dreamstateField       = 15
 	moonkinFormField      = 16
 )
 
@@ -51,51 +53,141 @@ func TestMoonglowDiscountsEveryBalanceDamageSpellByTheClientsPercent(t *testing.
 	}
 }
 
-// TestImprovedWrathCutsManaAsWellAsCastTime: "Reduces the cast time of
-// your Wrath spell by 0.1 sec and its Mana cost by 10%" per rank.
-func TestImprovedWrathCutsManaAsWellAsCastTime(t *testing.T) {
+// topStarfire is the highest Starfire rank a trainer teaches.
+func topStarfire(built *BalanceDruid) *core.Spell {
+	return built.Starfire[core.MaxTrainerRank(druid.StarfireRanks)].Spell
+}
+
+// TestStarlightWrathCutsWrathManaAndBothCastTimes: client 1.60.1.71309
+// renamed Improved Wrath (16814) to Starlight Wrath: "Reduces the cast time
+// of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your
+// Wrath spell by 10%" per rank. Starfire's 0.1 s a rank is new; Improved
+// Starfire gave it up in the same build.
+func TestStarlightWrathCutsWrathManaAndBothCastTimes(t *testing.T) {
 	bare, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, nil))
-	talented, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{improvedWrathField: 5}))
+	talented, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{starlightWrathField: 5}))
 
 	if got, want := currentCost(talented.Wrath[8].Spell), currentCost(bare.Wrath[8].Spell)*0.5; !near(got, want) {
-		t.Errorf("Wrath costs %v with Improved Wrath 5/5, want %v (50%% off)", got, want)
+		t.Errorf("Wrath costs %v with Starlight Wrath 5/5, want %v (50%% off)", got, want)
 	}
 	if got, want := talented.Wrath[8].DefaultCast.CastTime, bare.Wrath[8].DefaultCast.CastTime-500*time.Millisecond; got != want {
-		t.Errorf("Wrath cast time %v with Improved Wrath 5/5, want %v", got, want)
+		t.Errorf("Wrath cast time %v with Starlight Wrath 5/5, want %v", got, want)
+	}
+	if got, want := topStarfire(talented).DefaultCast.CastTime, topStarfire(bare).DefaultCast.CastTime-500*time.Millisecond; got != want {
+		t.Errorf("Starfire cast time %v with Starlight Wrath 5/5, want %v", got, want)
+	}
+	if got, want := currentCost(topStarfire(talented)), currentCost(topStarfire(bare)); !near(got, want) {
+		t.Errorf("Starfire costs %v with Starlight Wrath 5/5, want the untouched %v (the discount is Wrath's alone)", got, want)
 	}
 }
 
-// TestImprovedMoonfireIsFivePercentPerRank: "Increases the damage and
-// critical strike chance of your Moonfire spell by 5%" per rank (the
-// client's trait curve gives 5 and 10 on all three effects).
-func TestImprovedMoonfireIsFivePercentPerRank(t *testing.T) {
+// TestImprovedStarfireNoLongerCutsStarfiresCastTime: client 1.60.1.71309
+// cut Improved Starfire (16850) to two ranks, "Your Starfire spell has a
+// 8%/15% chance to stun its target for 3 sec"; its cast-time effect (aura
+// 107 misc 10) became a dummy. The stun is not modeled (a raid boss is
+// immune to it), so the talent changes nothing here.
+func TestImprovedStarfireNoLongerCutsStarfiresCastTime(t *testing.T) {
 	bare, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, nil))
-	talented, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{improvedMoonfireField: 2}))
+	talented, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{improvedStarfireField: 2}))
+
+	if got, want := topStarfire(talented).DefaultCast.CastTime, topStarfire(bare).DefaultCast.CastTime; got != want {
+		t.Errorf("Starfire cast time %v with Improved Starfire 2/2, want the untouched %v", got, want)
+	}
+}
+
+// TestMoonAndStarsIsFivePercentPerRankOnMoonfire: Moon and Stars (16821,
+// Improved Moonfire before client 1.60.1.71309) keeps "Increases the damage
+// and critical strike chance of your Moonfire spell by 5%" per rank (the
+// client's trait curve gives 5 and 10 on all three effects).
+func TestMoonAndStarsIsFivePercentPerRankOnMoonfire(t *testing.T) {
+	bare, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, nil))
+	talented, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{moonAndStarsField: 2}))
 	top := len(bare.Moonfire) - 1
 
 	if got, want := talented.Moonfire[top].BaseDamageMultiplierAdditive-bare.Moonfire[top].BaseDamageMultiplierAdditive, 0.10; !near(got, want) {
-		t.Errorf("Moonfire damage bonus +%v with Improved Moonfire 2/2, want +%v", got, want)
+		t.Errorf("Moonfire damage bonus +%v with Moon and Stars 2/2, want +%v", got, want)
 	}
 	if got, want := talented.Moonfire[top].BonusCritRating-bare.Moonfire[top].BonusCritRating, 10*float64(core.CritRatingPerCritChance); !near(got, want) {
-		t.Errorf("Moonfire crit rating bonus +%v with Improved Moonfire 2/2, want +%v (10%%)", got, want)
+		t.Errorf("Moonfire crit rating bonus +%v with Moon and Stars 2/2, want +%v (10%%)", got, want)
 	}
 }
 
-// TestMoonfuryBoostsEveryArcaneAndNatureSpell: "Increases the damage done
-// by your Arcane and Nature spells by 2%" per rank (spell 16896 is a
-// school-damage aura, multiplicative), so Insect Swarm is covered as well
-// as Wrath, Starfire and Moonfire.
-func TestMoonfuryBoostsEveryArcaneAndNatureSpell(t *testing.T) {
-	built, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{moonfuryField: 5, insectSwarmField: 1}))
+// TestMoonAndStarsKeepsStarfiresCastTimeUnderDamage: Moon and Stars "gives
+// your Starfire spell a 50%/100% chance not to lose casting time from
+// taking damage" (16821 effect 3, aura 108 misc 9, 50 a rank). It is
+// Starfire's alone: Wrath gains nothing.
+func TestMoonAndStarsKeepsStarfiresCastTimeUnderDamage(t *testing.T) {
+	bare, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, nil))
+	for rank, want := range map[int]float64{1: 0.5, 2: 1.0} {
+		talented, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{moonAndStarsField: rank}))
+		if got := topStarfire(talented).PushbackReduction - topStarfire(bare).PushbackReduction; !near(got, want) {
+			t.Errorf("Moon and Stars %d/2 gives Starfire %v pushback protection, want %v", rank, got, want)
+		}
+		if got := talented.Wrath[8].PushbackReduction - bare.Wrath[8].PushbackReduction; !near(got, 0) {
+			t.Errorf("Moon and Stars %d/2 gives Wrath %v pushback protection, want 0 (Starfire only)", rank, got)
+		}
+	}
+}
 
-	for name, school := range map[string]stats.SchoolIndex{"Arcane": stats.SchoolIndexArcane, "Nature": stats.SchoolIndexNature} {
+// TestEclipseRaisesWrathCrit: client 1.60.1.71309 added "Increases the
+// critical strike chance of your Wrath spell by 7%/13%/20%" to Eclipse
+// (408248 effect 4, aura 107 misc 7, 20 at three ranks). Starfire's crit is
+// untouched.
+func TestEclipseRaisesWrathCrit(t *testing.T) {
+	bare, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, nil))
+	for rank, percent := range map[int]float64{1: 7, 2: 13, 3: 20} {
+		talented, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{eclipseField: rank}))
+		want := percent * core.CritRatingPerCritChance
+		if got := talented.Wrath[8].BonusCritRating - bare.Wrath[8].BonusCritRating; !near(got, want) {
+			t.Errorf("Eclipse %d/3 gives Wrath %v crit rating, want %v (%.0f%%)", rank, got, want, percent)
+		}
+		if got := topStarfire(talented).BonusCritRating - topStarfire(bare).BonusCritRating; !near(got, 0) {
+			t.Errorf("Eclipse %d/3 gives Starfire %v crit rating, want 0", rank, got)
+		}
+	}
+}
+
+// TestMoonkinFormBoostsArcaneAndNatureDamageInForm: client 1.60.1.71309
+// removed Moonfury and moved its 10% into Moonkin Form, "increasing Arcane
+// and Nature damage done by 10%" (passive 24905 effect 3, aura 79, school
+// mask 72 = Nature and Arcane). It holds while the druid is in the form, so
+// Insect Swarm is covered as well as Wrath, Starfire and Moonfire.
+func TestMoonkinFormBoostsArcaneAndNatureDamageInForm(t *testing.T) {
+	built, sim, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{moonkinFormField: 1, insectSwarmField: 1}))
+	if !built.MoonkinFormAura.IsActive() {
+		t.Fatal("a Balance druid with the talent is not in Moonkin Form at the pull")
+	}
+	natureAndArcane := map[string]stats.SchoolIndex{"Arcane": stats.SchoolIndexArcane, "Nature": stats.SchoolIndexNature}
+
+	for name, school := range natureAndArcane {
 		if got := built.PseudoStats.SchoolDamageDealtMultiplier[school]; !near(got, 1.10) {
-			t.Errorf("%s damage multiplier %v with Moonfury 5/5, want 1.10", name, got)
+			t.Errorf("%s damage multiplier %v in Moonkin Form, want 1.10", name, got)
 		}
 	}
 	for name, school := range map[string]stats.SchoolIndex{"Fire": stats.SchoolIndexFire, "Frost": stats.SchoolIndexFrost, "Physical": stats.SchoolIndexPhysical} {
 		if got := built.PseudoStats.SchoolDamageDealtMultiplier[school]; !near(got, 1) {
-			t.Errorf("%s damage multiplier %v with Moonfury, want the untouched 1", name, got)
+			t.Errorf("%s damage multiplier %v in Moonkin Form, want the untouched 1", name, got)
+		}
+	}
+
+	built.MoonkinFormAura.Deactivate(sim)
+	for name, school := range natureAndArcane {
+		if got := built.PseudoStats.SchoolDamageDealtMultiplier[school]; !near(got, 1) {
+			t.Errorf("%s damage multiplier %v out of Moonkin Form, want 1", name, got)
+		}
+	}
+}
+
+// TestDreamstateAddsNoDamage: Dreamstate (408258) took Moonfury's slot in
+// client 1.60.1.71309: "When you cast Innervate on a target other than
+// yourself, you gain 20% of the effect as well" per rank. It is mana from an
+// Innervate on an ally, not damage; Moonfury's 2% a rank is gone.
+func TestDreamstateAddsNoDamage(t *testing.T) {
+	built, _, _ := newBalanceDruidSimWithTalents(t, druidTalentsString(t, map[int]int{dreamstateField: 5, insectSwarmField: 1}))
+
+	for name, school := range map[string]stats.SchoolIndex{"Arcane": stats.SchoolIndexArcane, "Nature": stats.SchoolIndexNature} {
+		if got := built.PseudoStats.SchoolDamageDealtMultiplier[school]; !near(got, 1) {
+			t.Errorf("%s damage multiplier %v with Dreamstate 5/5, want 1 (Moonfury's bonus is gone)", name, got)
 		}
 	}
 }

@@ -686,12 +686,12 @@ const HuntersMarkAuraTag = "HuntersMark"
 
 // HuntersMarkTopRankSpellID and HuntersMarkTopRankRangedAttackPower are
 // Hunter's Mark rank 4 as a trainer teaches it (SkillLineAbility row 7913)
-// and the 1.60.1.70707 SpellEffect states it, matching Wowhead Forever's
-// tooltip: 143 ranged attack power. The 110 used before is 1213268, a
-// Season of Discovery copy of the rank that no trainer teaches.
+// and its SpellEffect states it: 90 ranged attack power in client
+// 1.60.1.71309 (143 from 1.60.1.70707). The 110 used before that is
+// 1213268, a Season of Discovery copy of the rank that no trainer teaches.
 const (
 	HuntersMarkTopRankSpellID           int32   = 14325
-	HuntersMarkTopRankRangedAttackPower float64 = 143
+	HuntersMarkTopRankRangedAttackPower float64 = 90
 )
 
 // HuntersMarkAura is the raid debuff: the rank the raid's level has learned

@@ -312,7 +312,7 @@ func (shaman *Shaman) applyCallOfThunder() {
 const lightningMasteryCastTimeReduction = 500 * time.Millisecond
 
 // lightningMasteryDuration is SpellMisc DurationIndex 8 (15000 ms); the
-// cooldown is the generated 180000 ms.
+// cooldown is the generated 120000 ms (180000 before 1.60.1.71309).
 const lightningMasteryDuration = 15 * time.Second
 
 // registerLightningMasteryCD is Forever's Lightning Mastery (node 104758,
@@ -371,8 +371,9 @@ func (shaman *Shaman) registerLightningMasteryCD() {
 	})
 
 	shaman.LightningMastery = shaman.RegisterSpell(core.SpellConfig{
-		ActionID: actionID,
-		Flags:    core.SpellFlagNoOnCastComplete | core.SpellFlagAPL,
+		ActionID:       actionID,
+		ClassSpellMask: ShamanSpellMaskLightningMastery,
+		Flags:          core.SpellFlagNoOnCastComplete | core.SpellFlagAPL,
 		Cast: core.CastConfig{
 			CD: core.Cooldown{
 				Timer:    shaman.NewTimer(),

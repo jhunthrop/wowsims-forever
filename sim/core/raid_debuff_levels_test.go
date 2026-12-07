@@ -51,7 +51,7 @@ func TestRaidDebuffsFollowTheClientRanks(t *testing.T) {
 	checkRanks(t, "Curse of Recklessness", CurseOfRecklessnessRanks, []levelWant{{13, 0}, {14, 175}, {28, 285}, {42, 395}, {55, 395}, {56, 505}, {60, 505}})
 	checkRanks(t, "Curse of the Elements damage", CurseOfTheElementsDamageRanks, []levelWant{{19, 0}, {20, 4}, {30, 6}, {40, 8}, {50, 10}, {60, 10}})
 	checkRanks(t, "Curse of the Elements resistance", CurseOfTheElementsResistanceRanks, []levelWant{{19, 0}, {20, 30}, {30, 45}, {40, 60}, {50, 75}, {60, 75}})
-	checkRanks(t, "Hunter's Mark", HuntersMarkRanks, []levelWant{{5, 0}, {6, 26}, {22, 59}, {40, 98}, {57, 98}, {58, 143}, {60, 143}})
+	checkRanks(t, "Hunter's Mark", HuntersMarkRanks, []levelWant{{5, 0}, {6, 15}, {22, 35}, {40, 60}, {57, 60}, {58, 90}, {60, 90}})
 	checkRanks(t, "Judgement of the Crusader", JudgementOfTheCrusaderRanks, []levelWant{{5, 0}, {6, 23}, {12, 35}, {22, 58}, {32, 92}, {42, 127}, {51, 127}, {52, 161}, {60, 161}})
 	if top := HuntersMarkRanks[len(HuntersMarkRanks)-1]; top.SpellID != HuntersMarkTopRankSpellID || top.Amount != HuntersMarkTopRankRangedAttackPower {
 		t.Errorf("Hunter's Mark top rank = %+v, want %d at %v", top, HuntersMarkTopRankSpellID, HuntersMarkTopRankRangedAttackPower)

@@ -50,36 +50,36 @@ stat_weights_results: {
  key: "TestProtection-Phase1-StatWeights-Default"
  value: {
   weights: 0.39183
-  weights: 0.06219
+  weights: 0.05976
   weights: 0
-  weights: 0.19633
+  weights: 0.19589
   weights: 0
-  weights: 0.34599
-  weights: 0
-  weights: 0
-  weights: 0
-  weights: 0.34599
+  weights: 0.31031
   weights: 0
   weights: 0
   weights: 0
-  weights: 9.18354
-  weights: 2.28972
+  weights: 0.31031
+  weights: 0
+  weights: 0
+  weights: 0
+  weights: 8.88714
+  weights: 2.10033
   weights: 0
   weights: 0
   weights: 0.14079
-  weights: 1.06337
+  weights: 1.02658
   weights: 0
   weights: 0
-  weights: 0.03482
+  weights: 0.03354
   weights: 0
   weights: 0
   weights: 0
   weights: 0
-  weights: 0.40345
-  weights: 1.44322
+  weights: 0.39082
+  weights: 1.27542
   weights: 0
-  weights: -0.45592
-  weights: 0.01554
+  weights: -0.39248
+  weights: 0.10602
   weights: 0
   weights: 0
   weights: 0
@@ -97,172 +97,172 @@ stat_weights_results: {
 dps_results: {
  key: "TestProtection-Phase1-AllItems-Avenger'sBattlegear"
  value: {
-  dps: 607.04792
-  tps: 1421.89072
+  dps: 579.43635
+  tps: 1348.2665
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-BattlegearofEternalJustice"
  value: {
-  dps: 536.24828
-  tps: 1241.04359
+  dps: 513.11515
+  tps: 1178.95706
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-Freethinker'sArmor"
  value: {
-  dps: 522.41397
-  tps: 1206.66078
+  dps: 500.60218
+  tps: 1147.92513
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-JudgementArmor"
  value: {
-  dps: 605.80506
-  tps: 1426.95886
+  dps: 577.90034
+  tps: 1352.55243
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-LawbringerArmor"
  value: {
-  dps: 535.49499
-  tps: 1240.92274
+  dps: 513.96378
+  tps: 1182.85892
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-LieutenantCommander'sRedoubt"
  value: {
-  dps: 568.65245
-  tps: 1325.05825
+  dps: 543.15232
+  tps: 1256.92182
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-RedemptionArmor"
  value: {
-  dps: 518.97418
-  tps: 1220.02608
+  dps: 496.44265
+  tps: 1159.33514
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-SanctifiedOrb-20512"
  value: {
-  dps: 493.27908
-  tps: 1142.92319
+  dps: 471.94946
+  tps: 1085.47235
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-SoulforgeArmor"
  value: {
-  dps: 581.81797
-  tps: 1350.72465
+  dps: 561.6307
+  tps: 1308.70839
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-AllItems-Verigan'sFist-6953"
  value: {
-  dps: 494.51324
-  tps: 1142.86645
+  dps: 473.40629
+  tps: 1086.01652
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Average-Default"
  value: {
-  dps: 585.85639
-  tps: 1398.43503
-  dtps: 456.25367
-  hps: 9.09543
+  dps: 553.43093
+  tps: 1307.60779
+  dtps: 457.83532
+  hps: 7.51378
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Dwarf-forever_l60-Righteous Fury-forever_protection-FullBuffs-Forever-Consumes-LongMultiTarget"
  value: {
-  dps: 660.22345
-  tps: 2039.63625
+  dps: 642.97313
+  tps: 1991.69653
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Dwarf-forever_l60-Righteous Fury-forever_protection-FullBuffs-Forever-Consumes-LongSingleTarget"
  value: {
-  dps: 309.12413
-  tps: 880.78089
+  dps: 291.9423
+  tps: 833.01748
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Dwarf-forever_l60-Righteous Fury-forever_protection-FullBuffs-Forever-Consumes-ShortSingleTarget"
  value: {
-  dps: 364.49866
-  tps: 1035.76903
+  dps: 346.56944
+  tps: 985.89876
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Dwarf-forever_l60-Righteous Fury-forever_protection-NoBuffs-Forever-Consumes-LongMultiTarget"
  value: {
-  dps: 97.3543
-  tps: 390.07846
+  dps: 92.86932
+  tps: 377.06528
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Dwarf-forever_l60-Righteous Fury-forever_protection-NoBuffs-Forever-Consumes-LongSingleTarget"
  value: {
-  dps: 67.29864
-  tps: 206.1052
+  dps: 62.67433
+  tps: 192.70248
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Dwarf-forever_l60-Righteous Fury-forever_protection-NoBuffs-Forever-Consumes-ShortSingleTarget"
  value: {
-  dps: 133.9743
-  tps: 390.86341
+  dps: 124.31806
+  tps: 363.5455
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Human-forever_l60-Righteous Fury-forever_protection-FullBuffs-Forever-Consumes-LongMultiTarget"
  value: {
-  dps: 651.35051
-  tps: 2012.45796
+  dps: 634.45076
+  tps: 1965.47453
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Human-forever_l60-Righteous Fury-forever_protection-FullBuffs-Forever-Consumes-LongSingleTarget"
  value: {
-  dps: 308.11642
-  tps: 878.46295
+  dps: 290.99846
+  tps: 830.88171
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Human-forever_l60-Righteous Fury-forever_protection-FullBuffs-Forever-Consumes-ShortSingleTarget"
  value: {
-  dps: 363.89366
-  tps: 1035.22409
+  dps: 345.96789
+  tps: 985.33667
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Human-forever_l60-Righteous Fury-forever_protection-NoBuffs-Forever-Consumes-LongMultiTarget"
  value: {
-  dps: 105.95929
-  tps: 446.36331
+  dps: 101.02712
+  tps: 432.09841
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Human-forever_l60-Righteous Fury-forever_protection-NoBuffs-Forever-Consumes-LongSingleTarget"
  value: {
-  dps: 71.84611
-  tps: 219.76124
+  dps: 66.79051
+  tps: 205.14736
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-Settings-Human-forever_l60-Righteous Fury-forever_protection-NoBuffs-Forever-Consumes-ShortSingleTarget"
  value: {
-  dps: 135.81859
-  tps: 396.15429
+  dps: 126.30947
+  tps: 369.14919
  }
 }
 dps_results: {
  key: "TestProtection-Phase1-SwitchInFrontOfTarget-Default"
  value: {
-  dps: 667.09722
-  tps: 1568.74282
-  dtps: 416.80373
-  hps: 9.16838
+  dps: 633.3827
+  tps: 1474.5523
+  dtps: 418.39811
+  hps: 7.57401
  }
 }

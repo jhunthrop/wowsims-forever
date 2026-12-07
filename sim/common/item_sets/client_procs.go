@@ -19,10 +19,15 @@ type bonusModel func(bonusID int32) core.ApplyEffect
 // assumption, listed as such in the lane report.
 var unstatedProcRate = procRate{ppm: core.UnstatedProcsPerMinute}
 
-// furiousStormVanillaSpell is the vanilla bonus whose proc The Furious
-// Storm and Crusader's Wrath rework: the same trigger spell, 27775 and
-// 27499 alike. The reworked bonuses state no chance, so they keep its.
-const furiousStormVanillaSpell int32 = 27774
+// furiousStormVanillaChance is the chance of the vanilla bonus whose proc
+// The Furious Storm and Crusader's Wrath rework: the same trigger spell,
+// 27775 and 27499 alike. The reworked bonuses state no chance, so they keep
+// the vanilla one's, The Furious Storm 27774's ProcChance 4. That row left
+// the generated set rows in client 1.60.1.71309 with its set (519), so the
+// rate is kept here.
+const furiousStormVanillaChance = 4
+
+var furiousStormVanillaRate = procRate{chance: furiousStormVanillaChance / percent}
 
 // energize restores a resource when a bonus procs: "your spellcasts have a
 // 5% chance to energize you for 200 mana".
@@ -50,7 +55,6 @@ func energizeOn(kindOf func(bonusID int32) procKind, unstated procRate) bonusMod
 var (
 	manaOnSpellcast    = energize(onSpellcast, procRate{})
 	manaOnAutoattack   = energize(onAutoattack, procRate{})
-	manaOnRangedAttack = energize(onRangedAttack, procRate{})
 	resourceOnMeleeHit = energizeOn(meleeKindOf, unstatedProcRate)
 )
 
@@ -68,10 +72,6 @@ func burstStats(trigger triggeredSpell) stats.Stats {
 // spell power for the trigger spell's duration.
 var spellPowerBurst = spellPowerBurstOn(onMeleeAutoattack, onSpellcast)
 
-// spellPowerBurstOnCast is the vanilla Furious Storm (the Tier 0.5 sets
-// keep the original rows): the same burst, only on a spellcast.
-var spellPowerBurstOnCast = spellPowerBurstOn(onSpellcast)
-
 func spellPowerBurstOn(kinds ...procKind) bonusModel {
 	return func(bonusID int32) core.ApplyEffect {
 		bonus := core.MustClientSpellRow(bonusID)
@@ -80,7 +80,7 @@ func spellPowerBurstOn(kinds ...procKind) bonusModel {
 		if !ok {
 			panic("item_sets: the spell power burst trigger is not a flat bonus")
 		}
-		rate := rateOf(bonusID, rateOf(furiousStormVanillaSpell, procRate{}))
+		rate := rateOf(bonusID, furiousStormVanillaRate)
 		return func(agent core.Agent) {
 			character := agent.GetCharacter()
 			aura := character.NewTemporaryStatsAura(trigger.row.Name, trigger.actionID(), flat.Stats, trigger.duration())

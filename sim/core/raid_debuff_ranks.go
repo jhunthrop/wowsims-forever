@@ -83,10 +83,11 @@ var (
 
 	// Hunter's Mark: ranged attack power against the target (effect 1,
 	// aura 127). Rank 4 is 14325, the rank SkillLineAbility teaches.
+	// Client 1.60.1.71309 cut every rank (26/59/98/143 to 15/35/60/90).
 	HuntersMarkRanks = BuffRanks{
-		{SpellID: 1130, Level: 6, Amount: 26},
-		{SpellID: 14323, Level: 22, Amount: 59},
-		{SpellID: 14324, Level: 40, Amount: 98},
+		{SpellID: 1130, Level: 6, Amount: 15},
+		{SpellID: 14323, Level: 22, Amount: 35},
+		{SpellID: 14324, Level: 40, Amount: 60},
 		{SpellID: HuntersMarkTopRankSpellID, Level: 58, Amount: HuntersMarkTopRankRangedAttackPower},
 	}
 

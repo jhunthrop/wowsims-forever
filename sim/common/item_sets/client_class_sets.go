@@ -4,10 +4,6 @@ package item_sets
 // Virtuous sets, which carry the same bonus spells at the same models.
 func init() {
 	registerClientSets(
-		// Vestments of the Virtuous (two pieces obtainable).
-		clientSet{id: 514, noSim: map[int32]string{27778: noSimUnreachable}},
-		// Soulforge Armor (two pieces obtainable).
-		clientSet{id: 516, noSim: map[int32]string{27498: noSimUnreachable}},
 		// Feralheart Raiment.
 		clientSet{
 			id:     1667,
@@ -70,20 +66,8 @@ func init() {
 				1302721: noSimStruckUtility,
 			},
 		},
-		// The vanilla ids of the Tier 0.5 class sets: the client keeps the
-		// original rows (2/4/6/8 bonuses) beside the Forever variants above,
-		// and Phase 1 items carry both ids, so each id needs its own set.
-		// Battlegear of Heroism (two pieces obtainable).
-		clientSet{id: 511, noSim: map[int32]string{27419: noSimSelfHeal}},
-		// Darkmantle Armor (two pieces obtainable).
-		clientSet{id: 512, models: map[int32]bonusModel{27787: resourceOnMeleeHit}},
-		// Feralheart Raiment.
-		clientSet{id: 513, noSim: map[int32]string{27781: noSimStruckUtility}},
-		// Beastmaster Armor (two pieces obtainable).
-		clientSet{id: 515, models: map[int32]bonusModel{27785: manaOnRangedAttack}},
-		// Sorcerer's Regalia (two pieces obtainable).
-		clientSet{id: 517, noSim: map[int32]string{27867: noSimStruckUtility}},
-		// The Five Thunders (one piece obtainable).
-		clientSet{id: 519, models: map[int32]bonusModel{27774: spellPowerBurstOnCast}},
+		// The vanilla ids of the Tier 0.5 class sets (511 to 519) left Phase 1
+		// in client 1.60.1.71309: no obtainable piece carries them, and the
+		// Forever variants above hold all eight pieces.
 	)
 }

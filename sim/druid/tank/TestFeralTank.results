@@ -62,7 +62,7 @@ stat_weights_results: {
   weights: 0
   weights: 0
   weights: 0
-  weights: 0.11802
+  weights: 0
   weights: 5.77758
   weights: 0
   weights: 0
@@ -125,8 +125,8 @@ dps_results: {
 dps_results: {
  key: "TestFeralTank-Phase1-AllItems-FeralheartRaiment"
  value: {
-  dps: 488.71931
-  tps: 1735.25631
+  dps: 491.19576
+  tps: 1743.78988
  }
 }
 dps_results: {

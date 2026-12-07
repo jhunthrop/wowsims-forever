@@ -290,6 +290,21 @@ func (druid *Druid) manageCooldownsEnabled() {
 // talent measured as worth nothing.
 const moonkinFormCritChance = 3
 
+// moonkinFormSpellDamage is the form's "increasing Arcane and Nature damage
+// done by 10%" (passive 24905 effect 3, aura 79, school mask 72), Moonfury's
+// bonus moved into the form by client 1.60.1.71309.
+const moonkinFormSpellDamage = 1.10
+
+// moonkinFormSchools are the schools the form's damage bonus multiplies.
+var moonkinFormSchools = [...]stats.SchoolIndex{stats.SchoolIndexArcane, stats.SchoolIndexNature}
+
+// scaleMoonkinFormSchools multiplies the form's schools' damage by factor.
+func (druid *Druid) scaleMoonkinFormSchools(factor float64) {
+	for _, school := range moonkinFormSchools {
+		druid.PseudoStats.SchoolDamageDealtMultiplier[school] *= factor
+	}
+}
+
 func (druid *Druid) registerMoonkinFormSpell() {
 	if !druid.Talents.MoonkinForm {
 		return
@@ -308,12 +323,14 @@ func (druid *Druid) registerMoonkinFormSpell() {
 				druid.CancelShapeshift(sim)
 			}
 			druid.form = Moonkin
+			druid.scaleMoonkinFormSchools(moonkinFormSpellDamage)
 			if !druid.raidHasMoonkinAura {
 				druid.AddStatsDynamic(sim, critBonus)
 			}
 		},
 		OnExpire: func(aura *core.Aura, sim *core.Simulation) {
 			druid.form = Humanoid
+			druid.scaleMoonkinFormSchools(1 / moonkinFormSpellDamage)
 			if !druid.raidHasMoonkinAura {
 				druid.AddStatsDynamic(sim, critBonus.Invert())
 			}

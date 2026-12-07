@@ -128,15 +128,15 @@ func averageArcaneShotRank8Damage(t *testing.T, n int) float64 {
 // TestArcaneShotRank8DamageMatchesSpellconst guards arcane_shot.go's
 // baseDamage array against regressing back to the pre-Forever classic
 // numbers (13/21/33/59/83/115/145/183) instead of spellconst/
-// hunter.json's own flat rank-8 amount (14287: 280 since the server's
-// 70753 hotfix push, 217 before; at zero spell power so BonusCoefficient
-// contributes nothing here).
+// hunter.json's own flat rank-8 amount (14287: 196 in client
+// 1.60.1.71309, 280 after the server's 70753 hotfix push, 217 before; at
+// zero spell power so BonusCoefficient contributes nothing here).
 func TestArcaneShotRank8DamageMatchesSpellconst(t *testing.T) {
 	// The client's flat 280 plus the server's 15% of ranged attack power
 	// (attack_power_scaling.go); a bare level-60 hunter's is the same on
 	// every build below.
 	_, bare, _ := newBareHunterAtLevel(t, 60)
-	wantBase := 280.0 + arcaneShotAPCoeff*bare.GetStat(stats.RangedAttackPower)
+	wantBase := 196.0 + arcaneShotAPCoeff*bare.GetStat(stats.RangedAttackPower)
 	const oldEngineValue = 183.0
 
 	got := averageArcaneShotRank8Damage(t, 30)
@@ -270,16 +270,14 @@ func TestAspectOfTheHawkCastsRank6From58(t *testing.T) {
 	}
 }
 
-// TestVolleyHasNoCooldownMatchingSpellconst guards volley.go against
-// reintroducing a cooldown: spellconst/hunter.json's cooldown_ms and
-// category_cooldown_ms are both 0 for all three ranks (1510/14294/
-// 14295), and Wowhead's Forever tooltip for 1510 states "n/a" for
-// cooldown. Volley is gated only by its mana cost and its own 6s
-// channel, unchanged by this fix. Built at level 58 so hunter.Volley
-// resolves to rank 3 (14295) via the already-registered spell, rather
-// than calling the Dot-aura-registering config builder again on a
-// finalized environment.
-func TestVolleyHasNoCooldownMatchingSpellconst(t *testing.T) {
+// TestVolleyHasThirtySecondCooldownMatchingSpellconst checks Volley's
+// cooldown against spellconst/hunter.json: 1.60.1.71309 gave all three
+// ranks (1510/14294/14295) category_cooldown_ms 30000, where earlier
+// builds carried 0. Built at level 58 so hunter.Volley resolves to
+// rank 3 (14295) via the already-registered spell, rather than calling
+// the Dot-aura-registering config builder again on a finalized
+// environment.
+func TestVolleyHasThirtySecondCooldownMatchingSpellconst(t *testing.T) {
 	_, built, _ := newBareHunterAtLevel(t, 58)
 	if built.Volley == nil {
 		t.Fatal("level-58 hunter has no Volley registered")
@@ -287,8 +285,11 @@ func TestVolleyHasNoCooldownMatchingSpellconst(t *testing.T) {
 	if got, want := built.Volley.ActionID.SpellID, int32(14295); got != want {
 		t.Fatalf("Volley spell ID = %d, want rank 3 (%d)", got, want)
 	}
-	if built.Volley.CD.Timer != nil {
-		t.Errorf("Volley rank 3 has a cooldown timer, want none")
+	if built.Volley.CD.Timer == nil {
+		t.Fatal("Volley rank 3 has no cooldown timer, want the client's 30s")
+	}
+	if got, want := built.Volley.CD.Duration, 30*time.Second; got != want {
+		t.Errorf("Volley rank 3 cooldown = %v, want %v", got, want)
 	}
 }
 

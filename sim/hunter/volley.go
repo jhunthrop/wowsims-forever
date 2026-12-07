@@ -7,6 +7,8 @@ import (
 	"github.com/wowsims/classic/sim/core"
 )
 
+const volleyCooldown = 30 * time.Second
+
 func (hunter *Hunter) registerVolleySpell() {
 	ranks := 3
 
@@ -66,12 +68,13 @@ func (hunter *Hunter) getVolleyConfig(rank int) core.SpellConfig {
 			DefaultCast: core.Cast{
 				GCD: core.GCDDefault,
 			},
-			// spellconst/hunter.json carries cooldown_ms 0 and
-			// category_cooldown_ms 0 for all three ranks (1510/14294/
-			// 14295), and Wowhead's Forever tooltip for 1510 states
-			// "n/a" for cooldown -- Volley is gated purely by its mana
-			// cost and the 6s channel (below), the same as Classic. The
-			// engine used to give it a fictitious 60s cooldown.
+			// spellconst/hunter.json gives all three ranks (1510/14294/
+			// 14295) category_cooldown_ms 30000 since 1.60.1.71309;
+			// earlier builds carried 0.
+			CD: core.Cooldown{
+				Timer:    hunter.NewTimer(),
+				Duration: volleyCooldown,
+			},
 		},
 
 		Dot: core.DotConfig{

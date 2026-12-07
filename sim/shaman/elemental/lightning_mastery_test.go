@@ -14,7 +14,7 @@ var (
 
 // TestLightningMasteryShortensBoltsAndFreesChainLightning guards
 // shaman.registerLightningMasteryCD against the 1.60.1.70755 client
-// (spell 16166): a 3 minute cooldown and a 15 second aura whose effect 0
+// (spell 16166): a 2 minute cooldown (3 before client 1.60.1.71309) and a 15 second aura whose effect 0
 // (aura 107 misc 10, -500, mask word 0 bit 0) takes 0.5 sec off Lightning
 // Bolt's cast time and whose effect 1 (aura 108 misc 11, -100%, mask word
 // 0 bit 1) removes Chain Lightning's cooldown, all restored when it fades.
@@ -27,8 +27,8 @@ func TestLightningMasteryShortensBoltsAndFreesChainLightning(t *testing.T) {
 	if got, want := built.LightningMastery.ActionID.SpellID, int32(16166); got != want {
 		t.Errorf("Lightning Mastery spell = %d, want %d", got, want)
 	}
-	if got, want := built.LightningMastery.CD.Duration, 3*time.Minute; got != want {
-		t.Errorf("Lightning Mastery cooldown = %v, want %v (client cooldown_ms 180000)", got, want)
+	if got, want := built.LightningMastery.CD.Duration, 2*time.Minute; got != want {
+		t.Errorf("Lightning Mastery cooldown = %v, want %v (client cooldown_ms 120000)", got, want)
 	}
 
 	bolt := built.LightningBolt[len(built.LightningBolt)-1]

@@ -40,17 +40,18 @@ func TestBattleplateAutomaticBonusesMatchTheRows(t *testing.T) {
 	}
 }
 
-// 5P: "Reduces the cooldown on your Shield Wall ability by 30 sec".
-func TestBattleplateFivePieceShortensShieldWall(t *testing.T) {
-	shieldWallRow := clientsetbonus.SpellAt(warrior.ItemSetBattleplateOfGlory.ID, clientsetbonus.FivePieces)
-	want := time.Duration(core.MustClientSpellRow(shieldWallRow).Effects[0].Points) * time.Millisecond
+// 5P: "Reduces the cooldown on your Last Stand ability by 60 sec" (client
+// 1.60.1.71309; Shield Wall before).
+func TestBattleplateFivePieceShortensLastStand(t *testing.T) {
+	lastStandRow := clientsetbonus.SpellAt(warrior.ItemSetBattleplateOfGlory.ID, clientsetbonus.FivePieces)
+	want := time.Duration(core.MustClientSpellRow(lastStandRow).Effects[0].Points) * time.Millisecond
 
 	four := battleplateWarrior(t, 4)
 	five := battleplateWarrior(t, 5)
 	cooldown := func(w *warrior.Warrior) time.Duration {
-		return w.GetCharacter().GetSpell(core.ActionID{SpellID: warrior.ShieldWallSpellId[0]}).CD.Duration
+		return w.GetCharacter().GetSpell(core.ActionID{SpellID: warrior.TalentSpellIDs["last_stand"][0]}).CD.Duration
 	}
 	if got := cooldown(five) - cooldown(four); got != want {
-		t.Errorf("five pieces change Shield Wall's cooldown by %v, the row says %v", got, want)
+		t.Errorf("five pieces change Last Stand's cooldown by %v, the row says %v", got, want)
 	}
 }

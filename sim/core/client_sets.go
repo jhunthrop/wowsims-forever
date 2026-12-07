@@ -91,6 +91,10 @@ const (
 	clientAuraModCritAll           int32 = 290
 	clientAuraModMeleeHaste        int32 = 342
 	clientAuraModExpertise         int32 = 593
+	// clientAuraModExpertisePct is one row that "reduces the chance for
+	// your attacks to be dodged or parried by" its points in percent: what
+	// 1213289's two aura 593 rows became in client 1.60.1.71309.
+	clientAuraModExpertisePct int32 = 240
 
 	// misc values
 	clientSkillDefense      int32 = 95
@@ -417,6 +421,8 @@ func (d *flatDecoder) read(e ClientEffect) bool {
 	case clientAuraModExpertise:
 		// Dodge and parry reduction arrive as two rows of the same size.
 		d.flat.Stats[stats.Expertise] = max(d.flat.Stats[stats.Expertise], -e.Points*ExpertiseRatingPerExpertiseChance)
+	case clientAuraModExpertisePct:
+		d.flat.Stats[stats.Expertise] += e.Points * ExpertiseRatingPerExpertiseChance
 	case clientAuraModRating:
 		if e.Misc0 != clientRatingExpertise {
 			return false

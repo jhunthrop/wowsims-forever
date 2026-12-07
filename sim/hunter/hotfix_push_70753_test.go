@@ -11,7 +11,8 @@ import (
 // pipeline.hotfix_push) raised the hunter's shots. These pin the pushed
 // EffectBasePointsF of every rank, so a table that still carries the
 // shipped client's number fails here by name. Wowhead's Forever tooltips
-// still showed the shipped text when the push landed.
+// still showed the shipped text when the push landed. Client 1.60.1.71309
+// cut Arcane Shot again (18 to 196 by rank); the other shots keep the push.
 func TestHotfixPush70753HunterAmounts(t *testing.T) {
 	cases := []struct {
 		name string
@@ -21,7 +22,7 @@ func TestHotfixPush70753HunterAmounts(t *testing.T) {
 		{"Aimed Shot", func(r int) float64 { return AimedShotDamage[r].Amount },
 			[]float64{0, 40, 70, 115, 185, 260, 350}},
 		{"Arcane Shot", func(r int) float64 { return ArcaneShotDamage[r].Amount },
-			[]float64{0, 25, 35, 50, 85, 120, 175, 220, 280}},
+			[]float64{0, 18, 25, 35, 60, 84, 122, 154, 196}},
 		{"Serpent Sting per tick", func(r int) float64 { return SerpentStingDamage[r].Amount },
 			[]float64{0, 3, 7, 14, 26, 40, 58, 75, 100, 135}},
 		{"Sniper Shot", func(r int) float64 { return SniperShotDamage[r].Amount },

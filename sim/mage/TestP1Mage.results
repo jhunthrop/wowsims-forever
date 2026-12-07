@@ -174,8 +174,8 @@ dps_results: {
 dps_results: {
  key: "TestP1Mage-Phase1-AllItems-Sorcerer'sRegalia"
  value: {
-  dps: 723.72087
-  tps: 676.02019
+  dps: 740.32876
+  tps: 693.69686
  }
 }
 dps_results: {

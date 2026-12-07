@@ -441,8 +441,8 @@ dps_results: {
 dps_results: {
  key: "TestEnhancement-Phase1-AllItems-TheFiveThunders"
  value: {
-  dps: 988.5087
-  tps: 1157.42737
+  dps: 989.86535
+  tps: 1159.41148
  }
 }
 dps_results: {
@@ -700,8 +700,8 @@ dps_results: {
 dps_results: {
  key: "TestEnhancement-Phase2-AllItems-TheFiveThunders"
  value: {
-  dps: 999.4274
-  tps: 1177.29575
+  dps: 1000.80792
+  tps: 1179.42209
  }
 }
 dps_results: {
@@ -959,8 +959,8 @@ dps_results: {
 dps_results: {
  key: "TestEnhancement-Phase3-AllItems-TheFiveThunders"
  value: {
-  dps: 1037.99814
-  tps: 1212.73478
+  dps: 1039.40697
+  tps: 1214.88565
  }
 }
 dps_results: {
@@ -1218,8 +1218,8 @@ dps_results: {
 dps_results: {
  key: "TestEnhancement-Phase5-AllItems-TheFiveThunders"
  value: {
-  dps: 1044.80359
-  tps: 1217.54695
+  dps: 1046.21356
+  tps: 1219.63437
  }
 }
 dps_results: {

@@ -17,6 +17,9 @@ import (
 // down with them: the 70707 hotfix push of 31 October (wago.tools/hotfixes)
 // sets SpellPower 185892, 186383 and 184913 to 100, 150 and 195, the levels
 // and amounts to the ones below, and Wowhead's live tooltips read the same.
+// Client 1.60.1.71309 cut the damage about 18% (75/110/153/221 to
+// 62/90/125/181) and the coefficient from 0.08 to 0.065.
+//
 // The client tables (spellconst/paladin.json) carry the same since the
 // site's pipeline layers the server's push (round 6; the shipped rows read
 // levels 40/50/60, 110/153/221 and 150/195/240 mana), and the 0.08
@@ -31,20 +34,20 @@ var HolyShieldValues = []struct {
 	manaCost float64
 	damage   float64
 }{
-	{level: 30, spellID: 20925, procID: 20955, manaCost: 100, damage: 75},
-	{level: 40, spellID: 20927, procID: 20956, manaCost: 150, damage: 110},
-	{level: 50, spellID: 20928, procID: 20957, manaCost: 195, damage: 153},
-	// Client 1.60.1.70753 adds rank 4 (1239570): level 60, 240 mana, 221
+	{level: 30, spellID: 20925, procID: 20955, manaCost: 100, damage: 62},
+	{level: 40, spellID: 20927, procID: 20956, manaCost: 150, damage: 90},
+	{level: 50, spellID: 20928, procID: 20957, manaCost: 195, damage: 125},
+	// Client 1.60.1.70753 adds rank 4 (1239570): level 60, 240 mana, 181
 	// Holy damage a block on its aura (spellconst/paladin.json). The client
 	// states no damage spell of its own, so 27179, an id the Forever client
 	// does not carry, names the engine's proc.
-	{level: 60, spellID: 1239570, procID: 27179, manaCost: 240, damage: 221},
+	{level: 60, spellID: 1239570, procID: 27179, manaCost: 240, damage: 181},
 }
 
 const (
 	// holyShieldCharges and holyShieldBlockChance are the Holy Shield
 	// talent's text (node 105628): "Increases chance to block by 30% for
-	// 10 sec, and deals 75 Holy damage for each attack blocked while
+	// 10 sec, and deals 62 Holy damage for each attack blocked while
 	// active. Damage caused by Holy Shield causes 20% additional threat.
 	// Each block expends a charge. 4 charges." The rank spells' own
 	// block effect reads 30 since build 1.60.1.70291 (it read 20 before).
@@ -52,7 +55,7 @@ const (
 	holyShieldBlockChance = 30.0
 	holyShieldThreat      = 1.2
 	holyShieldDuration    = 10 * time.Second
-	holyShieldCoefficient = 0.08
+	holyShieldCoefficient = 0.065 // client 1.60.1.71309 (0.08 before)
 )
 
 func (paladin *Paladin) registerHolyShield() {

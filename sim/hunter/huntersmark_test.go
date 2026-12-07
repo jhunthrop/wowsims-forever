@@ -105,9 +105,8 @@ func TestAspectOfTheFalconGrantsHawkAttackPowerToBothAttackKinds(t *testing.T) {
 }
 
 // TestTheRaidHuntersMarkIsTheTrainedRank: rank 4 is 14325, the id
-// SkillLineAbility teaches (row 7913, skill line 163), at 143 ranged
-// attack power on 1.60.1.70707 (SpellEffect, and the Wowhead Forever
-// tooltip). 1213268 (110) is a Season of Discovery copy no trainer
+// SkillLineAbility teaches (row 7913, skill line 163), at 90 ranged
+// attack power on client 1.60.1.71309 (143 from 1.60.1.70707). 1213268 (110) is a Season of Discovery copy no trainer
 // teaches; the raid preset's debuff and a level-60 hunter's own cast
 // both used it.
 func TestTheRaidHuntersMarkIsTheTrainedRank(t *testing.T) {
@@ -119,7 +118,7 @@ func TestTheRaidHuntersMarkIsTheTrainedRank(t *testing.T) {
 	if aura.ActionID.SpellID != 14325 {
 		t.Errorf("raid Hunter's Mark is spell %d, want 14325", aura.ActionID.SpellID)
 	}
-	if got := table.BonusAttackPowerTaken - before; got != 143 {
-		t.Errorf("raid Hunter's Mark adds %v ranged attack power, want 143", got)
+	if got := table.BonusAttackPowerTaken - before; got != 90 {
+		t.Errorf("raid Hunter's Mark adds %v ranged attack power, want 90", got)
 	}
 }

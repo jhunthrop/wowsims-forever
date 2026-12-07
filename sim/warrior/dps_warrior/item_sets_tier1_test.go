@@ -40,17 +40,18 @@ func TestBattlegearAutomaticBonusesMatchTheRows(t *testing.T) {
 	}
 }
 
-// 5P: "Reduces the cooldown on your Recklessness ability by 30 sec".
-func TestBattlegearFivePieceShortensRecklessness(t *testing.T) {
-	reckRow := clientsetbonus.SpellAt(warrior.ItemSetBattlegearOfGlory.ID, clientsetbonus.FivePieces)
-	want := time.Duration(core.MustClientSpellRow(reckRow).Effects[0].Points) * time.Millisecond
+// 5P: "Reduces the cooldown on your Bloodrage ability by 30 sec" (client
+// 1.60.1.71309; Recklessness before).
+func TestBattlegearFivePieceShortensBloodrage(t *testing.T) {
+	bloodrageRow := clientsetbonus.SpellAt(warrior.ItemSetBattlegearOfGlory.ID, clientsetbonus.FivePieces)
+	want := time.Duration(core.MustClientSpellRow(bloodrageRow).Effects[0].Points) * time.Millisecond
 
 	four := battlegearWarrior(t, 4)
 	five := battlegearWarrior(t, 5)
 	cooldown := func(w *warrior.Warrior) time.Duration {
-		return w.GetCharacter().GetSpell(core.ActionID{SpellID: warrior.RecklessnessSpellId[0]}).CD.Duration
+		return w.Bloodrage.CD.Duration
 	}
 	if got := cooldown(five) - cooldown(four); got != want {
-		t.Errorf("five pieces change Recklessness's cooldown by %v, the row says %v", got, want)
+		t.Errorf("five pieces change Bloodrage's cooldown by %v, the row says %v", got, want)
 	}
 }

@@ -38,7 +38,8 @@ func (warrior *Warrior) registerBloodrageCD() {
 	})
 
 	warrior.Bloodrage = warrior.RegisterSpell(AnyStance, core.SpellConfig{
-		ActionID: actionID,
+		ActionID:       actionID,
+		ClassSpellMask: WarriorSpellMaskBloodrage,
 		// The Forever Fury rotation casts Bloodrage by id rather than
 		// leaving it to the cooldown autocaster, so it has to be a spell
 		// the APL can name.

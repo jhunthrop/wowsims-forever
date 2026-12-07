@@ -8,10 +8,12 @@ import (
 
 // vampiricEmbraceHealShare is the share of the priest's Shadow spell damage
 // that heals each party member: 15286's effect 0 (SpellEffect 694156, aura 4)
-// states 20, and the server text reads "healed for 20% of any Shadow spell
-// damage you deal". Season of Discovery's 5% (the upstream number) is not
+// states 10 since client 1.60.1.71309 (20 before), and the server text reads
+// "healed for 10% of any Shadow spell damage you deal. You receive 100%
+// increased healing on yourself from this effect"; the self half is healing
+// the priest takes, which the sim does not measure. Season of Discovery's 5% (the upstream number) is not
 // Forever's. Improved Vampiric Embrace is not in Forever's trees.
-const vampiricEmbraceHealShare = 0.20
+const vampiricEmbraceHealShare = 0.10
 
 // vampiricEmbraceHealing is the health each party member gains from one
 // damage event on the embraced target: the share of the priest's own landed

@@ -168,7 +168,8 @@ func (warrior *Warrior) registerLastStandCD() {
 	})
 
 	lastStandSpell := warrior.RegisterSpell(AnyStance, core.SpellConfig{
-		ActionID: actionID,
+		ActionID:       actionID,
+		ClassSpellMask: WarriorSpellMaskLastStand,
 
 		RequiredLevel: LastStandLevel[0],
 

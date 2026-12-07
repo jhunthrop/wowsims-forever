@@ -58,6 +58,8 @@ const (
 	WarriorSpellMaskShieldWall
 	WarriorSpellMaskBattleShout
 	WarriorSpellMaskDemoralizingShout
+	WarriorSpellMaskBloodrage
+	WarriorSpellMaskLastStand
 
 	// Groups, for talents that target a category rather than one spell.
 	WarriorSpellMaskSpecials = WarriorSpellMaskBloodthirst | WarriorSpellMaskWhirlwind |

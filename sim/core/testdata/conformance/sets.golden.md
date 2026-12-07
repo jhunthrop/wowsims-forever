@@ -200,39 +200,6 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Garments of the Oracle | 507 | 5 | 26171 | Increased Renew Duration | hand-written | modelled |  |
 | Striker's Garb | 509 | 3 | 26173 | Striker's Arcane Shot Bonus | hand-written (legacy) | registered, not verified |  |
 | Striker's Garb | 509 | 5 | 26174 | Striker's Rapid Fire Bonus | hand-written (legacy) | registered, not verified |  |
-| Battlegear of Heroism | 511 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| Battlegear of Heroism | 511 | 4 | 27419 | Warrior's Resolve | none | no sim effect | heals the wearer on a spellcast; the sim measures no healing taken |
-| Battlegear of Heroism | 511 | 6 | 14049 | Attack Power 40 | stats | declared, matches |  |
-| Battlegear of Heroism | 511 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
-| Darkmantle Armor | 512 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| Darkmantle Armor | 512 | 4 | 27787 | Rogue Armor Energize | hand-written | modelled |  |
-| Darkmantle Armor | 512 | 6 | 14049 | Attack Power 40 | stats | declared, matches |  |
-| Darkmantle Armor | 512 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
-| Feralheart Raiment | 513 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| Feralheart Raiment | 513 | 4 | 27781 | Nature's Bounty | none | no sim effect | proc on being struck that is a utility or survival effect (heal, shield, root/snare removal, disarm, silence, freeze, flee) with no damage, threat or mana |
-| Feralheart Raiment | 513 | 6 | 9334 | Attack Power 26 | stats | declared, matches |  |
-| Feralheart Raiment | 513 | 6 | 9344 | Increase Spell Dam 15 | stats | declared, matches |  |
-| Feralheart Raiment | 513 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
-| Vestments of the Virtuous | 514 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| Vestments of the Virtuous | 514 | 4 | 27778 | Divine Protection | none | no sim effect | not reachable in Phase 1 (too few pieces obtainable) |
-| Vestments of the Virtuous | 514 | 6 | 14047 | Increase Spell Dam 23 | stats | declared, matches |  |
-| Vestments of the Virtuous | 514 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
-| Beastmaster Armor | 515 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| Beastmaster Armor | 515 | 4 | 27785 | Hunter Armor Energize | hand-written | modelled |  |
-| Beastmaster Armor | 515 | 6 | 14049 | Attack Power 40 | stats | declared, matches |  |
-| Beastmaster Armor | 515 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
-| Soulforge Armor | 516 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| Soulforge Armor | 516 | 4 | 27498 | Crusader's Wrath | none | no sim effect | not reachable in Phase 1 (too few pieces obtainable) |
-| Soulforge Armor | 516 | 6 | 14049 | Attack Power 40 | stats | declared, matches |  |
-| Soulforge Armor | 516 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
-| Sorcerer's Regalia | 517 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| Sorcerer's Regalia | 517 | 4 | 27867 | Freeze | none | no sim effect | proc on being struck that is a utility or survival effect (heal, shield, root/snare removal, disarm, silence, freeze, flee) with no damage, threat or mana |
-| Sorcerer's Regalia | 517 | 6 | 14047 | Increase Spell Dam 23 | stats | declared, matches |  |
-| Sorcerer's Regalia | 517 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
-| The Five Thunders | 519 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
-| The Five Thunders | 519 | 4 | 27774 | The Furious Storm | hand-written | modelled |  |
-| The Five Thunders | 519 | 6 | 14047 | Increase Spell Dam 23 | stats | declared, matches |  |
-| The Five Thunders | 519 | 8 | 14803 | Increased Armor 200 | stats | declared, matches |  |
 | Ironweave Battlesuit | 520 | 2 | 14803 | Increased Armor 200 | stats | declared, matches |  |
 | Ironweave Battlesuit | 520 | 3 | 26283 | Increased Spell Penetration 05 | hand-written | modelled |  |
 | Ironweave Battlesuit | 520 | 4 | 27733 | Ironweave Battlesuit | none | no sim effect | movement, regeneration out of combat, or defence against effects the sim does not produce |
@@ -566,27 +533,27 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Manaflare Regalia | 2098 | 2 | 1300947 | 1.60.0 - Item - Tier 1 - Mage 2P Bonus - Hit | stats | declared, matches |  |
 | Manaflare Regalia | 2098 | 3 | 1301013 | 1.60.0 - Item - Tier 1 - Mage 3P Bonus - Counterspell | hand-written | modelled |  |
 | Manaflare Regalia | 2098 | 4 | 1301079 | 1.60.0 - Item - Tier 1 - Mage 4P Bonus - SP vs. Elementals | stats | declared, matches |  |
-| Manaflare Regalia | 2098 | 5 | 1301488 | 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Frostfire Bolt | hand-written | modelled |  |
+| Manaflare Regalia | 2098 | 5 | 1301488 | 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost | hand-written | modelled |  |
 | Grimstitch Armor | 2099 | 2 | 1300956 | 1.60.0 - Item - Tier 1 - Rogue 2P Bonus - Hit | stats | declared, matches |  |
 | Grimstitch Armor | 2099 | 3 | 1301047 | 1.60.0 - Item - Tier 1 - Rogue 3P Bonus - Kidney Shot | none | no sim effect | reduces the cooldown of Kidney Shot, a utility stun the sim never casts |
 | Grimstitch Armor | 2099 | 4 | 1301088 | 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids | stats | declared, matches |  |
-| Grimstitch Armor | 2099 | 5 | 1301708 | 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Envenom and Eviscerate | hand-written | modelled |  |
+| Grimstitch Armor | 2099 | 5 | 1301708 | 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark | hand-written | modelled |  |
 | Demonheart Raiment | 2100 | 2 | 1300966 | 1.60.0 - Item - Tier 1 - Warlock 2P Bonus - Hit | stats | declared, matches |  |
 | Demonheart Raiment | 2100 | 3 | 1301068 | 1.60.0 - Item - Tier 1 - Warlock 3P Bonus - Banish | none | no sim effect | shortens the cast time of Banish, crowd control the sim never casts |
 | Demonheart Raiment | 2100 | 4 | 1301094 | 1.60.0 - Item - Tier 1 - Warlock 4P Bonus - SP vs. Demons | stats | declared, matches |  |
 | Demonheart Raiment | 2100 | 5 | 1301715 | 1.60.0 - Item - Tier 1 - Warlock 5P Bonus - Life Tap | hand-written | modelled |  |
 | Wildstalker Armor | 2101 | 2 | 1300945 | 1.60.0 - Item - Tier 1 - Hunter 2P Bonus - Haste | stats | declared, matches |  |
-| Wildstalker Armor | 2101 | 3 | 1301012 | 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Frost and Freezing Trap | none | no sim effect | reduces the cooldown of Frost Trap and Freezing Trap, crowd control the sim never casts |
+| Wildstalker Armor | 2101 | 3 | 1301012 | 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps | none | no sim effect | reduces the cooldown of Frost Trap and Freezing Trap, crowd control the sim never casts |
 | Wildstalker Armor | 2101 | 4 | 1301078 | 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts | stats | declared, matches |  |
 | Wildstalker Armor | 2101 | 5 | 1301252 | 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot | hand-written | modelled |  |
 | Battlegear of Glory | 2102 | 2 | 1300968 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 2P Bonus - Haste | stats | declared, matches |  |
 | Battlegear of Glory | 2102 | 3 | 1301069 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 3P Bonus - Intimidating Shout | none | no sim effect | reduces the cooldown of Intimidating Shout, crowd control the sim never casts |
 | Battlegear of Glory | 2102 | 4 | 1301095 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids | stats | declared, matches |  |
-| Battlegear of Glory | 2102 | 5 | 1301721 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Recklessness | hand-written | modelled |  |
+| Battlegear of Glory | 2102 | 5 | 1301721 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage | hand-written | modelled |  |
 | Battleplate of Glory | 2103 | 2 | 1300970 | 1.60.0 - Item - Tier 1 - Warrior - Protection 2P Bonus - Defense | stats | declared, matches |  |
-| Battleplate of Glory | 2103 | 3 | 1301071 | 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Intervene | none | no sim effect | reduces the cooldown of Intervene, a movement ability the sim never casts |
+| Battleplate of Glory | 2103 | 3 | 1301071 | 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout | none | no sim effect | reduces the cooldown of Challenging Shout, a taunt the sim never casts |
 | Battleplate of Glory | 2103 | 4 | 1301096 | 1.60.0 - Item - Tier 1 - Warrior - Protection 4P Bonus - Expertise | stats | declared, matches |  |
-| Battleplate of Glory | 2103 | 5 | 1301722 | 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Shield Wall | hand-written | modelled |  |
+| Battleplate of Glory | 2103 | 5 | 1301722 | 1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand | hand-written | modelled |  |
 | Vestments of Conviction | 2104 | 2 | 1300954 | 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 2P Bonus - Spirit | stats | declared, matches |  |
 | Vestments of Conviction | 2104 | 3 | 1301041 | 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 3P Bonus - Fear Ward | none | no sim effect | reduces the cooldown of Fear Ward, a utility ability the sim never casts |
 | Vestments of Conviction | 2104 | 4 | 1301085 | 1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 4P Bonus - Healing/Damage | stats | declared, matches |  |
@@ -618,15 +585,15 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | The Spiritcaller's Storm | 2111 | 2 | 1300959 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 2P Bonus - Hit | stats | declared, matches |  |
 | The Spiritcaller's Storm | 2111 | 3 | 1301053 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 3P Bonus - Earthbind Totem | none | no sim effect | reduces the cooldown of Earthbind Totem, a utility totem the sim never drops |
 | The Spiritcaller's Storm | 2111 | 4 | 1301092 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 4P Bonus - SP vs. Elementals | stats | declared, matches |  |
-| The Spiritcaller's Storm | 2111 | 5 | 1301711 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lava Burst | none | no sim effect | reduces the cooldown of Lava Burst, which no shaman can learn since client 1.60.1.70755 |
+| The Spiritcaller's Storm | 2111 | 5 | 1301711 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery | hand-written | modelled |  |
 | Grovekeeper Raiment | 2112 | 2 | 1300943 | 1.60.0 - Item - Tier 1 - Druid - Restoration 2P Bonus - Spirit | stats | declared, matches |  |
-| Grovekeeper Raiment | 2112 | 3 | 1301006 | 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Barkskin | none | no sim effect | reduces the cooldown of Barkskin, which only the bear kit registers; the restoration druid never casts it |
+| Grovekeeper Raiment | 2112 | 3 | 1301006 | 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth | none | no sim effect | reduces the cooldown of Barkskin, which only the bear kit registers; the restoration druid never casts it |
 | Grovekeeper Raiment | 2112 | 4 | 1301077 | 1.60.0 - Item - Tier 1 - Druid - Restoration 4P Bonus - Healing/Damage | stats | declared, matches |  |
 | Grovekeeper Raiment | 2112 | 5 | 1301250 | 1.60.0 - Item - Tier 1 - Druid - Restoration 5P Bonus - Swiftmend | hand-written | modelled |  |
 | Grovekeeper Rage | 2113 | 2 | 1300942 | 1.60.0 - Item - Tier 1 - Druid - Guardian 2P Bonus - Defense | stats | declared, matches |  |
-| Grovekeeper Rage | 2113 | 3 | 1301005 | 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Rebirth | none | no sim effect | lets Rebirth be cast in Bear Form and shortens its cast time; the sim never resurrects |
+| Grovekeeper Rage | 2113 | 3 | 1301005 | 1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar | none | no sim effect | lets Rebirth be cast in Bear Form and shortens its cast time; the sim never resurrects |
 | Grovekeeper Rage | 2113 | 4 | 1301076 | 1.60.0 - Item - Tier 1 - Druid - Guardian 4P Bonus - Expertise | stats | declared, matches |  |
-| Grovekeeper Rage | 2113 | 5 | 1301249 | 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Berserk | none | no sim effect | reduces the cooldown of Berserk, which client 1.60.1.70707 removed from the Feral tree |
+| Grovekeeper Rage | 2113 | 5 | 1301249 | 1.60.0 - Item - Tier 1 - Druid - Guardian 5P Bonus - Barkskin | none | no sim effect | reduces the cooldown of Berserk, which client 1.60.1.70707 removed from the Feral tree |
 | Grovekeeper Eclipse | 2114 | 2 | 1300940 | 1.60.0 - Item - Tier 1 - Druid - Balance 2P Bonus - Hit | stats | declared, matches |  |
 | Grovekeeper Eclipse | 2114 | 3 | 1300975 | 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp | none | no sim effect | reduces the cooldown of Nature's Grasp, a root the sim never casts |
 | Grovekeeper Eclipse | 2114 | 4 | 1301073 | 1.60.0 - Item - Tier 1 - Druid - Balance 4P Bonus - SP vs. Demons | stats | declared, matches |  |

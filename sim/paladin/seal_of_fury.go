@@ -29,16 +29,17 @@ import (
 // sealOfFuryProcDamage is each rank's flat proc damage, the client's own
 // effect 2 amount on the proc spells. The client gives no per-level growth
 // on the proc (it is "regardless of weapon speed" and flat), so it is one
-// number per rank.
+// number per rank. Client 1.60.1.71309 cut every rank about 17% (rank 7
+// 35 -> 29).
 var sealOfFuryProcDamage = [sealOfFuryRankCount + 1]clientdamage.Effect{
 	{},
-	{Amount: 6, SpellLevel: 1},
-	{Amount: 9, SpellLevel: 1},
-	{Amount: 14, SpellLevel: 1},
-	{Amount: 19, SpellLevel: 1},
-	{Amount: 25, SpellLevel: 1},
-	{Amount: 32, SpellLevel: 1},
-	{Amount: 35, SpellLevel: 1},
+	{Amount: 5, SpellLevel: 1},
+	{Amount: 7, SpellLevel: 1},
+	{Amount: 11, SpellLevel: 1},
+	{Amount: 16, SpellLevel: 1},
+	{Amount: 21, SpellLevel: 1},
+	{Amount: 26, SpellLevel: 1},
+	{Amount: 29, SpellLevel: 1},
 }
 
 // JudgementOfFuryDamage is the generated roll for the judgement's ids
@@ -51,8 +52,8 @@ const (
 	sealOfFuryRankCount = 7
 
 	// The client's sp_coefficient on the proc and on the judgement.
-	sealOfFuryProcCoefficient  = 0.10
-	judgementOfFuryCoefficient = 0.429 // client 1.60.1.70425 (0.45 before)
+	sealOfFuryProcCoefficient  = 0.082 // client 1.60.1.71309 (0.10 before)
+	judgementOfFuryCoefficient = 0.352 // client 1.60.1.71309 (0.429 from 70425, 0.45 before)
 
 	sealOfFuryDuration = 30 * time.Second
 

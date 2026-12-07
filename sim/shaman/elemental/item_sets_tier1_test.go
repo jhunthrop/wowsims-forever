@@ -2,6 +2,7 @@ package elemental
 
 import (
 	"testing"
+	"time"
 
 	"github.com/wowsims/classic/sim/common/clientsetbonus"
 	"github.com/wowsims/classic/sim/common/clientsetbonus/clientsetbonustest"
@@ -41,18 +42,16 @@ func TestSpiritcallersStormFlatBonusesMatchTheRows(t *testing.T) {
 	})
 }
 
-// 5P: "Reduces the cooldown on your Lava Burst spell by 1 sec". No shaman
-// can learn Lava Burst since client 1.60.1.70755, so the bonus is declared
-// NoSim rather than modelled.
-func TestSpiritcallersStormFivePieceIsNoSim(t *testing.T) {
-	fivePiece := clientsetbonus.SpellAt(spiritcallersStormSetID, clientsetbonus.FivePieces)
-	for _, model := range core.ClientSetModels()[spiritcallersStormSetID] {
-		if model.SpellID == fivePiece {
-			if model.Kind != core.ClientBonusNoSim {
-				t.Errorf("5-piece %d is %v, want NoSim", fivePiece, model.Kind)
-			}
-			return
-		}
+// 5P: "Reduces the cooldown on your Lightning Mastery spell by 30 sec"
+// (client 1.60.1.71309; Lava Burst, which no shaman can learn, before).
+func TestSpiritcallersStormFivePieceShortensLightningMastery(t *testing.T) {
+	row := clientsetbonus.SpellAt(spiritcallersStormSetID, clientsetbonus.FivePieces)
+	want := time.Duration(core.MustClientSpellRow(row).Effects[0].Points) * time.Millisecond
+	talents := elementalTalentString(nodeLightningMastery, 1)
+
+	four := spiritcallersStormShaman(t, proto.Race_RaceOrc, talents, 4)
+	five := spiritcallersStormShaman(t, proto.Race_RaceOrc, talents, 5)
+	if got := five.LightningMastery.CD.Duration - four.LightningMastery.CD.Duration; got != want {
+		t.Errorf("five pieces change Lightning Mastery's cooldown by %v, the row says %v", got, want)
 	}
-	t.Fatalf("5-piece %d is not among the set's models", fivePiece)
 }

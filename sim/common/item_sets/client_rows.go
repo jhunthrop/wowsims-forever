@@ -138,12 +138,6 @@ var (
 		procMask: core.ProcMaskWhiteHit,
 		outcome:  core.OutcomeLanded,
 	}
-	onRangedAttack = procKind{
-		name:     "ranged attack",
-		callback: core.CallbackOnSpellHitDealt,
-		procMask: core.ProcMaskRanged,
-		outcome:  core.OutcomeLanded,
-	}
 	onMeleeAutoattack = procKind{
 		name:     "melee autoattack",
 		callback: core.CallbackOnSpellHitDealt,

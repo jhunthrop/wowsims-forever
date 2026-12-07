@@ -129,7 +129,7 @@ func (druid *Druid) healOverTimeConfig(name string, rank int, spec healingRank, 
 // multiplier together with the periodic bonus (Genesis).
 //
 // core.Dot.SnapshotHeal is not used: it multiplies by the caster's damage
-// multipliers (Moonfury's school bonus, Naturalist's damage), which are not a
+// multipliers (Moonkin Form's school bonus, Naturalist's damage), which are not a
 // healer's, and leaves the healing multiplier (Gift of Nature) out.
 func snapshotHealing(dot *core.Dot, target *core.Unit, tickRoll float64, isRollover bool) {
 	if isRollover {

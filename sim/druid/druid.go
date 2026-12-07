@@ -84,7 +84,7 @@ const (
 	DruidSpellMaskBalanceDirectDamage = DruidSpellMaskWrath | DruidSpellMaskStarfire | DruidSpellMaskMoonfire
 
 	// Wrath, Starfire, Moonfire and Insect Swarm: the Balance damage spells
-	// Moonglow and Improved Wrath discount and Nature's Grace's global
+	// Moonglow and Starlight Wrath discount and Nature's Grace's global
 	// cooldown cut reaches ("your damaging spells").
 	DruidSpellMaskBalanceDamage = DruidSpellMaskWrath | DruidSpellMaskStarfire | DruidSpellMaskMoonfire | DruidSpellMaskInsectSwarm
 

@@ -100,6 +100,7 @@ const (
 	ShamanSpellMaskEarthShock
 	ShamanSpellMaskFrostShock
 	ShamanSpellMaskStormstrike
+	ShamanSpellMaskLightningMastery
 )
 
 // ShamanSpellMaskHealing is every direct heal a healing talent reaches

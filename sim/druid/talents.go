@@ -40,12 +40,12 @@ func (druid *Druid) ApplyTalents() {
 	// Balance
 	druid.registerMoonkinFormSpell()
 	druid.applyOmenOfClarity()
-	druid.applyImprovedMoonfire()
+	druid.applyMoonAndStars()
+	druid.applyMoonAndStarsPushback()
 	druid.applyVengeance()
 	druid.applyNaturesGrace()
 	druid.applyMoonglow()
-	druid.applyImprovedWrath()
-	druid.applyMoonfury()
+	druid.applyStarlightWrath()
 	druid.applyGenesis()
 	druid.applyNaturesMajesty()
 	druid.applyNaturesReach()
@@ -65,6 +65,19 @@ func (druid *Druid) ApplyTalents() {
 	// Entangling Roots is a crowd-control spell this package does not
 	// register, so neither changes a number here.
 	_, _ = druid.Talents.ImprovedEntanglingRoots, druid.Talents.Overgrowth
+
+	// Improved Starfire (node 104933, 2 ranks since client 1.60.1.71309):
+	// "Your Starfire spell has a 8%/15% chance to stun its target for 3
+	// sec." Its cast-time effect became a dummy in that build (Starlight
+	// Wrath took the cut). The stun is crowd control a raid boss is immune
+	// to: not modeled.
+	//
+	// Dreamstate (node 104936, 408258, Moonfury's slot since 1.60.1.71309):
+	// "When you cast Innervate on a target other than yourself, you gain
+	// 20% of the effect as well" a rank. The site sims one player, whose
+	// Innervate always targets itself (SelfBuffs.InnervateTarget), so the
+	// talent never fires there: not modeled.
+	_, _ = druid.Talents.ImprovedStarfire, druid.Talents.Dreamstate
 
 	// Feral
 	druid.applyBloodFrenzy()
@@ -462,26 +475,12 @@ func (druid *Druid) spendClearcasting(sim *core.Simulation, spell *core.Spell) {
 	}
 }
 
-// moonfuryDamagePerRank is Moonfury's 2% a rank (node 104936, five ranks).
-const moonfuryDamagePerRank = 0.02
-
-// applyMoonfury implements Moonfury: "Increases the damage done by your
-// Arcane and Nature spells by 2%" per rank. The client's spell (16896) is
-// a school-damage aura, so it is a multiplier on both schools rather than
-// an additive bonus on a list of spells: that list left out Insect Swarm,
-// and made the bonus add with Improved Moonfire's instead of multiplying.
-func (druid *Druid) applyMoonfury() {
-	if druid.Talents.Moonfury == 0 {
-		return
-	}
-
-	multiplier := 1 + moonfuryDamagePerRank*float64(clampRank(druid.Talents.Moonfury, 5))
-	druid.PseudoStats.SchoolDamageDealtMultiplier[stats.SchoolIndexArcane] *= multiplier
-	druid.PseudoStats.SchoolDamageDealtMultiplier[stats.SchoolIndexNature] *= multiplier
-}
-
-func (druid *Druid) applyImprovedMoonfire() {
-	if druid.Talents.ImprovedMoonfire == 0 {
+// applyMoonAndStars implements Moon and Stars (node 104931, 16821; Improved
+// Moonfire before client 1.60.1.71309). The Moonfire half is below; the
+// Starfire half, the chance not to lose casting time, is
+// applyMoonAndStarsPushback.
+func (druid *Druid) applyMoonAndStars() {
+	if druid.Talents.MoonAndStars == 0 {
 		return
 	}
 
@@ -489,7 +488,7 @@ func (druid *Druid) applyImprovedMoonfire() {
 	// spell by 5%" per rank (the client's trait curve for spell 16821 reads
 	// 5 and 10 on its crit, damage and periodic effects), where the Classic
 	// tree this replaced gave 2% a rank.
-	rank := float64(clampRank(druid.Talents.ImprovedMoonfire, 2))
+	rank := float64(clampRank(druid.Talents.MoonAndStars, 2))
 	damageMultiplier := 0.05 * rank
 	bonusCrit := 5 * rank * core.CritRatingPerCritChance
 
@@ -552,10 +551,10 @@ func (druid *Druid) applyVengeance() {
 // (node 104925, three ranks).
 var moonglowManaDiscount = [4]int64{0, 8, 17, 25}
 
-// improvedWrathManaDiscountPerRank is Improved Wrath's 10% a rank off
-// Wrath's mana cost; the 0.1 s a rank off its cast time is applied where
-// Wrath is registered. The Classic port took only the cast time.
-const improvedWrathManaDiscountPerRank = 10
+// starlightWrathManaDiscountPerRank is Starlight Wrath's 10% a rank off
+// Wrath's mana cost (node 104923, 16814; Improved Wrath before client
+// 1.60.1.71309). The Classic port took only the cast time.
+const starlightWrathManaDiscountPerRank = 10
 
 // applyMoonglow implements Moonglow. The Classic port took 3 points a rank
 // off Wrath, Starfire and Moonfire and took Starfire's off a second time
@@ -572,15 +571,47 @@ func (druid *Druid) applyMoonglow() {
 	})
 }
 
-func (druid *Druid) applyImprovedWrath() {
-	if druid.Talents.ImprovedWrath == 0 {
+// starlightWrathCastTimeCutPerRank is Starlight Wrath's 0.1 sec a rank off
+// both Wrath's and Starfire's cast time.
+const starlightWrathCastTimeCutPerRank = 100 * time.Millisecond
+
+// starlightWrathCastTimeCut is what Starlight Wrath takes off Wrath's and
+// Starfire's cast time, applied where each is registered. Starfire's share
+// arrived in client 1.60.1.71309, when Improved Starfire gave up its own.
+func (druid *Druid) starlightWrathCastTimeCut() time.Duration {
+	return starlightWrathCastTimeCutPerRank * time.Duration(clampRank(druid.Talents.StarlightWrath, 5))
+}
+
+// applyStarlightWrath implements Starlight Wrath's mana discount on Wrath.
+func (druid *Druid) applyStarlightWrath() {
+	if druid.Talents.StarlightWrath == 0 {
 		return
 	}
 
 	druid.AddStaticMod(core.SpellModConfig{
 		Kind:      core.SpellMod_PowerCost_Pct,
 		ClassMask: DruidSpellMaskWrath,
-		IntValue:  -improvedWrathManaDiscountPerRank * int64(clampRank(druid.Talents.ImprovedWrath, 5)),
+		IntValue:  -starlightWrathManaDiscountPerRank * int64(clampRank(druid.Talents.StarlightWrath, 5)),
+	})
+}
+
+// moonAndStarsPushbackPerRank is Moon and Stars' 50% a rank chance that
+// Starfire does not lose casting time from taking damage (16821 effect 3,
+// aura 108 misc 9, added in client 1.60.1.71309).
+const moonAndStarsPushbackPerRank = 0.5
+
+// applyMoonAndStarsPushback implements Moon and Stars' Starfire half: "gives
+// your Starfire spell a 50%/100% chance not to lose casting time from taking
+// damage".
+func (druid *Druid) applyMoonAndStarsPushback() {
+	if druid.Talents.MoonAndStars == 0 {
+		return
+	}
+	protection := moonAndStarsPushbackPerRank * float64(clampRank(druid.Talents.MoonAndStars, 2))
+	druid.OnSpellRegistered(func(spell *core.Spell) {
+		if spell.ClassSpellMask&DruidSpellMaskStarfire != 0 {
+			spell.PushbackReduction += protection
+		}
 	})
 }
 
@@ -666,6 +697,10 @@ func (druid *Druid) applyNaturesSplendor() {
 	})
 }
 
+// eclipseWrathCritChance is Eclipse's Wrath crit by rank, in percent (the
+// client's curve, not a clean multiple, so a table).
+var eclipseWrathCritChance = [4]float64{0, 7, 13, 20}
+
 // applyEclipse implements Eclipse (node 104935, 3 ranks, proto field
 // Eclipse): "Your Wrath spell reduces the cast time of your next 2
 // Starfire spells by 0.17/0.33/0.5 sec. Stores up to 4 charges. Lasts
@@ -680,12 +715,23 @@ func (druid *Druid) applyNaturesSplendor() {
 // elsewhere in this fork use, because OnCastComplete only fires for
 // auras that are already active and this one is not active between
 // charges.
+//
+// Client 1.60.1.71309 added "Increases the critical strike chance of your
+// Wrath spell by 7%/13%/20%" (408248 effect 4, aura 107 misc 7), a static
+// modifier beside the charges.
 func (druid *Druid) applyEclipse() {
 	if druid.Talents.Eclipse == 0 {
 		return
 	}
 
-	reduction := [4]time.Duration{0, 170 * time.Millisecond, 330 * time.Millisecond, 500 * time.Millisecond}[clampRank(druid.Talents.Eclipse, 3)]
+	rank := clampRank(druid.Talents.Eclipse, 3)
+	reduction := [4]time.Duration{0, 170 * time.Millisecond, 330 * time.Millisecond, 500 * time.Millisecond}[rank]
+
+	druid.AddStaticMod(core.SpellModConfig{
+		Kind:       core.SpellMod_BonusCrit_Flat,
+		ClassMask:  DruidSpellMaskWrath,
+		FloatValue: eclipseWrathCritChance[rank] * core.CritRatingPerCritChance,
+	})
 
 	var affectedSpells []*DruidSpell
 	eclipseAura := druid.RegisterAura(core.Aura{

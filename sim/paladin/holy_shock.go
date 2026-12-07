@@ -30,15 +30,17 @@ type holyShockRank struct {
 // (levels 30, 40, 48, 56).
 const holyShockRankCount = 4
 
+// The heals are client 1.60.1.71309's (137/187/276/384 at their own levels,
+// about 20% above the 114/156/230/320 before).
 var holyShockRanks = [holyShockRankCount]holyShockRank{
 	{castID: 1311606, healID: 1311605, level: 30, manaCost: 160, number: 0, healerOnly: true,
-		heal: clientdamage.Effect{Amount: 114, Variance: 0.075472, SpellLevel: 30, MaxLevel: 37}},
+		heal: clientdamage.Effect{Amount: 137, Variance: 0.075472, SpellLevel: 30, MaxLevel: 37}},
 	{castID: 20473, healID: 25914, level: 40, manaCost: 225, number: 1,
-		heal: clientdamage.Effect{Amount: 156, Variance: 0.075472, SpellLevel: 40, MaxLevel: 47}},
+		heal: clientdamage.Effect{Amount: 187, Variance: 0.075472, SpellLevel: 40, MaxLevel: 47}},
 	{castID: 20929, healID: 25913, level: 48, manaCost: 275, number: 2,
-		heal: clientdamage.Effect{Amount: 230, Variance: 0.075862, SpellLevel: 48, MaxLevel: 55}},
+		heal: clientdamage.Effect{Amount: 276, Variance: 0.075862, SpellLevel: 48, MaxLevel: 55}},
 	{castID: 20930, healID: 25903, level: 56, manaCost: 325, number: 3,
-		heal: clientdamage.Effect{Amount: 320, Variance: 0.078947, SpellLevel: 56, MaxLevel: 60}},
+		heal: clientdamage.Effect{Amount: 384, Variance: 0.078947, SpellLevel: 56, MaxLevel: 60}},
 }
 
 // HolyShockDamage is spellconst/paladin.json's own roll for the damage

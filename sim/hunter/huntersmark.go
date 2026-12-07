@@ -7,10 +7,16 @@ import (
 // huntersMarkRangedAttackPower is each rank's ranged attack power, indexed
 // like the generated HunterSMark tables: the client's effect 1 (aura 127,
 // ranged attack power against the target) base points of spells 1130,
-// 14323, 14324 and 14325 (1.60.1.70707 SpellEffect.csv). The generated
-// BaseDamage row of this spell is a dummy, so the amounts live here, pinned
-// by TestHuntersMarkRanksMatchClient.
-var huntersMarkRangedAttackPower = [HunterSMarkRanks + 1]float64{0, 26, 59, 98, core.HuntersMarkTopRankRangedAttackPower}
+// 14323, 14324 and 14325. The generated BaseDamage row of this spell is a
+// dummy, so the amounts are the raid debuff's (core.HuntersMarkRanks), one
+// table for both, pinned by TestHuntersMarkRanksMatchClient.
+var huntersMarkRangedAttackPower = func() [HunterSMarkRanks + 1]float64 {
+	var amounts [HunterSMarkRanks + 1]float64
+	for i, rank := range core.HuntersMarkRanks {
+		amounts[i+1] = rank.Amount
+	}
+	return amounts
+}()
 
 // huntersMarkSpellID reads a rank's id, correcting rank 4: the generator
 // kept 1213268, a Season of Discovery copy at 110 that no trainer teaches,
