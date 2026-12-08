@@ -1,0 +1,386 @@
+{
+  "type": "TypeAPL",
+  "prepullActions": [
+    {
+      "action": {
+        "castSpell": {
+          "spellId": {
+            "spellId": 14325,
+            "rank": 4
+          }
+        }
+      },
+      "doAtValue": {
+        "const": {
+          "val": "-20s"
+        }
+      }
+    },
+    {
+      "action": {
+        "move": {
+          "rangeFromTarget": {
+            "const": {
+              "val": "11.67"
+            }
+          }
+        }
+      },
+      "doAtValue": {
+        "const": {
+          "val": "-15s"
+        }
+      }
+    },
+    {
+      "action": {
+        "castSpell": {
+          "spellId": {
+            "spellId": 469145
+          }
+        }
+      },
+      "doAtValue": {
+        "const": {
+          "val": "-10s"
+        }
+      }
+    }
+  ],
+  "priorityList": [
+    {
+      "action": {
+        "autocastOtherCooldowns": {}
+      }
+    },
+    {
+      "notes": "Hunter's Mark whenever the target is unmarked: it feeds your shots, and Expose Prey needs it.",
+      "action": {
+        "condition": {
+          "not": {
+            "val": {
+              "auraIsActive": {
+                "auraId": {
+                  "spellId": 14325,
+                  "rank": 4
+                },
+                "sourceUnit": {
+                  "type": "CurrentTarget"
+                }
+              }
+            }
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 14325,
+            "rank": 4
+          }
+        }
+      }
+    },
+    {
+      "notes": "In melee, Raptor Strike replaces the swing you stepped in for. It does not use the global cooldown.",
+      "action": {
+        "castSpell": {
+          "spellId": {
+            "spellId": 14266,
+            "rank": 8,
+            "tag": 3
+          }
+        }
+      }
+    },
+    {
+      "notes": "Mongoose Bite if it is lit.",
+      "action": {
+        "condition": {
+          "auraIsActive": {
+            "auraId": {
+              "spellId": 5302
+            }
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 14271,
+            "rank": 4
+          }
+        }
+      }
+    },
+    {
+      "notes": "Lacerate when it is not ticking on the target.",
+      "action": {
+        "condition": {
+          "not": {
+            "val": {
+              "dotIsActive": {
+                "spellId": {
+                  "spellId": 1299332,
+                  "rank": 4
+                }
+              }
+            }
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 1299332,
+            "rank": 4
+          }
+        }
+      }
+    },
+    {
+      "notes": "Without Strider Kick, Wing Clip with Windfury Totem up: every hit is a Windfury chance.",
+      "action": {
+        "condition": {
+          "and": {
+            "vals": [
+              {
+                "auraIsKnown": {
+                  "auraId": {
+                    "spellId": 10610
+                  }
+                }
+              },
+              {
+                "not": {
+                  "val": {
+                    "spellIsKnown": {
+                      "spellId": {
+                        "spellId": 1317257,
+                        "rank": 1
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 14268,
+            "rank": 3
+          }
+        }
+      }
+    },
+    {
+      "notes": "Strider Kick on the way out if you have it and it is ready: its 30% speed gets you back to range sooner.",
+      "action": {
+        "condition": {
+          "cmp": {
+            "op": "OpLt",
+            "lhs": {
+              "autoTimeSinceLast": {
+                "autoType": "MainHand"
+              }
+            },
+            "rhs": {
+              "autoTimeSinceLast": {
+                "autoType": "Ranged"
+              }
+            }
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 1317257,
+            "rank": 1
+          }
+        }
+      }
+    },
+    {
+      "notes": "Once you have swung, walk back out to just past the dead zone and shoot.",
+      "action": {
+        "condition": {
+          "and": {
+            "vals": [
+              {
+                "cmp": {
+                  "op": "OpLe",
+                  "lhs": {
+                    "distanceToTarget": {}
+                  },
+                  "rhs": {
+                    "const": {
+                      "val": "5"
+                    }
+                  }
+                }
+              },
+              {
+                "cmp": {
+                  "op": "OpLt",
+                  "lhs": {
+                    "autoTimeSinceLast": {
+                      "autoType": "MainHand"
+                    }
+                  },
+                  "rhs": {
+                    "autoTimeSinceLast": {
+                      "autoType": "Ranged"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "move": {
+          "rangeFromTarget": {
+            "const": {
+              "val": "11.67"
+            }
+          }
+        }
+      }
+    },
+    {
+      "notes": "At range: Serpent Sting when it is not on the target.",
+      "action": {
+        "condition": {
+          "not": {
+            "val": {
+              "dotIsActive": {
+                "spellId": {
+                  "spellId": 13555,
+                  "rank": 8
+                }
+              }
+            }
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 13555,
+            "rank": 8
+          }
+        }
+      }
+    },
+    {
+      "notes": "Without Strider Kick, the shared 8 second cooldown goes to Aimed Shot at range. Auto Shot keeps firing through the cast.",
+      "action": {
+        "condition": {
+          "not": {
+            "val": {
+              "spellIsKnown": {
+                "spellId": {
+                  "spellId": 1317257,
+                  "rank": 1
+                }
+              }
+            }
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 20904,
+            "rank": 6
+          }
+        }
+      }
+    },
+    {
+      "notes": "Multi-Shot on two or more targets only.",
+      "action": {
+        "condition": {
+          "cmp": {
+            "op": "OpGe",
+            "lhs": {
+              "numberTargets": {}
+            },
+            "rhs": {
+              "const": {
+                "val": "2"
+              }
+            }
+          }
+        },
+        "castSpell": {
+          "spellId": {
+            "spellId": 2643,
+            "rank": 0
+          }
+        }
+      }
+    },
+    {
+      "notes": "Arcane Shot on cooldown.",
+      "action": {
+        "castSpell": {
+          "spellId": {
+            "spellId": 14287,
+            "rank": 8
+          }
+        }
+      }
+    },
+    {
+      "notes": "Step in after every Auto Shot, as soon as your melee swing will be ready when you arrive.",
+      "action": {
+        "condition": {
+          "and": {
+            "vals": [
+              {
+                "cmp": {
+                  "op": "OpGe",
+                  "lhs": {
+                    "distanceToTarget": {}
+                  },
+                  "rhs": {
+                    "const": {
+                      "val": "11.67"
+                    }
+                  }
+                }
+              },
+              {
+                "cmp": {
+                  "op": "OpLt",
+                  "lhs": {
+                    "autoTimeSinceLast": {
+                      "autoType": "Ranged"
+                    }
+                  },
+                  "rhs": {
+                    "autoTimeSinceLast": {
+                      "autoType": "MainHand"
+                    }
+                  }
+                }
+              },
+              {
+                "cmp": {
+                  "op": "OpLe",
+                  "lhs": {
+                    "autoTimeToNext": {
+                      "autoType": "MainHand"
+                    }
+                  },
+                  "rhs": {
+                    "const": {
+                      "val": "1s"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "move": {
+          "rangeFromTarget": {
+            "const": {
+              "val": "5"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
