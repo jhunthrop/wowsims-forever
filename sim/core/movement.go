@@ -81,6 +81,10 @@ type MovementHandler struct {
 	// a casting-only window never leaves melee.
 	CastingBlocked bool
 
+	// walk numbers the walk in progress; a step of an older walk (one an
+	// encounter movement window cut off) does nothing.
+	walk int
+
 	baseSpeed          float64
 	moveAura           *Aura
 	moveSpell          *Spell
@@ -175,31 +179,48 @@ func (move *MovementHandler) reset() {
 	move.CastingBlocked = false
 }
 
+// MoveTo walks the unit to moveRange yards from its target. The walk goes
+// a yard at a time, the last step whatever fraction is left, so it ends
+// exactly at moveRange (a weave walks from 5 to 11.67). Each step is timed
+// at the speed the unit has as it starts it, so a speed change during the
+// walk (Strider Kick's 30% for 3 s) takes effect from the next yard.
 func (unit *Unit) MoveTo(moveRange float64, sim *Simulation) {
 	if moveRange == unit.DistanceFromTarget {
 		return
 	}
 
-	moveDistance := moveRange - unit.DistanceFromTarget
-	moveTicks := math.Abs(moveDistance)
-	moveInterval := moveDistance / float64(moveTicks)
-
 	unit.MovementHandler.moveSpell.Cast(sim, unit.CurrentTarget)
+	unit.MovementHandler.walk++
+	unit.stepToward(sim, moveRange, unit.MovementHandler.walk)
+}
 
-	sim.AddPendingAction(NewPeriodicAction(sim, PeriodicActionOptions{
-		Period:          time.Millisecond * time.Duration(1000/(unit.MovementHandler.MoveSpeed)),
-		NumTicks:        int(moveTicks),
-		TickImmediately: false,
+// walkStepYards is the longest single step of a walk.
+const walkStepYards = 1.0
 
+func (unit *Unit) stepToward(sim *Simulation, moveRange float64, walk int) {
+	remaining := moveRange - unit.DistanceFromTarget
+	step := math.Copysign(min(walkStepYards, math.Abs(remaining)), remaining)
+
+	StartDelayedAction(sim, DelayedActionOptions{
+		DoAt: sim.CurrentTime + DurationFromSeconds(math.Abs(step)/unit.MovementHandler.MoveSpeed),
 		OnAction: func(sim *Simulation) {
-			unit.DistanceFromTarget += moveInterval
+			if walk != unit.MovementHandler.walk {
+				return
+			}
+			if math.Abs(moveRange-unit.DistanceFromTarget) <= walkStepYards {
+				unit.DistanceFromTarget = moveRange
+			} else {
+				unit.DistanceFromTarget += step
+			}
 			unit.MovementHandler.moveAura.SetStacks(sim, int32(unit.DistanceFromTarget))
 
 			if unit.DistanceFromTarget == moveRange {
 				unit.MovementHandler.moveAura.Deactivate(sim)
+				return
 			}
+			unit.stepToward(sim, moveRange, walk)
 		},
-	}))
+	})
 }
 
 // A move speed increase of 30% should be represented as 1.30 and a move speed slow of 70% should be respresented as 0.70

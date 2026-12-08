@@ -268,8 +268,18 @@ type WeaponAttack struct {
 	// for the cast to end (AutoAttackOptions.RangedShootsWhileCasting).
 	shootsWhileCasting bool
 
-	swingAt             time.Duration
-	lastSwingAt         time.Duration
+	// restartsRanged: this melee weapon's swing restarts the ranged timer
+	// (AutoAttackOptions.MeleeSwingRestartsRanged).
+	restartsRanged bool
+
+	swingAt     time.Duration
+	lastSwingAt time.Duration
+	// lastAttackAt is when this weapon last attacked: a melee swing (white
+	// or the special that replaced it), or a ranged shot leaving the
+	// weapon at the end of its wind-up. attacked is false until the first
+	// one of the iteration.
+	lastAttackAt        time.Duration
+	attacked            bool
 	extraAttacks        int32 // extra attacks that happen right away
 	extraAttacksStored  int32 // extra attack that happen on next auto (e.g reckoning)
 	extraAttacksPending int32 // extraAttacks prior to previous ones resolving for spell metrics
@@ -277,6 +287,20 @@ type WeaponAttack struct {
 
 	curSwingSpeed    float64
 	curSwingDuration time.Duration
+}
+
+func (wa *WeaponAttack) markAttacked(at time.Duration) {
+	wa.lastAttackAt = at
+	wa.attacked = true
+}
+
+// sinceLastAttack is the time since this weapon last attacked, and false
+// before its first attack of the iteration.
+func (wa *WeaponAttack) sinceLastAttack(sim *Simulation) (time.Duration, bool) {
+	if !wa.attacked {
+		return 0, false
+	}
+	return sim.CurrentTime - wa.lastAttackAt, true
 }
 
 func (wa *WeaponAttack) getWeapon() *Weapon {
@@ -392,6 +416,13 @@ func (wa *WeaponAttack) swing(sim *Simulation) time.Duration {
 		}
 
 		attackSpell.Cast(sim, wa.unit.CurrentTarget)
+		if wa != &wa.unit.AutoAttacks.ranged {
+			// A shot is marked when it leaves the weapon (finalize).
+			wa.markAttacked(sim.CurrentTime)
+		}
+		if wa.restartsRanged {
+			wa.unit.AutoAttacks.restartRangedAfterMelee(sim)
+		}
 
 		moreAttacks := !isExtraAttack && wa.extraAttacksPending > 0 // True if above cast is a normal Auto attack that triggered an Extra Attack
 		wa.castExtraAttacksTriggered(sim, moreAttacks)              // more attacks means we don't count the above cast
@@ -462,6 +493,11 @@ type AutoAttackOptions struct {
 	// the unit hardcasts fires at once instead of waiting for the cast to
 	// end (Forever hunters: Auto Shot keeps firing through Aimed Shot).
 	RangedShootsWhileCasting bool
+	// MeleeSwingRestartsRanged: every melee swing, white or the special
+	// that replaces it, restarts the ranged timer, so the next shot leaves
+	// one full ranged interval after the swing (Forever hunters; see
+	// restartRangedAfterMelee).
+	MeleeSwingRestartsRanged bool
 }
 
 func (unit *Unit) EnableAutoAttacks(agent Agent, options AutoAttackOptions) {
@@ -479,15 +515,17 @@ func (unit *Unit) EnableAutoAttacks(agent Agent, options AutoAttackOptions) {
 		IsDualWielding: options.OffHand.SwingSpeed != 0,
 
 		mh: WeaponAttack{
-			agent:        agent,
-			unit:         unit,
-			Weapon:       options.MainHand,
-			replaceSwing: options.ReplaceMHSwing,
+			agent:          agent,
+			unit:           unit,
+			Weapon:         options.MainHand,
+			replaceSwing:   options.ReplaceMHSwing,
+			restartsRanged: options.MeleeSwingRestartsRanged,
 		},
 		oh: WeaponAttack{
-			agent:  agent,
-			unit:   unit,
-			Weapon: options.OffHand,
+			agent:          agent,
+			unit:           unit,
+			Weapon:         options.OffHand,
+			restartsRanged: options.MeleeSwingRestartsRanged,
 		},
 		ranged: WeaponAttack{
 			agent:              agent,
@@ -606,12 +644,27 @@ func (aa *AutoAttacks) finalize() {
 		aa.oh.spell.TagSplitMetric(1, tagExtraAttack)
 	}
 	if aa.AutoSwingRanged {
+		// A shot leaves the weapon when its effects apply: at the end of
+		// the wind-up, or at once for one fired during a hardcast.
+		applyShot := aa.ranged.config.ApplyEffects
+		aa.ranged.config.ApplyEffects = func(sim *Simulation, target *Unit, spell *Spell) {
+			aa.ranged.markAttacked(sim.CurrentTime)
+			applyShot(sim, target, spell)
+		}
 		aa.ranged.spell = aa.ranged.unit.GetOrRegisterSpell(aa.ranged.config)
 		aa.ranged.spell.TagSplitMetric(1, tagExtraAttack)
 	}
 }
 
+// resetLastAttacks forgets every weapon's last attack, for a new iteration.
+func (aa *AutoAttacks) resetLastAttacks() {
+	aa.mh.attacked = false
+	aa.oh.attacked = false
+	aa.ranged.attacked = false
+}
+
 func (aa *AutoAttacks) reset(sim *Simulation) {
+	aa.resetLastAttacks()
 	if !aa.AutoSwingMelee && !aa.AutoSwingRanged {
 		return
 	}
@@ -915,6 +968,27 @@ func (aa *AutoAttacks) DelayMeleeBy(sim *Simulation, delay time.Duration) {
 		aa.oh.swingAt += delay
 		sim.rescheduleWeaponAttack(aa.oh.swingAt)
 	}
+}
+
+// restartRangedAfterMelee restarts the ranged timer at a melee swing, so
+// the next shot leaves one full, hasted ranged interval after the swing:
+// its wind-up starts one reload (the interval less the wind-up) from now.
+// It never brings a shot forward.
+//
+// Forever 1.60.1.71309 logs, 625 Auto Shot gaps with a swing inside from
+// 24 weaving hunters: the next Auto Shot came a median 1.12 and a p10 0.98
+// of the hunter's own clean interval after the last swing, white swings
+// and Raptor Strikes alike, wherever in the timer the swing fell
+// (design/reviews/2026-12-07-hunter-weaving/logs.md, section 3). The
+// logs cannot tell a restart from a delay of exactly one interval; the
+// effect on play is the same.
+func (aa *AutoAttacks) restartRangedAfterMelee(sim *Simulation) {
+	if !aa.AutoSwingRanged || aa.ranged.SwingSpeed <= 0 || aa.ranged.spell == nil {
+		return
+	}
+	aa.ranged.updateSwingDuration(aa.ranged.unit.RangedSwingSpeed())
+	aa.ranged.swingAt = max(aa.ranged.swingAt, sim.CurrentTime+aa.RangedSwingSpeed())
+	sim.rescheduleWeaponAttack(aa.ranged.swingAt)
 }
 
 func (aa *AutoAttacks) DelayRangedUntil(sim *Simulation, readyAt time.Duration) {

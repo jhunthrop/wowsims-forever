@@ -30,7 +30,16 @@ const DefaultAttackPowerPerDPS = 14.0
 const ArmorPenPerPercentArmor = 13.99
 
 const MaxMeleeAttackDistance = 5
-const MinRangedAttackDistance = 12
+
+// MinRangedAttackDistance is where a bow, gun or crossbow starts to fire, in
+// the sim's distance (melee range is 5). Auto Shot's range is SpellRange row
+// 114, "Hunter Range", 8 to 35 yd (client 1.60.1.71309; Arcane Shot, Serpent
+// Sting and Aimed Shot use the same row). The game counts that 8 yd minimum
+// between the two units' combat reaches, and melee range is the two reaches
+// plus 4/3 yd, so past melee range the dead zone is 8 - 4/3 yd whatever the
+// target's size. wowsims/forever derives the same 11.67 yd
+// (sim/core/constants.go, MinRangedRange).
+const MinRangedAttackDistance = MaxMeleeAttackDistance + 8.0 - 4.0/3.0
 
 const MissDodgeParryBlockCritChancePerDefense = 0.04
 

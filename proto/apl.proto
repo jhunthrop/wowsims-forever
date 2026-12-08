@@ -82,7 +82,7 @@ message APLAction {
     }
 }
 
-// NextIndex: 80
+// NextIndex: 83
 message APLValue {
     oneof value {
         // Operators
@@ -132,6 +132,9 @@ message APLValue {
         // Autoattack values
         APLValueAutoTimeToNext auto_time_to_next = 40;
         APLValueAutoSwingTime auto_swing_time = 64;
+        // Time since the last attack of a kind: a melee swing (white, or the special that replaced it, such as
+        // Raptor Strike) or a ranged shot leaving the weapon.
+        APLValueAutoTimeSinceLast auto_time_since_last = 81;
 
         // Spell values
         APLValueSpellIsKnown spell_is_known = 68;
@@ -171,6 +174,8 @@ message APLValue {
         // Properties
         APLValueChannelClipDelay channel_clip_delay = 58;
         APLValueFrontOfTarget front_of_target = 63;
+        // Yards from the character to its current target, in the sim's distance (melee range is 5).
+        APLValueDistanceToTarget distance_to_target = 82;
 
         // Class or Spec-specific values
         // Shaman
@@ -433,6 +438,20 @@ message APLValueAutoTimeToNext {
     AttackType auto_type = 1;
 }
 
+// The time since the last attack of the kind; before the first one it reads as never (the longest duration).
+message APLValueAutoTimeSinceLast {
+    enum AttackType
+    {
+        Unknown = 0;
+        Any = 1;
+        Melee = 2;
+        MainHand = 3;
+        OffHand = 4;
+        Ranged = 5;
+    }
+    AttackType auto_type = 1;
+}
+
 message APLValueAutoSwingTime {
     enum SwingType
     {
@@ -462,6 +481,8 @@ message APLValueSpellCastTime {
 message APLValueChannelClipDelay {
 }
 message APLValueFrontOfTarget {
+}
+message APLValueDistanceToTarget {
 }
 
 message APLValueSpellTravelTime {

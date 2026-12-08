@@ -18,13 +18,10 @@ const striderKickLevel = 30
 // aimed_shot.go's own CalculateNormalizedWeaponDamage use), and effect 1
 // is a code-31 weapon-damage-percent coefficient of 100 on that same
 // baseline -- 0 + 100% of normalized weapon damage, matching "100%
-// melee weapon damage" exactly. The 3s speed buff (effect index 2) isn't
-// modeled -- this engine's sim doesn't move a static-distance target, so
-// a self-speed buff has no mechanical effect here, the same
-// simplification Wing Clip's snare already makes (wing_clip.go). No
-// Aura models it, so compare.go's engineDuration reports this spell's
-// duration_ms as 0 ("missing aura duration") rather than the client's
-// 3000ms -- expected, not a defect to fix here.
+// melee weapon damage" exactly. Effect 2 is the 30% run speed for 3 s
+// (StriderKickSpeedAura): a weaving hunter kicks on the way out of melee
+// and the buff shortens the walk back to range (core.Unit.MoveTo times
+// each yard at the current speed).
 //
 // sharedShotTimer is the category Aimed Shot and Multi-Shot share: client
 // 1.60.1.71309 gives the kick CategoryRecoveryTime 8000 in it (Blizzard's
@@ -38,6 +35,8 @@ func (hunter *Hunter) registerStriderKickSpell(sharedShotTimer *core.Timer) {
 	if hunter.Level < striderKickLevel {
 		return
 	}
+
+	hunter.StriderKickSpeedAura = hunter.registerStriderKickSpeedAura()
 
 	hunter.StriderKick = hunter.RegisterSpell(core.SpellConfig{
 		SpellCode:     SpellCode_HunterStriderKick,
@@ -78,6 +77,29 @@ func (hunter *Hunter) registerStriderKickSpell(sharedShotTimer *core.Timer) {
 		ApplyEffects: func(sim *core.Simulation, target *core.Unit, spell *core.Spell) {
 			damage := hunter.MHNormalizedWeaponDamage(sim, spell.MeleeAttackPower(target))
 			spell.CalcAndDealDamage(sim, target, damage, spell.OutcomeMeleeWeaponSpecialHitAndCrit)
+			hunter.StriderKickSpeedAura.Activate(sim)
+		},
+	})
+}
+
+// striderKickSpeed and striderKickSpeedDuration are the kick's effect 2:
+// "increases movement speed by 30% for 3 sec" (spell 1317257, client
+// 1.60.1.71309). The kick grants it whether or not the blow lands.
+const (
+	striderKickSpeed         = 1.30
+	striderKickSpeedDuration = 3 * time.Second
+)
+
+func (hunter *Hunter) registerStriderKickSpeedAura() *core.Aura {
+	return hunter.RegisterAura(core.Aura{
+		Label:    "Strider Kick Speed",
+		ActionID: core.ActionID{SpellID: 1317257},
+		Duration: striderKickSpeedDuration,
+		OnGain: func(aura *core.Aura, sim *core.Simulation) {
+			aura.Unit.AddMoveSpeedModifier(&aura.ActionID, striderKickSpeed)
+		},
+		OnExpire: func(aura *core.Aura, sim *core.Simulation) {
+			aura.Unit.RemoveMoveSpeedModifier(&aura.ActionID)
 		},
 	})
 }

@@ -1,8 +1,8 @@
 package core
 
 // EncounterMovementDistance is how far an away window puts a player from
-// the target: past melee range (5) and at the minimum ranged distance
-// (12), so the window costs melee and casting without also making ranged
+// the target: past melee range (5) and past the minimum ranged distance
+// (11.67), so the window costs melee and casting without also making ranged
 // attacks illegal for a reason the fight style never asked for.
 const EncounterMovementDistance = 12.0
 
@@ -62,6 +62,8 @@ func (unit *Unit) startMovementWindow(sim *Simulation, pattern *MovementPattern)
 		return
 	}
 
+	// The window owns the unit's position: a rotation's walk in progress stops.
+	unit.MovementHandler.walk++
 	unit.MovementHandler.moveAura.Activate(sim)
 	unit.DistanceFromTarget = EncounterMovementDistance
 	unit.MovementHandler.moveAura.SetStacks(sim, int32(EncounterMovementDistance))

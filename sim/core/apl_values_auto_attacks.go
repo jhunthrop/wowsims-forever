@@ -1,6 +1,7 @@
 package core
 
 import (
+	"fmt"
 	"time"
 
 	"github.com/wowsims/classic/sim/core/proto"
@@ -68,4 +69,56 @@ func (value *APLValueAutoSwingTime) GetDuration(sim *Simulation) time.Duration {
 }
 func (value *APLValueAutoSwingTime) String() string {
 	return "Auto Swing Time"
+}
+
+// APLValueAutoTimeSinceLast is the time since a weapon last attacked: a
+// melee swing (white, or the special that replaced it) or a shot leaving
+// the ranged weapon. Melee is the more recent of the two hands, Any the
+// most recent of all three. Before the first attack of the kind it reads
+// as never (NeverExpires), so "has X happened since Y" comparisons hold
+// from the pull.
+type APLValueAutoTimeSinceLast struct {
+	DefaultAPLValueImpl
+	unit     *Unit
+	autoType proto.APLValueAutoTimeSinceLast_AttackType
+}
+
+func (rot *APLRotation) newValueAutoTimeSinceLast(config *proto.APLValueAutoTimeSinceLast) APLValue {
+	return &APLValueAutoTimeSinceLast{
+		unit:     rot.unit,
+		autoType: config.AutoType,
+	}
+}
+func (value *APLValueAutoTimeSinceLast) Type() proto.APLValueType {
+	return proto.APLValueType_ValueTypeDuration
+}
+func (value *APLValueAutoTimeSinceLast) GetDuration(sim *Simulation) time.Duration {
+	aa := &value.unit.AutoAttacks
+	switch value.autoType {
+	case proto.APLValueAutoTimeSinceLast_MainHand:
+		return mostRecentAttack(sim, &aa.mh)
+	case proto.APLValueAutoTimeSinceLast_OffHand:
+		return mostRecentAttack(sim, &aa.oh)
+	case proto.APLValueAutoTimeSinceLast_Melee:
+		return mostRecentAttack(sim, &aa.mh, &aa.oh)
+	case proto.APLValueAutoTimeSinceLast_Ranged:
+		return mostRecentAttack(sim, &aa.ranged)
+	}
+	// defaults to Any
+	return mostRecentAttack(sim, &aa.mh, &aa.oh, &aa.ranged)
+}
+func (value *APLValueAutoTimeSinceLast) String() string {
+	return fmt.Sprintf("Auto Time Since Last(%s)", value.autoType)
+}
+
+// mostRecentAttack is the time since the latest attack among weapons, or
+// NeverExpires if none has attacked this iteration.
+func mostRecentAttack(sim *Simulation, weapons ...*WeaponAttack) time.Duration {
+	since := NeverExpires
+	for _, wa := range weapons {
+		if d, ok := wa.sinceLastAttack(sim); ok {
+			since = min(since, d)
+		}
+	}
+	return since
 }

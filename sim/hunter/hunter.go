@@ -142,9 +142,11 @@ type Hunter struct {
 	MeleeSpells []*core.Spell
 	LastShot    *core.Spell
 
-	Counterattack     *core.Spell
-	StriderKick       *core.Spell
-	LaceratingStrikes *core.Spell
+	Counterattack *core.Spell
+	StriderKick   *core.Spell
+	// StriderKickSpeedAura is the kick's 30% run speed for 3 s.
+	StriderKickSpeedAura *core.Aura
+	LaceratingStrikes    *core.Spell
 
 	CounterattackProcAura *core.Aura
 
@@ -297,6 +299,10 @@ func NewHunter(character *core.Character, options *proto.Player) *Hunter {
 		// cast (foreverlogs beta reports 2695-2764: about 60% of Aimed Shot
 		// casts carry an Auto Shot inside the cast, nine hunters).
 		RangedShootsWhileCasting: true,
+		// Forever: a melee swing, white or Raptor Strike, restarts the Auto
+		// Shot timer (71309 logs, 625 weave gaps; see
+		// core.AutoAttacks.restartRangedAfterMelee).
+		MeleeSwingRestartsRanged: true,
 	})
 
 	hunter.AutoAttacks.RangedConfig().Flags |= core.SpellFlagCastTimeNoGCD

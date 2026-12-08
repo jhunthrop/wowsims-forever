@@ -139,6 +139,10 @@ func (rot *APLRotation) newAPLValue(config *proto.APLValue) APLValue {
 		return rot.newValueAutoTimeToNext(config.GetAutoTimeToNext())
 	case *proto.APLValue_AutoSwingTime:
 		return rot.newValueAutoSwingTime(config.GetAutoSwingTime())
+	case *proto.APLValue_AutoTimeSinceLast:
+		return rot.newValueAutoTimeSinceLast(config.GetAutoTimeSinceLast())
+	case *proto.APLValue_DistanceToTarget:
+		return rot.newValueDistanceToTarget(config.GetDistanceToTarget())
 
 	// Spells
 	case *proto.APLValue_SpellIsKnown:
