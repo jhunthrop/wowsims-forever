@@ -32,6 +32,10 @@ type Simulation struct {
 	isTest    bool
 	testRands map[string]Rand
 
+	// isolatedRands are the streams IsolatedRandomFloat draws from, one per
+	// label, reseeded with sim.rand every iteration.
+	isolatedRands map[string]Rand
+
 	// Current Simulation State
 	pendingActions []*PendingAction
 	CurrentTime    time.Duration // duration that has elapsed in the sim since starting
@@ -213,8 +217,9 @@ func newSimWithEnv(env *Environment, simOptions *proto.SimOptions, signals simsi
 		rand:  NewSplitMix(uint64(rseed)),
 		rseed: rseed,
 
-		isTest:    simOptions.IsTest || simOptions.UseLabeledRands,
-		testRands: make(map[string]Rand),
+		isTest:        simOptions.IsTest || simOptions.UseLabeledRands,
+		testRands:     make(map[string]Rand),
+		isolatedRands: make(map[string]Rand),
 
 		Signals: signals,
 	}
@@ -244,6 +249,24 @@ func (sim *Simulation) labelRand(label string) Rand {
 	return labelRng
 }
 
+// IsolatedRandomFloat is RandomFloat from a stream of label's own, so its
+// draws never shift what any other roll in the sim sees: a draw only some
+// setups make (a weaving hunter's reaction after a swing) leaves every
+// other setup's results exactly as they were. The stream follows the
+// iteration seed, so runs stay reproducible.
+func (sim *Simulation) IsolatedRandomFloat(label string) float64 {
+	if sim.isTest {
+		// Every label already has its own stream in tests.
+		return sim.labelRand(label).NextFloat64()
+	}
+	rng, ok := sim.isolatedRands[label]
+	if !ok {
+		rng = NewSplitMix(uint64(makeTestRandSeed(sim.rand.GetSeed(), label)))
+		sim.isolatedRands[label] = rng
+	}
+	return rng.NextFloat64()
+}
+
 func (sim *Simulation) reseedRands(i int64) {
 	sim.reseedTo(sim.Options.RandomSeed + i)
 }
@@ -253,6 +276,9 @@ func (sim *Simulation) reseedRands(i int64) {
 // what lets it reproduce a chosen iteration on a fresh Simulation.
 func (sim *Simulation) reseedTo(rseed int64) {
 	sim.rand.Seed(rseed)
+	for label, rng := range sim.isolatedRands {
+		rng.Seed(makeTestRandSeed(rseed, label))
+	}
 
 	if sim.isTest {
 		for label, rng := range sim.testRands {

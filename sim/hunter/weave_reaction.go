@@ -35,6 +35,6 @@ func (hunter *Hunter) weaveRestartDelay() func(sim *core.Simulation) float64 {
 		return nil
 	}
 	return func(sim *core.Simulation) float64 {
-		return loggedWeaveDelay(sim.RandomFloat("Weave Reaction"))
+		return loggedWeaveDelay(sim.IsolatedRandomFloat("Weave Reaction"))
 	}
 }
