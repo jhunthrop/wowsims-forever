@@ -25,8 +25,15 @@ const raptorQueueRotation = `{"type":"TypeAPL","priorityList":[
 
 // buildWeaveHunter is a level-60 hunter with a two-hander and a gun,
 // no pet, standing at distance from a level-60 target, running rotation
-// (an empty priority list when empty).
+// (an empty priority list when empty), with perfect weave reactions so
+// the mechanics are exact.
 func buildWeaveHunter(t *testing.T, distance float64, talents, rotation string) (*core.Simulation, *Hunter) {
+	t.Helper()
+	return buildWeaveHunterReacting(t, distance, talents, rotation, proto.Hunter_Options_WeaveReactionPerfect)
+}
+
+// buildWeaveHunterReacting is buildWeaveHunter with the given weave reaction.
+func buildWeaveHunterReacting(t *testing.T, distance float64, talents, rotation string, reaction proto.Hunter_Options_WeaveReaction) (*core.Simulation, *Hunter) {
 	t.Helper()
 	items := make([]*proto.ItemSpec, proto.ItemSlot_ItemSlotRanged+1)
 	for i := range items {
@@ -46,9 +53,10 @@ func buildWeaveHunter(t *testing.T, distance float64, talents, rotation string) 
 			DistanceFromTarget: distance,
 		},
 		&proto.Player_Hunter{Hunter: &proto.Hunter{Options: &proto.Hunter_Options{
-			PetType:     proto.Hunter_Options_PetNone,
-			Ammo:        proto.Hunter_Options_ThoriumHeadedArrow,
-			QuiverBonus: proto.Hunter_Options_Speed15,
+			PetType:       proto.Hunter_Options_PetNone,
+			Ammo:          proto.Hunter_Options_ThoriumHeadedArrow,
+			QuiverBonus:   proto.Hunter_Options_Speed15,
+			WeaveReaction: reaction,
 		}}},
 	)
 	if rotation == "" {

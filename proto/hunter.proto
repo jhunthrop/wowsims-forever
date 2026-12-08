@@ -213,6 +213,16 @@ message Hunter {
 		bool new_raptor_strike = 6;
 
 		PetAttackSpeed pet_attack_speed = 7;
+
+		// WeaveReaction: how late the hunter's next Auto Shot leaves after a
+		// melee swing restarts the timer (see weave_reaction.go).
+		enum WeaveReaction {
+			// The extra delay is drawn from 625 logged weave gaps (71309).
+			WeaveReactionLogged = 0;
+			// No extra delay: the shot leaves one interval after the swing.
+			WeaveReactionPerfect = 1;
+		}
+		WeaveReaction weave_reaction = 8;
 	}
 	Options options = 2;
 }

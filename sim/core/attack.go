@@ -478,6 +478,9 @@ type AutoAttacks struct {
 	oh     WeaponAttack
 	ranged WeaponAttack
 
+	// rangedRestartDelay is AutoAttackOptions.RangedRestartDelay.
+	rangedRestartDelay func(sim *Simulation) float64
+
 	enabled bool
 }
 
@@ -498,6 +501,11 @@ type AutoAttackOptions struct {
 	// one full ranged interval after the swing (Forever hunters; see
 	// restartRangedAfterMelee).
 	MeleeSwingRestartsRanged bool
+	// RangedRestartDelay, when set with MeleeSwingRestartsRanged, returns an
+	// extra delay, as a fraction of the full ranged interval, added each
+	// time a melee swing restarts the ranged timer: the player's lateness
+	// walking back out and starting the shot (Forever hunters: logged).
+	RangedRestartDelay func(sim *Simulation) float64
 }
 
 func (unit *Unit) EnableAutoAttacks(agent Agent, options AutoAttackOptions) {
@@ -513,6 +521,8 @@ func (unit *Unit) EnableAutoAttacks(agent Agent, options AutoAttackOptions) {
 		AutoSwingRanged: options.AutoSwingRanged,
 
 		IsDualWielding: options.OffHand.SwingSpeed != 0,
+
+		rangedRestartDelay: options.RangedRestartDelay,
 
 		mh: WeaponAttack{
 			agent:          agent,
@@ -987,7 +997,11 @@ func (aa *AutoAttacks) restartRangedAfterMelee(sim *Simulation) {
 		return
 	}
 	aa.ranged.updateSwingDuration(aa.ranged.unit.RangedSwingSpeed())
-	aa.ranged.swingAt = max(aa.ranged.swingAt, sim.CurrentTime+aa.RangedSwingSpeed())
+	restartAt := sim.CurrentTime + aa.RangedSwingSpeed()
+	if aa.rangedRestartDelay != nil {
+		restartAt += DurationFromSeconds(aa.rangedRestartDelay(sim) * aa.ranged.curSwingDuration.Seconds())
+	}
+	aa.ranged.swingAt = max(aa.ranged.swingAt, restartAt)
 	sim.rescheduleWeaponAttack(aa.ranged.swingAt)
 }
 

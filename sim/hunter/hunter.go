@@ -303,6 +303,8 @@ func NewHunter(character *core.Character, options *proto.Player) *Hunter {
 		// Shot timer (71309 logs, 625 weave gaps; see
 		// core.AutoAttacks.restartRangedAfterMelee).
 		MeleeSwingRestartsRanged: true,
+		// The player's lateness on the way back out (Options.WeaveReaction).
+		RangedRestartDelay: hunter.weaveRestartDelay(),
 	})
 
 	hunter.AutoAttacks.RangedConfig().Flags |= core.SpellFlagCastTimeNoGCD
