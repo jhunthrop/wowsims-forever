@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.71309",
+  "build": "1.60.1.71346",
   "class_slug": "druid",
   "family": 7,
   "spells": {
@@ -13681,7 +13681,7 @@
       "duration_ms": 0,
       "cost": 0,
       "cost_type": 0,
-      "spell_level": 40,
+      "spell_level": 0,
       "family_mask": [
         0,
         0,
@@ -25591,25 +25591,12 @@
         {
           "index": 0,
           "effect": 6,
-          "aura": 593,
-          "amount": -5,
+          "aura": 240,
+          "amount": 5,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
-          "misc_value": 2,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        },
-        {
-          "index": 1,
-          "effect": 6,
-          "aura": 593,
-          "amount": -5,
-          "sp_coefficient": 0.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 4,
+          "misc_value": 0,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -26366,25 +26353,12 @@
         {
           "index": 0,
           "effect": 6,
-          "aura": 593,
-          "amount": -2,
+          "aura": 240,
+          "amount": 2,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
-          "misc_value": 2,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        },
-        {
-          "index": 1,
-          "effect": 6,
-          "aura": 593,
-          "amount": -2,
-          "sp_coefficient": 0.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 4,
+          "misc_value": 0,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -30055,7 +30029,7 @@
           "index": 0,
           "effect": 6,
           "aura": 107,
-          "amount": 3000,
+          "amount": 4000,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
@@ -30808,6 +30782,42 @@
         }
       ],
       "cost_pct": 0.0,
+      "max_level": 0
+    },
+    "1326604": {
+      "name": "Revive",
+      "rank": 5,
+      "school_mask": 1,
+      "cast_time_ms": 10000,
+      "gcd_ms": 0,
+      "cooldown_ms": 0,
+      "category_cooldown_ms": 0,
+      "duration_ms": 0,
+      "cost": 0,
+      "cost_type": 0,
+      "spell_level": 60,
+      "family_mask": [
+        0,
+        0,
+        512,
+        0
+      ],
+      "effects": [
+        {
+          "index": 0,
+          "effect": 329,
+          "aura": 0,
+          "amount": 750,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 0,
+          "misc_value": 1000,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
+        }
+      ],
+      "cost_pct": 75.0,
       "max_level": 0
     },
     "1328616": {

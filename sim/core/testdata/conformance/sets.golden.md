@@ -533,22 +533,27 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Manaflare Regalia | 2098 | 2 | 1300947 | 1.60.0 - Item - Tier 1 - Mage 2P Bonus - Hit | stats | declared, matches |  |
 | Manaflare Regalia | 2098 | 3 | 1301013 | 1.60.0 - Item - Tier 1 - Mage 3P Bonus - Counterspell | hand-written | modelled |  |
 | Manaflare Regalia | 2098 | 4 | 1301079 | 1.60.0 - Item - Tier 1 - Mage 4P Bonus - SP vs. Elementals | stats | declared, matches |  |
+| Manaflare Regalia | 2098 | 4 | 1335846 | Increase Spell Dam 14 | stats | declared, matches |  |
 | Manaflare Regalia | 2098 | 5 | 1301488 | 1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost | hand-written | modelled |  |
 | Grimstitch Armor | 2099 | 2 | 1300956 | 1.60.0 - Item - Tier 1 - Rogue 2P Bonus - Hit | stats | declared, matches |  |
 | Grimstitch Armor | 2099 | 3 | 1301047 | 1.60.0 - Item - Tier 1 - Rogue 3P Bonus - Kidney Shot | none | no sim effect | reduces the cooldown of Kidney Shot, a utility stun the sim never casts |
 | Grimstitch Armor | 2099 | 4 | 1301088 | 1.60.0 - Item - Tier 1 - Rogue 4P Bonus - AP vs. Humanoids | stats | declared, matches |  |
+| Grimstitch Armor | 2099 | 4 | 1335843 | Attack Power 24 | stats | declared, matches |  |
 | Grimstitch Armor | 2099 | 5 | 1301708 | 1.60.0 - Item - Tier 1 - Rogue 5P Bonus - Eviscerate and Death Mark | hand-written | modelled |  |
 | Demonheart Raiment | 2100 | 2 | 1300966 | 1.60.0 - Item - Tier 1 - Warlock 2P Bonus - Hit | stats | declared, matches |  |
 | Demonheart Raiment | 2100 | 3 | 1301068 | 1.60.0 - Item - Tier 1 - Warlock 3P Bonus - Banish | none | no sim effect | shortens the cast time of Banish, crowd control the sim never casts |
 | Demonheart Raiment | 2100 | 4 | 1301094 | 1.60.0 - Item - Tier 1 - Warlock 4P Bonus - SP vs. Demons | stats | declared, matches |  |
+| Demonheart Raiment | 2100 | 4 | 1335846 | Increase Spell Dam 14 | stats | declared, matches |  |
 | Demonheart Raiment | 2100 | 5 | 1301715 | 1.60.0 - Item - Tier 1 - Warlock 5P Bonus - Life Tap | hand-written | modelled |  |
 | Wildstalker Armor | 2101 | 2 | 1300945 | 1.60.0 - Item - Tier 1 - Hunter 2P Bonus - Haste | stats | declared, matches |  |
 | Wildstalker Armor | 2101 | 3 | 1301012 | 1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps | hand-written | modelled |  |
 | Wildstalker Armor | 2101 | 4 | 1301078 | 1.60.0 - Item - Tier 1 - Hunter 4P Bonus - AP vs. Beasts | stats | declared, matches |  |
-| Wildstalker Armor | 2101 | 5 | 1301252 | 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot | hand-written | modelled |  |
+| Wildstalker Armor | 2101 | 4 | 1335843 | Attack Power 24 | stats | declared, matches |  |
+| Wildstalker Armor | 2101 | 5 | 1301252 | 1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick | hand-written | modelled |  |
 | Battlegear of Glory | 2102 | 2 | 1300968 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 2P Bonus - Haste | stats | declared, matches |  |
 | Battlegear of Glory | 2102 | 3 | 1301069 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 3P Bonus - Intimidating Shout | none | no sim effect | reduces the cooldown of Intimidating Shout, crowd control the sim never casts |
 | Battlegear of Glory | 2102 | 4 | 1301095 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 4P Bonus - AP vs. Humanoids | stats | declared, matches |  |
+| Battlegear of Glory | 2102 | 4 | 1335843 | Attack Power 24 | stats | declared, matches |  |
 | Battlegear of Glory | 2102 | 5 | 1301721 | 1.60.0 - Item - Tier 1 - Warrior - Arms/Fury 5P Bonus - Bloodrage | hand-written | modelled |  |
 | Battleplate of Glory | 2103 | 2 | 1300970 | 1.60.0 - Item - Tier 1 - Warrior - Protection 2P Bonus - Defense | stats | declared, matches |  |
 | Battleplate of Glory | 2103 | 3 | 1301071 | 1.60.0 - Item - Tier 1 - Warrior - Protection 3P Bonus - Challenging Shout | none | no sim effect | reduces the cooldown of Challenging Shout, a taunt the sim never casts |
@@ -561,10 +566,12 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Raiments of Conviction | 2105 | 2 | 1300955 | 1.60.0 - Item - Tier 1 - Priest - Shadow 2P Bonus - Hit | stats | declared, matches |  |
 | Raiments of Conviction | 2105 | 3 | 1301045 | 1.60.0 - Item - Tier 1 - Priest - Shadow 3P Bonus - Shackle Undead | none | no sim effect | lengthens Shackle Undead, a crowd control the sim never casts |
 | Raiments of Conviction | 2105 | 4 | 1301087 | 1.60.0 - Item - Tier 1 - Priest - Shadow 4P Bonus - SP vs. Undead | stats | declared, matches |  |
-| Raiments of Conviction | 2105 | 5 | 1301706 | 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague | none | no sim effect | reduces the cooldown of Shadow Word: Death, a spell the engine does not model yet |
+| Raiments of Conviction | 2105 | 4 | 1335846 | Increase Spell Dam 14 | stats | declared, matches |  |
+| Raiments of Conviction | 2105 | 5 | 1301706 | 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death | none | no sim effect | reduces the cooldown of Shadow Word: Death, a spell the engine does not model yet |
 | Justice Battlegear | 2106 | 2 | 1300951 | 1.60.0 - Item - Tier 1 - Paladin - Retribution 2P Bonus - Haste | stats | declared, matches |  |
 | Justice Battlegear | 2106 | 3 | 1301036 | 1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice | none | no sim effect | reduces the cooldown of Hammer of Justice, a stun the sim never casts |
 | Justice Battlegear | 2106 | 4 | 1301084 | 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead | stats | declared, matches |  |
+| Justice Battlegear | 2106 | 4 | 1335843 | Attack Power 24 | stats | declared, matches |  |
 | Justice Battlegear | 2106 | 5 | 1301702 | 1.60.0 - Item - Tier 1 - Paladin - Retribution 5P Bonus - Judgement | hand-written | modelled |  |
 | Justice Armor | 2107 | 2 | 1300948 | 1.60.0 - Item - Tier 1 - Paladin - Holy 2P Bonus - Spirit | stats | declared, matches |  |
 | Justice Armor | 2107 | 3 | 1301014 | 1.60.0 - Item - Tier 1 - Paladin - Holy 3P Bonus - Blessing of Protection | none | no sim effect | reduces the cooldown of Blessing of Protection, a utility ability the sim never casts |
@@ -581,10 +588,12 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | The Spiritcaller's Rage | 2110 | 2 | 1300957 | 1.60.0 - Item - Tier 1 - Shaman - Enhancement 2P Bonus - Haste | stats | declared, matches |  |
 | The Spiritcaller's Rage | 2110 | 3 | 1301051 | 1.60.0 - Item - Tier 1 - Shaman - Enhancement 3P Bonus - Earth and Wind Totems | none | no sim effect | widens the radius of beneficial Air and Earth totems; totem range is not simulated |
 | The Spiritcaller's Rage | 2110 | 4 | 1301090 | 1.60.0 - Item - Tier 1 - Shaman - Enhancement 4P Bonus - AP vs. Elementals | stats | declared, matches |  |
+| The Spiritcaller's Rage | 2110 | 4 | 1335843 | Attack Power 24 | stats | declared, matches |  |
 | The Spiritcaller's Rage | 2110 | 5 | 1301709 | 1.60.0 - Item - Tier 1 - Shaman - Enhancement 5P Bonus - Stormstrike | hand-written | modelled |  |
 | The Spiritcaller's Storm | 2111 | 2 | 1300959 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 2P Bonus - Hit | stats | declared, matches |  |
 | The Spiritcaller's Storm | 2111 | 3 | 1301053 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 3P Bonus - Earthbind Totem | none | no sim effect | reduces the cooldown of Earthbind Totem, a utility totem the sim never drops |
 | The Spiritcaller's Storm | 2111 | 4 | 1301092 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 4P Bonus - SP vs. Elementals | stats | declared, matches |  |
+| The Spiritcaller's Storm | 2111 | 4 | 1335846 | Increase Spell Dam 14 | stats | declared, matches |  |
 | The Spiritcaller's Storm | 2111 | 5 | 1301711 | 1.60.0 - Item - Tier 1 - Shaman - Elemental 5P Bonus - Lightning Mastery | hand-written | modelled |  |
 | Grovekeeper Raiment | 2112 | 2 | 1300943 | 1.60.0 - Item - Tier 1 - Druid - Restoration 2P Bonus - Spirit | stats | declared, matches |  |
 | Grovekeeper Raiment | 2112 | 3 | 1301006 | 1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth | none | no sim effect | reduces the cooldown of Barkskin, which only the bear kit registers; the restoration druid never casts it |
@@ -597,10 +606,12 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Grovekeeper Eclipse | 2114 | 2 | 1300940 | 1.60.0 - Item - Tier 1 - Druid - Balance 2P Bonus - Hit | stats | declared, matches |  |
 | Grovekeeper Eclipse | 2114 | 3 | 1300975 | 1.60.0 - Item - Tier 1 - Druid - Balance 3P Bonus - Nature's Grasp | none | no sim effect | reduces the cooldown of Nature's Grasp, a root the sim never casts |
 | Grovekeeper Eclipse | 2114 | 4 | 1301073 | 1.60.0 - Item - Tier 1 - Druid - Balance 4P Bonus - SP vs. Demons | stats | declared, matches |  |
+| Grovekeeper Eclipse | 2114 | 4 | 1335846 | Increase Spell Dam 14 | stats | declared, matches |  |
 | Grovekeeper Eclipse | 2114 | 5 | 1301242 | 1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm | hand-written | modelled |  |
 | Grovekeeper Ferocity | 2115 | 2 | 1300934 | 1.60.0 - Item - Tier 1 - Druid - Feral 2P Bonus - Haste | stats | declared, matches |  |
 | Grovekeeper Ferocity | 2115 | 3 | 1300999 | 1.60.0 - Item - Tier 1 - Druid - Feral 3P Bonus - Hibernate | none | no sim effect | lets Hibernate be cast in Cat Form; the sim never casts it |
 | Grovekeeper Ferocity | 2115 | 4 | 1301075 | 1.60.0 - Item - Tier 1 - Druid - Feral 4P Bonus - AP vs. Demons | stats | declared, matches |  |
+| Grovekeeper Ferocity | 2115 | 4 | 1335843 | Attack Power 24 | stats | declared, matches |  |
 | Grovekeeper Ferocity | 2115 | 5 | 1301247 | 1.60.0 - Item - Tier 1 - Druid - Feral 5P Bonus - Shifting Power | hand-written | modelled |  |
 | Blessing of Kalimdor | 2132 | 2 | 1318244 | Kalimdor Speed | none | no sim effect | movement, regeneration out of combat, or defence against effects the sim does not produce |
 
@@ -632,3 +643,5 @@ None.
 - Trappings of the Unseen Path (510)
 - Dreamwalker Raiment (521)
 - Violet Sorcerer's Vestments (2134)
+- Krol'dok Battlegear (2135)
+- Defias Enforcer's Garb (2136)

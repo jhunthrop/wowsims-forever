@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.71309",
+  "build": "1.60.1.71346",
   "class_slug": "shaman",
   "family": 11,
   "spells": {
@@ -25354,25 +25354,12 @@
         {
           "index": 0,
           "effect": 6,
-          "aura": 593,
-          "amount": -2,
+          "aura": 240,
+          "amount": 2,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
-          "misc_value": 2,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        },
-        {
-          "index": 1,
-          "effect": 6,
-          "aura": 593,
-          "amount": -2,
-          "sp_coefficient": 0.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 4,
+          "misc_value": 0,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -25488,33 +25475,7 @@
         {
           "index": 0,
           "effect": 6,
-          "aura": 593,
-          "amount": -2,
-          "sp_coefficient": 0.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 2,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        },
-        {
-          "index": 1,
-          "effect": 6,
-          "aura": 593,
-          "amount": -2,
-          "sp_coefficient": 0.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 4,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        },
-        {
-          "index": 2,
-          "effect": 6,
-          "aura": 55,
+          "aura": 240,
           "amount": 2,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,

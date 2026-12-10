@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.71309",
+  "build": "1.60.1.71346",
   "class_slug": "hunter",
   "family": 9,
   "spells": {
@@ -62,8 +62,8 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 20,
-          "sp_coefficient": 0.1400000006,
+          "amount": 25,
+          "sp_coefficient": 0.17499999702,
           "ap_coefficient": 0.0,
           "period_ms": 1000,
           "misc_value": 0,
@@ -997,8 +997,8 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 38,
-          "sp_coefficient": 0.20000000298,
+          "amount": 47.5,
+          "sp_coefficient": 0.25,
           "ap_coefficient": 0.0,
           "period_ms": 1000,
           "misc_value": 0,
@@ -1069,8 +1069,8 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 68,
-          "sp_coefficient": 0.20000000298,
+          "amount": 85,
+          "sp_coefficient": 0.25,
           "ap_coefficient": 0.0,
           "period_ms": 1000,
           "misc_value": 0,
@@ -1105,8 +1105,8 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 103,
-          "sp_coefficient": 0.20000000298,
+          "amount": 128.75,
+          "sp_coefficient": 0.25,
           "ap_coefficient": 0.0,
           "period_ms": 1000,
           "misc_value": 0,
@@ -1638,8 +1638,8 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 142,
-          "sp_coefficient": 0.20000000298,
+          "amount": 177.5,
+          "sp_coefficient": 0.25,
           "ap_coefficient": 0.0,
           "period_ms": 1000,
           "misc_value": 0,
@@ -1674,8 +1674,8 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 189,
-          "sp_coefficient": 0.20000000298,
+          "amount": 236.25,
+          "sp_coefficient": 0.25,
           "ap_coefficient": 0.0,
           "period_ms": 1000,
           "misc_value": 0,
@@ -1710,8 +1710,8 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 245,
-          "sp_coefficient": 0.20000000298,
+          "amount": 306.25,
+          "sp_coefficient": 0.25,
           "ap_coefficient": 0.0,
           "period_ms": 1000,
           "misc_value": 0,
@@ -2140,7 +2140,7 @@
       "gcd_ms": 0,
       "cooldown_ms": 0,
       "category_cooldown_ms": 0,
-      "duration_ms": 20000,
+      "duration_ms": 0,
       "cost": 0,
       "cost_type": 0,
       "spell_level": 34,
@@ -2166,16 +2166,16 @@
         },
         {
           "index": 1,
-          "effect": 27,
-          "aura": 3,
-          "amount": 15,
+          "effect": 64,
+          "aura": 0,
+          "amount": 0,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
-          "period_ms": 2000,
+          "period_ms": 0,
           "misc_value": 0,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
+          "trigger_spell": 1334727,
+          "variance": 0.24454148114,
+          "points_per_level": 1.20000004768
         }
       ],
       "cost_pct": 0.0,
@@ -3707,7 +3707,7 @@
       "gcd_ms": 0,
       "cooldown_ms": 0,
       "category_cooldown_ms": 0,
-      "duration_ms": 20000,
+      "duration_ms": 0,
       "cost": 0,
       "cost_type": 0,
       "spell_level": 44,
@@ -3733,16 +3733,16 @@
         },
         {
           "index": 1,
-          "effect": 27,
-          "aura": 3,
-          "amount": 24,
+          "effect": 64,
+          "aura": 0,
+          "amount": 0,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
-          "period_ms": 2000,
+          "period_ms": 0,
           "misc_value": 0,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
+          "trigger_spell": 1334724,
+          "variance": 0.24454148114,
+          "points_per_level": 1.20000004768
         }
       ],
       "cost_pct": 0.0,
@@ -3756,7 +3756,7 @@
       "gcd_ms": 0,
       "cooldown_ms": 0,
       "category_cooldown_ms": 0,
-      "duration_ms": 20000,
+      "duration_ms": 0,
       "cost": 0,
       "cost_type": 0,
       "spell_level": 54,
@@ -3782,16 +3782,16 @@
         },
         {
           "index": 1,
-          "effect": 27,
-          "aura": 3,
-          "amount": 33,
+          "effect": 64,
+          "aura": 0,
+          "amount": 0,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
-          "period_ms": 2000,
+          "period_ms": 0,
           "misc_value": 0,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
+          "trigger_spell": 1334709,
+          "variance": 0.24454148114,
+          "points_per_level": 1.20000004768
         }
       ],
       "cost_pct": 0.0,
@@ -16133,6 +16133,19 @@
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
+        },
+        {
+          "index": 19,
+          "effect": 6,
+          "aura": 344,
+          "amount": -17,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 0,
+          "misc_value": 0,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
         }
       ],
       "cost_pct": 0.0,
@@ -16667,6 +16680,19 @@
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 126,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
+        },
+        {
+          "index": 20,
+          "effect": 6,
+          "aura": 344,
+          "amount": -17,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 0,
+          "misc_value": 0,
           "trigger_spell": 0,
           "variance": 0.0,
           "points_per_level": 0.0
@@ -29836,55 +29862,6 @@
       "cost_pct": 0.0,
       "max_level": 0
     },
-    "1294189": {
-      "name": "Poison Spear",
-      "rank": 0,
-      "school_mask": 8,
-      "cast_time_ms": 2000,
-      "gcd_ms": 0,
-      "cooldown_ms": 0,
-      "category_cooldown_ms": 0,
-      "duration_ms": 0,
-      "cost": 0,
-      "cost_type": 0,
-      "spell_level": 62,
-      "family_mask": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "effects": [
-        {
-          "index": 0,
-          "effect": 2,
-          "aura": 0,
-          "amount": 2000,
-          "sp_coefficient": 1.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 0,
-          "trigger_spell": 0,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        },
-        {
-          "index": 1,
-          "effect": 32,
-          "aura": 0,
-          "amount": 0,
-          "sp_coefficient": 1.0,
-          "ap_coefficient": 0.0,
-          "period_ms": 0,
-          "misc_value": 0,
-          "trigger_spell": 1294208,
-          "variance": 0.0,
-          "points_per_level": 0.0
-        }
-      ],
-      "cost_pct": 0.0,
-      "max_level": 0
-    },
     "1299332": {
       "name": "Lacerate",
       "rank": 4,
@@ -30350,7 +30327,7 @@
       "max_level": 0
     },
     "1301252": {
-      "name": "1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed and Multi-Shot",
+      "name": "1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick",
       "rank": 0,
       "school_mask": 1,
       "cast_time_ms": 0,
@@ -31275,6 +31252,114 @@
       ],
       "cost_pct": 0.0,
       "max_level": 0
+    },
+    "1334709": {
+      "name": "Explosive Trap",
+      "rank": 3,
+      "school_mask": 4,
+      "cast_time_ms": 0,
+      "gcd_ms": 0,
+      "cooldown_ms": 0,
+      "category_cooldown_ms": 0,
+      "duration_ms": 20000,
+      "cost": 0,
+      "cost_type": 0,
+      "spell_level": 54,
+      "family_mask": [
+        4,
+        0,
+        16384,
+        0
+      ],
+      "effects": [
+        {
+          "index": 0,
+          "effect": 27,
+          "aura": 3,
+          "amount": 33,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 2000,
+          "misc_value": 0,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
+        }
+      ],
+      "cost_pct": 0.0,
+      "max_level": 60
+    },
+    "1334724": {
+      "name": "Explosive Trap",
+      "rank": 2,
+      "school_mask": 4,
+      "cast_time_ms": 0,
+      "gcd_ms": 0,
+      "cooldown_ms": 0,
+      "category_cooldown_ms": 0,
+      "duration_ms": 20000,
+      "cost": 0,
+      "cost_type": 0,
+      "spell_level": 44,
+      "family_mask": [
+        4,
+        0,
+        16384,
+        0
+      ],
+      "effects": [
+        {
+          "index": 0,
+          "effect": 27,
+          "aura": 3,
+          "amount": 24,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 2000,
+          "misc_value": 0,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
+        }
+      ],
+      "cost_pct": 0.0,
+      "max_level": 50
+    },
+    "1334727": {
+      "name": "Explosive Trap",
+      "rank": 1,
+      "school_mask": 4,
+      "cast_time_ms": 0,
+      "gcd_ms": 0,
+      "cooldown_ms": 0,
+      "category_cooldown_ms": 0,
+      "duration_ms": 20000,
+      "cost": 0,
+      "cost_type": 0,
+      "spell_level": 34,
+      "family_mask": [
+        4,
+        0,
+        16384,
+        0
+      ],
+      "effects": [
+        {
+          "index": 0,
+          "effect": 27,
+          "aura": 3,
+          "amount": 15,
+          "sp_coefficient": 0.0,
+          "ap_coefficient": 0.0,
+          "period_ms": 2000,
+          "misc_value": 0,
+          "trigger_spell": 0,
+          "variance": 0.0,
+          "points_per_level": 0.0
+        }
+      ],
+      "cost_pct": 0.0,
+      "max_level": 40
     }
   }
 }

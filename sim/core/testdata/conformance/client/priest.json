@@ -1,5 +1,5 @@
 {
-  "build": "1.60.1.71309",
+  "build": "1.60.1.71346",
   "class_slug": "priest",
   "family": 6,
   "spells": {
@@ -6094,7 +6094,7 @@
           "index": 0,
           "effect": 6,
           "aura": 8,
-          "amount": 134,
+          "amount": 168,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 3000,
@@ -25081,7 +25081,7 @@
       "max_level": 0
     },
     "1301706": {
-      "name": "1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague",
+      "name": "1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Shadow Word: Death",
       "rank": 0,
       "school_mask": 1,
       "cast_time_ms": 0,
@@ -25103,7 +25103,7 @@
           "index": 0,
           "effect": 6,
           "aura": 107,
-          "amount": -60000,
+          "amount": -3000,
           "sp_coefficient": 0.0,
           "ap_coefficient": 0.0,
           "period_ms": 0,
