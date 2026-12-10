@@ -160,8 +160,8 @@ dps_results: {
 dps_results: {
  key: "TestP1Mage-Phase1-AllItems-ManaflareRegalia"
  value: {
-  dps: 626.33276
-  tps: 587.34308
+  dps: 634.99236
+  tps: 595.21964
  }
 }
 dps_results: {

@@ -101,8 +101,10 @@ var ExplosiveTrapDamage = [ExplosiveTrapRanks + 1]clientdamage.Effect{
 	{Amount: 229, Variance: 0.244541, PerLevel: 1.2, SpellLevel: 54, MaxLevel: 60},
 }
 
-// ExplosiveTrapTickDamage is the per-tick amount of the same spells'
-// two-second area burn (effect index 1).
+// ExplosiveTrapTickDamage is the per-tick amount of the two-second area
+// burn. Since build 1.60.1.71346 the burn is its own spell (1334727,
+// 1334724, 1334709), which the hit triggers (effect 64), with the same
+// amounts and the same 20 seconds.
 var ExplosiveTrapTickDamage = [ExplosiveTrapRanks + 1]clientdamage.Effect{
 	{},
 	{Amount: 15, SpellLevel: 34, MaxLevel: 40},

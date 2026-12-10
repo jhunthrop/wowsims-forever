@@ -33,8 +33,9 @@ func (hunter *Hunter) getExplosiveTrapConfig(rank int, timer *core.Timer) core.S
 	// (13812/14314/14315, spell_level matching): effect index 0 is a
 	// instant hit (effect 2, sp/ap coefficient both 0) of
 	// 115/163/229 with a roll about a quarter of that wide that grows per
-	// level (ExplosiveTrapDamage, client_damage.go), and effect index 1 is the 10-tick, 2s-period
-	// AoE dot of 15/24/33 per tick - both corroborated on Wowhead's
+	// level (ExplosiveTrapDamage, client_damage.go), and the 10-tick, 2s-period
+	// AoE dot of 15/24/33 per tick (effect index 1 until 1.60.1.71346, a
+	// triggered spell of its own since) - both corroborated on Wowhead's
 	// Forever pages (spell=13812/14315: "School Damage ... Value: 116"
 	// / "230", "16 every 2 seconds" / "34 every 2 seconds"). The
 	// "Value: 116" those pages show is the centre plus one, not a flat

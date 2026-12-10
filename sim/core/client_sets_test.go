@@ -131,7 +131,8 @@ func TestDecodeRefusesWhatItDoesNotRead(t *testing.T) {
 // bonus and a dummy: the four shapes a model has to account for.
 func TestNewClientItemSetRequiresEveryBonusToBeAccountedFor(t *testing.T) {
 	restoreSetRegistry(t)
-	const id, hit, counterspell, vsElementals, frostfire = 2098, 1300947, 1301013, 1301079, 1301488
+	// spellDamage is the flat 4-piece Spell Damage +14 build 1.60.1.71346 adds beside vsElementals.
+	const id, hit, counterspell, vsElementals, spellDamage, frostfire = 2098, 1300947, 1301013, 1301079, 1335846, 1301488
 
 	mustPanic := func(name, wantSubstring string, model ClientSetModel) {
 		t.Helper()
@@ -174,6 +175,7 @@ func TestNewClientItemSetRequiresEveryBonusToBeAccountedFor(t *testing.T) {
 		{Threshold: 2, SpellID: hit, Kind: ClientBonusStat},
 		{Threshold: 3, SpellID: counterspell, Kind: ClientBonusModelled},
 		{Threshold: 4, SpellID: vsElementals, Kind: ClientBonusNoSim, Reason: "the sim fights no elemental"},
+		{Threshold: 4, SpellID: spellDamage, Kind: ClientBonusStat},
 		{Threshold: 5, SpellID: frostfire, Kind: ClientBonusModelled},
 	}
 	if got := ClientSetModels()[id]; !slices.Equal(got, want) {

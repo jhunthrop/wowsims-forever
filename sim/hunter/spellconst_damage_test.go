@@ -60,9 +60,10 @@ func TestImmolationTrapDamageMatchesClient(t *testing.T) {
 }
 
 func TestExplosiveTrapDamageMatchesClient(t *testing.T) {
-	ids := []int32{0, 13812, 14314, 14315}
-	assertTable(t, clientdamagetest.Direct, "Explosive Trap", ids, ExplosiveTrapDamage[:])
-	assertTable(t, clientdamagetest.AreaPeriodic, "Explosive Trap burn", ids, ExplosiveTrapTickDamage[:])
+	assertTable(t, clientdamagetest.Direct, "Explosive Trap", []int32{0, 13812, 14314, 14315}, ExplosiveTrapDamage[:])
+	// Since build 1.60.1.71346 the burn is the spell each hit triggers (effect 64).
+	assertTable(t, clientdamagetest.AreaPeriodic, "Explosive Trap burn",
+		[]int32{0, 1334727, 1334724, 1334709}, ExplosiveTrapTickDamage[:])
 }
 
 func TestSummonHawkDamageMatchesClient(t *testing.T) {
