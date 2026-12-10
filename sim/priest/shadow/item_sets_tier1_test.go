@@ -3,7 +3,6 @@ package shadow
 import (
 	"testing"
 
-	"github.com/wowsims/classic/sim/common/clientsetbonus"
 	"github.com/wowsims/classic/sim/common/clientsetbonus/clientsetbonustest"
 	"github.com/wowsims/classic/sim/core"
 	"github.com/wowsims/classic/sim/core/proto"
@@ -39,9 +38,13 @@ func TestRaimentsOfConvictionFlatBonusesMatchTheRows(t *testing.T) {
 	})
 }
 
-// 5P: "Reduces the cooldown on your Devouring Plague spell by 60 sec".
-func TestRaimentsOfConvictionFivePieceShortensDevouringPlague(t *testing.T) {
-	clientsetbonustest.AssertCooldownBonus(t, raimentsSetID, clientsetbonus.FivePieces, func(pieces int) *core.Spell {
-		return raimentsPriest(t, proto.Race_RaceUndead, P1Talents, pieces).DevouringPlague[priest.DevouringPlagueRanks]
-	})
+// 5P: since build 1.60.1.71346 it shortens Shadow Word: Death, which the
+// engine does not model, so it leaves Devouring Plague's cooldown alone.
+func TestRaimentsOfConvictionFivePieceLeavesDevouringPlagueAlone(t *testing.T) {
+	cooldown := func(pieces int) any {
+		return raimentsPriest(t, proto.Race_RaceUndead, P1Talents, pieces).DevouringPlague[priest.DevouringPlagueRanks].CD.Duration
+	}
+	if four, five := cooldown(4), cooldown(5); four != five {
+		t.Errorf("Devouring Plague's cooldown is %v at 4 pieces and %v at 5, want the same", four, five)
+	}
 }

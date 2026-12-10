@@ -561,7 +561,7 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Raiments of Conviction | 2105 | 2 | 1300955 | 1.60.0 - Item - Tier 1 - Priest - Shadow 2P Bonus - Hit | stats | declared, matches |  |
 | Raiments of Conviction | 2105 | 3 | 1301045 | 1.60.0 - Item - Tier 1 - Priest - Shadow 3P Bonus - Shackle Undead | none | no sim effect | lengthens Shackle Undead, a crowd control the sim never casts |
 | Raiments of Conviction | 2105 | 4 | 1301087 | 1.60.0 - Item - Tier 1 - Priest - Shadow 4P Bonus - SP vs. Undead | stats | declared, matches |  |
-| Raiments of Conviction | 2105 | 5 | 1301706 | 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague | hand-written | modelled |  |
+| Raiments of Conviction | 2105 | 5 | 1301706 | 1.60.0 - Item - Tier 1 - Priest - Shadow 5P Bonus - Devouring Plague | none | no sim effect | reduces the cooldown of Shadow Word: Death, a spell the engine does not model yet |
 | Justice Battlegear | 2106 | 2 | 1300951 | 1.60.0 - Item - Tier 1 - Paladin - Retribution 2P Bonus - Haste | stats | declared, matches |  |
 | Justice Battlegear | 2106 | 3 | 1301036 | 1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice | none | no sim effect | reduces the cooldown of Hammer of Justice, a stun the sim never casts |
 | Justice Battlegear | 2106 | 4 | 1301084 | 1.60.0 - Item - Tier 1 - Paladin - Retribution 4P Bonus - AP vs. Undead | stats | declared, matches |  |
