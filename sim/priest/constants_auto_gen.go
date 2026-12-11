@@ -2481,8 +2481,8 @@ var PowerWordShieldCooldownMS = [PowerWordShieldRanks + 1]int32{0, 4000, 4000, 4
 var PowerWordShieldManaCost = [PowerWordShieldRanks + 1]float64{0, 45, 80, 130, 175, 210, 250, 300, 355, 425, 500}
 var PowerWordShieldManaCostPct = [PowerWordShieldRanks + 1]float64{0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
 var PowerWordShieldSpellCoeff = [PowerWordShieldRanks + 1]float64{0, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 2}
-var PowerWordShieldBaseDamage = [PowerWordShieldRanks + 1][]float64{{0, 0}, {44, 44}, {86, 86}, {154, 154}, {226, 226}, {291, 291}, {368, 368}, {470, 470}, {591, 591}, {749, 749}, {942, 942}}
-var PowerWordShieldPointsPerLevel = [PowerWordShieldRanks + 1]float64{0, 0.8, 1.2, 1.6, 2, 2.3, 2.6, 3, 3.4, 3.9, 4.3}
+var PowerWordShieldBaseDamage = [PowerWordShieldRanks + 1][]float64{{0, 0}, {57, 57}, {112, 112}, {200, 200}, {294, 294}, {378, 378}, {478, 478}, {564, 564}, {680, 680}, {801, 801}, {942, 942}}
+var PowerWordShieldPointsPerLevel = [PowerWordShieldRanks + 1]float64{0, 1, 1.6, 2.1, 2.6, 3, 3.4, 3.6, 3.9, 4.2, 4.3}
 var PowerWordShieldMaxLevel = [PowerWordShieldRanks + 1]int{0, 11, 17, 23, 29, 35, 41, 47, 53, 59, 65}
 
 // unconfirmed: Power Word: Shield coefficient derived from the vanilla convention (rank 10)

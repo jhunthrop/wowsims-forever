@@ -319,12 +319,12 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Feralheart Raiment | 1667 | 4 | 450608 | S03 - Druid Energize Trigger - Wildheart Raiment | hand-written | modelled |  |
 | Feralheart Raiment | 1667 | 5 | 1302708 | Wild Heart | none | no sim effect | proc on being struck that is a utility or survival effect (heal, shield, root/snare removal, disarm, silence, freeze, flee) with no damage, threat or mana |
 | Feralheart Raiment | 1667 | 6 | 14047 | Increase Spell Dam 23 | stats | declared, matches |  |
-| Feralheart Raiment | 1667 | 6 | 14049 | Attack Power 40 | stats | declared, matches |  |
+| Feralheart Raiment | 1667 | 6 | 30772 | Attack Power 40 - Beaststalker | stats | declared, matches |  |
 | Beastmaster Armor | 1669 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
 | Beastmaster Armor | 1669 | 3 | 18378 | Increased Mana Regen | stats | declared, matches |  |
 | Beastmaster Armor | 1669 | 4 | 450577 | S03 - Mana Proc on Cast - Beaststalker Armor | hand-written | modelled |  |
 | Beastmaster Armor | 1669 | 5 | 1302712 | Beast Unleashed | none | no sim effect | proc on being struck that is a utility or survival effect (heal, shield, root/snare removal, disarm, silence, freeze, flee) with no damage, threat or mana |
-| Beastmaster Armor | 1669 | 6 | 14049 | Attack Power 40 | stats | declared, matches |  |
+| Beastmaster Armor | 1669 | 6 | 30772 | Attack Power 40 - Beaststalker | stats | declared, matches |  |
 | Sorcerer's Regalia | 1671 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
 | Sorcerer's Regalia | 1671 | 3 | 18378 | Increased Mana Regen | stats | declared, matches |  |
 | Sorcerer's Regalia | 1671 | 4 | 450527 | S03 - Mana Proc on Cast - Magister's Regalia | hand-written | modelled |  |
@@ -344,7 +344,7 @@ Every Phase 1 client set (sim/core/client_sets_gen.go: any piece with a loot sou
 | Darkmantle Armor | 1676 | 3 | 21347 | Vitality | none | no sim effect | movement, regeneration out of combat, or defence against effects the sim does not produce |
 | Darkmantle Armor | 1676 | 4 | 27787 | Rogue Armor Energize | hand-written | modelled |  |
 | Darkmantle Armor | 1676 | 5 | 1302698 | Crafted Shadows | none | no sim effect | proc on being struck that is a utility or survival effect (heal, shield, root/snare removal, disarm, silence, freeze, flee) with no damage, threat or mana |
-| Darkmantle Armor | 1676 | 6 | 14049 | Attack Power 40 | stats | declared, matches |  |
+| Darkmantle Armor | 1676 | 6 | 30771 | Attack Power 40 - Shadowcraft | stats | declared, matches |  |
 | The Five Thunders | 1679 | 2 | 18679 | Increased All Resist 08 | stats | declared, matches |  |
 | The Five Thunders | 1679 | 3 | 18378 | Increased Mana Regen | stats | declared, matches |  |
 | The Five Thunders | 1679 | 4 | 450626 | Item - The Furious Storm Proc | hand-written | modelled |  |

@@ -26,14 +26,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 44,
+          "amount": 57,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 0.80000001192
+          "points_per_level": 1.0
         }
       ],
       "cost_pct": 0.0,
@@ -435,14 +435,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 86,
+          "amount": 112,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 1.20000004768
+          "points_per_level": 1.60000002384
         }
       ],
       "cost_pct": 0.0,
@@ -579,14 +579,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 154,
+          "amount": 200,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 1.60000002384
+          "points_per_level": 2.09999990463
         }
       ],
       "cost_pct": 0.0,
@@ -1835,14 +1835,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 226,
+          "amount": 294,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 2.0
+          "points_per_level": 2.59999990463
         }
       ],
       "cost_pct": 0.0,
@@ -1979,14 +1979,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 291,
+          "amount": 378,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 2.29999995232
+          "points_per_level": 3.0
         }
       ],
       "cost_pct": 0.0,
@@ -2015,14 +2015,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 368,
+          "amount": 478,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 2.59999990463
+          "points_per_level": 3.40000009537
         }
       ],
       "cost_pct": 0.0,
@@ -3569,14 +3569,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 470,
+          "amount": 564,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 3.0
+          "points_per_level": 3.59999990463
         }
       ],
       "cost_pct": 0.0,
@@ -3605,14 +3605,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 591,
+          "amount": 680,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 3.40000009537
+          "points_per_level": 3.90000009537
         }
       ],
       "cost_pct": 0.0,
@@ -3641,14 +3641,14 @@
           "index": 0,
           "effect": 6,
           "aura": 69,
-          "amount": 749,
+          "amount": 801,
           "sp_coefficient": 0.10000000149,
           "ap_coefficient": 0.0,
           "period_ms": 0,
           "misc_value": 127,
           "trigger_spell": 0,
           "variance": 0.0,
-          "points_per_level": 3.90000009537
+          "points_per_level": 4.19999980927
         }
       ],
       "cost_pct": 0.0,

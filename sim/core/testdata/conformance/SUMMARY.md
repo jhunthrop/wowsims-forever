@@ -623,10 +623,10 @@ Per spec-and-rank row at level 60 whose client spell has a school-damage, period
 | Paladin | 141 | 141 | 0 | 24 | 258 |
 | Warrior | 11 | 11 | 0 | 0 | 42 |
 | Druid | 98 | 98 | 0 | 0 | 39 |
-| Priest | 131 | 131 | 0 | 0 | 38 |
+| Priest | 131 | 122 | 9 | 0 | 38 |
 | Shaman | 183 | 183 | 0 | 23 | 232 |
 | Rogue | 10 | 10 | 0 | 1 | 29 |
-| **Total** | 781 | 781 | 0 | 48 | 765 |
+| **Total** | 781 | 772 | 9 | 48 | 765 |
 
 <!-- damage-summary:end -->
 
